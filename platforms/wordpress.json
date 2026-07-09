@@ -1,0 +1,758 @@
+{
+  "slug": "wordpress",
+  "name": "WordPress",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "WordPress Foundation (nonprofit, owns trademark); core software developed by the open-source community and Automattic-sponsored contributors",
+      "note": "Not a single vendor; GPL open-source project stewarded by the WordPress Foundation, founded by Matt Mullenweg in 2010.",
+      "source": "https://wordpress.org/about/history/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2003,
+      "note": "First released May 27, 2003 (version 0.70) by Matt Mullenweg and Mike Little, as a fork of b2/cafelog.",
+      "source": "https://en.wikipedia.org/wiki/WordPress",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "self-hosted-cms",
+      "note": "Self-hosted WordPress.org software, scope of this listing (distinct from hosted WordPress.com).",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "Released under GPLv2 (or later); themes and plugins are derivative works and inherit the GPL for their PHP code.",
+      "source": "https://wordpress.org/about/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "GPLv2 or later",
+      "note": "GNU General Public License version 2, or any later version, from the Free Software Foundation.",
+      "source": "https://wordpress.org/about/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Blogs and content publishing",
+        "Small business and brochure sites",
+        "Ecommerce (via WooCommerce)",
+        "Membership and community sites",
+        "Enterprise/editorial sites needing full code-level control",
+        "Developers wanting maximum plugin/theme extensibility"
+      ],
+      "note": "Broadest fit of any CMS given plugin ecosystem; requires more hands-on management than hosted builders.",
+      "source": "https://wordpress.org/about/features/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://wordpress.org/download/",
+      "note": "The software itself has no pricing page since it is free; cost is driven by third-party hosting, themes, and plugins.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "WordPress.org software is free to download and use; \"free\" here means the software has no license cost, not that hosting is included.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No limits on the software itself (unlimited sites, pages, plugins). Real-world limits come from wherever you self-host it (server resources, hosting plan quotas).",
+      "note": "Unlike hosted builders, there is no platform-imposed free tier with feature gating; cost/limits are entirely a function of hosting choice.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Not applicable to the software; WordPress.org has no trial because it is free and open source. Individual managed-hosting vendors sometimes offer trials (varies by host).",
+      "note": "No universal vendor trial exists since there is no single vendor.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 3.99,
+      "note": "Market-typical figure, not a WordPress.org price (software is free). Cheapest widely-used managed-WordPress entry plan with a custom domain: Bluehost Starter at $3.99/mo intro (renews $9.99/mo) or SiteGround StartUp at $2.99/mo intro (renews $17.99/mo). Used Bluehost as representative; actual cost varies enormously by host.",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 30,
+      "note": "Market-typical figure, not a WordPress.org price. Used WP Engine Startup plan ($30/mo, annual billing) as a representative \"popular\" managed-WordPress tier aimed at serious small-business sites; other hosts price this tier anywhere from $10-$50/mo.",
+      "source": "https://wpengine.com/plans/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 14.99,
+      "note": "Market-typical figure. WooCommerce plugin itself is free; used Bluehost's WooCommerce/eCommerce Essentials hosting plan ($14.99/mo intro, renews $21.99/mo) as a representative entry ecommerce-ready hosting cost. Payment processing fees are separate (see ecommerce.platform_transaction_fee).",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "None; WordPress core has no platform branding to remove at any tier",
+      "note": "Self-hosted WordPress never injects vendor branding into the front end; some hosts add a small admin-bar badge that is trivially removable.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Not applicable to the free software itself, but true of virtually every managed-hosting vendor: e.g., SiteGround StartUp renews at $17.99/mo after a $2.99/mo intro rate (501% increase); Bluehost Starter renews at $9.99/mo after $3.99/mo.",
+      "source": "https://www.siteground.com/wordpress-hosting",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "note": "Market-typical figure from representative host (Bluehost: 30-day money-back guarantee on hosting, excludes domains/add-ons). Not a WordPress.org policy; varies by host.",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Real total cost of ownership is driven entirely by choices outside the free core software: managed hosting ($3-$400+/mo depending on traffic/support tier), premium theme ($0-$200 one-time or /yr), premium plugins/SEO tools ($0-$300+/yr each), a page builder if not using core blocks ($0-$250/yr), backup/security plugins, and developer time for setup and maintenance. A modest small-business site commonly runs $20-$50/mo all-in; ecommerce or high-traffic sites can run into hundreds per month.",
+      "note": "This variability is WordPress's defining pricing characteristic versus all-inclusive hosted builders.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "The Block Editor (Gutenberg) is the default editor since WordPress 5.0 (Dec 2018); Full Site Editing extends block-based editing to themes/templates on block themes.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Blocks can be reordered via drag-and-drop in the editor; media can be drag-and-dropped into the uploader.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text directly within blocks in the WYSIWYG block editor.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "In-editor undo/redo plus full post/page revision history (native post type since WordPress 2.6).",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "WordPress autosaves drafts periodically in the block editor (shown as \"Saved\"/draft state in the toolbar).",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Official WordPress mobile apps (iOS/Android) support post/page editing, block editing, and media upload.",
+      "source": "https://wordpress.org/about/features/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Switching themes can break custom layouts, widget placements, and page-builder-authored content; block-theme-to-block-theme switches are safer but not guaranteed content-preserving, especially with classic themes or third-party page builders.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial judgment: publishing posts/pages via the block editor is approachable, but full-site editing, theme customization, plugin management, and hosting/maintenance responsibilities add real complexity versus a hosted builder; steeper than Wix/Squarespace, gentler than a fully code-first stack.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 8353,
+      "note": "Free themes currently listed in the official WordPress.org theme directory; excludes third-party marketplaces (ThemeForest etc.) and premium themes, which add many thousands more.",
+      "source": "https://wordpress.org/themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Native Font Library (WordPress 6.5+, block themes) supports uploading custom font files (TTF/WOFF/WOFF2/OTF) directly in the Site Editor; also configurable via theme.json.",
+      "source": "https://make.wordpress.org/core/2024/03/14/new-feature-font-library/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Full CSS/theme control means responsive breakpoints and behavior are entirely customizable by theme/developer; block themes expose some breakpoint editing in the Site Editor, but full control requires CSS/code.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Native \"Additional CSS\" panel in the Customizer, plus unrestricted theme/child-theme CSS editing for administrators.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript is possible via theme files, plugins, or (for administrators, if unfiltered_html capability is enabled) code blocks/widgets; no platform-level restriction on self-hosted installs.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native visual animation/interaction builder in core; achieved via theme features, plugins (e.g., animation blocks), or custom CSS/JS. Source is the official plugin directory tag showing animation is plugin territory.",
+      "source": "https://wordpress.org/plugins/tags/animation/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "theme.json-powered Global Styles (colors, typography, spacing) on block themes, editable via the Site Editor's Styles panel.",
+      "source": "https://developer.wordpress.org/themes/global-settings-and-styles/settings/typography/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: full source-code and template access, combined with the largest theme/plugin ecosystem of any CMS, makes design flexibility effectively unconstrained; at the cost of needing developer skill or an existing theme's limits.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "WordPress.org software is not itself hosted; you must provide your own hosting (shared, VPS, managed-WordPress, or self-managed server).",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Self-hosted WordPress requires the site owner (or their host) to manage core, theme, and plugin updates and the underlying server stack; core offers optional auto-update toggles for itself and plugins, but hosting, security, and PHP/server maintenance remain the operator's responsibility.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Self-hosting is the entire premise of WordPress.org (as opposed to WordPress.com).",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "Not included with core software; depends entirely on hosting provider (many managed-WordPress hosts bundle a CDN, e.g., WP Engine's \"edge content delivery\").",
+      "source": "https://wpengine.com/plans/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Not a core software feature; depends on host. Most modern hosts (Bluehost, SiteGround, WP Engine) include free Let's Encrypt SSL, so this is typical in practice even though not guaranteed by WordPress itself.",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable; no vendor SLA for self-hosted software; uptime is entirely dependent on chosen hosting provider's SLA",
+      "note": "There is no WordPress.org uptime commitment since it is not a hosting service.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable to the software; entirely a function of the hosting plan chosen (e.g., Bluehost Starter: 10GB NVMe SSD storage, ~40,000 visits/mo; WP Engine Startup: 10GB storage, 75GB bandwidth, 25,000 visits/mo)",
+      "note": "No platform-wide limit exists since WordPress runs on infrastructure you choose.",
+      "source": "https://wpengine.com/plans/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Not native, but well-supported via plugins (e.g., Simply Static, WP2Static) or WP-CLI-driven static site generation workflows; not a one-click core feature. Source is the official directory listing for the leading static-export plugin.",
+      "source": "https://wordpress.org/plugins/simply-static/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 50.7,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 50.7% of 4,646,103 origins with good CWV (desktop 53.0%, mobile 49.3%). Report technology name: 'WordPress'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=WordPress&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "Core generates multiple responsive image sizes automatically but does not convert to modern formats (WebP/AVIF) or compress aggressively out of the box. WordPress 6.7 added automatic HEIC-to-JPEG conversion only; WebP output remains opt-in via the image_editor_output_format filter or a plugin, so optimization is developer/plugin-driven, not automatic by default.",
+      "source": "https://make.wordpress.org/core/2024/08/15/automatic-conversion-of-heic-images-to-jpeg-in-wordpress-6-7/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Core has automatically generated srcset/sizes attributes on uploaded images since WordPress 4.4 (2015), with no plugin or configuration required; this covers responsive image markup, distinct from modern-format conversion (see performance.image_optimization) or LQIP/blur-up placeholders, which core does not provide.",
+      "source": "https://make.wordpress.org/core/2015/11/10/responsive-images-in-wordpress-4-4/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Native lazy-loading (loading=\"lazy\" attribute) for images has been default in WordPress core since version 5.5 (2020).",
+      "source": "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Site owners have full server/application-level caching control (object cache, page cache via plugins like WP Super Cache, or host-level caching); not built into core but fully within the owner's control given self-hosting, per the official optimization handbook.",
+      "source": "https://developer.wordpress.org/advanced-administration/performance/optimization/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Core ships no analytics or stats dashboard of any kind; site owners add Jetpack Stats, Google Analytics, or a plugin like WP Statistics for any visit/traffic data.",
+      "source": "https://developer.wordpress.org/plugins/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Not applicable to core, which has no built-in analytics to be privacy-first or not. The common near-universal add-on, Jetpack Stats, is itself a plugin rather than a core feature, consistent with analytics.builtin being none.",
+      "source": "https://jetpack.com/stats/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No core or official Automattic session-replay feature exists; tools like Microsoft Clarity or Hotjar are unaffiliated third-party scripts/plugins, not an official WordPress or Jetpack capability.",
+      "source": "https://developer.wordpress.org/plugins/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No core or official Automattic heatmap feature exists; heatmap tools are added entirely through unaffiliated third-party plugins or scripts.",
+      "source": "https://developer.wordpress.org/plugins/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Editable via SEO plugins (Yoast, Rank Math, All in One SEO) since core has no dedicated meta title/description UI; near-universal in practice. Source is the official directory listing for the leading SEO plugin.",
+      "source": "https://wordpress.org/plugins/wordpress-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Native permalink/slug editing for every post, page, and custom post type.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Minimal; fully configurable permalink structures (plain, date-based, custom structure tags) under Settings > Permalinks, and custom post types/taxonomies can define their own URL bases. One core constraint: category and tag archive URLs require a base prefix (default /category/ and /tag/) that can be renamed but not removed without a plugin.",
+      "note": "Among the most flexible URL control of the platforms compared; the category/tag base is the only notable forced element.",
+      "source": "https://wordpress.org/documentation/article/customize-permalinks/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "No native redirect manager in core; requires a plugin (e.g., Redirection) or server-level .htaccess/web-server config.",
+      "source": "https://wordpress.org/plugins/redirection/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Core outputs a self-referencing canonical tag on singular pages via the rel_canonical() core function; SEO plugins allow overriding it per-post.",
+      "source": "https://developer.wordpress.org/reference/functions/rel_canonical/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Core generates a virtual robots.txt that is editable via the Settings > Reading \"discourage search engines\" toggle and the robots_txt filter hook for developers/plugins; a physical robots.txt file in the site root overrides it entirely.",
+      "source": "https://developer.wordpress.org/reference/hooks/robots_txt/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Native XML sitemaps at /wp-sitemap.xml, on by default since WordPress 5.5 (2020), covering posts, pages, custom post types, taxonomies, and authors; SEO plugins commonly replace it with their own at /sitemap.xml.",
+      "source": "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "plugin",
+      "note": "No native schema.org/JSON-LD output in core; requires an SEO plugin (Yoast, Rank Math) or manual implementation. Source is the official directory listing for the leading SEO plugin, which ships schema.org output.",
+      "source": "https://wordpress.org/plugins/wordpress-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "No native hreflang support; requires a multilingual plugin (WPML or Polylang), both of which generate hreflang tags automatically once installed.",
+      "source": "https://polylang.pro/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Not in bare core, but universally available via SEO plugins (Yoast, Rank Math) that ship Open Graph/Twitter Card control as standard. Source is the official directory listing for the leading SEO plugin.",
+      "source": "https://wordpress.org/plugins/wordpress-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Native site-wide \"discourage search engines\" toggle exists in core (Settings > Reading); true per-page noindex requires an SEO plugin, which is near-universal on production WordPress sites.",
+      "source": "https://wordpress.org/documentation/article/settings-reading-screen/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Native alt text field in the Media Library and block editor's image block; core also nudges users to fill it in.",
+      "source": "https://wordpress.org/about/accessibility/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Blogging (Posts) is WordPress's original core content type; categories, tags, and RSS are all native.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "register_post_type() is a core WordPress API; no plugin required to define custom post types and taxonomies, though plugins like Advanced Custom Fields make it easier.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Categories and tags are native taxonomies; custom taxonomies are natively supported via register_taxonomy().",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native \"Publish\" date/time scheduling for posts and pages has existed since early WordPress versions.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Revisions are a native post type; every save creates a restorable revision, viewable via a native diff/compare UI.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Native roles (Administrator, Editor, Author, Contributor, Subscriber) support multi-author workflows out of the box.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Native RSS 2.0, RSS 0.92, and Atom feeds auto-generated for posts, categories, tags, and comments; no plugin required.",
+      "source": "https://make.wordpress.org/core/components/feeds-api/",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Native WordPress REST API supports querying, creating, and modifying content as JSON; read access is open by default for public content, write access requires authentication.",
+      "source": "https://developer.wordpress.org/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "app",
+      "note": "Core has no native form builder. Forms are built entirely through the plugin ecosystem (WPForms, Gravity Forms, Contact Form 7, WS Form), which is a marketplace/ecosystem add-on rather than a core capability.",
+      "source": "https://wordpress.org/plugins/wpforms-lite/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "Core has no native membership or paywall system; gated/paid content is achieved entirely via self-hosted plugins (MemberPress, Restrict Content Pro, Paid Memberships Pro) installed directly into the WordPress codebase.",
+      "source": "https://wordpress.org/plugins/search/membership/",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Ecommerce is not part of WordPress core; requires the free WooCommerce plugin (by far the dominant choice) or an alternative like Easy Digital Downloads.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No product limits imposed by WordPress or WooCommerce itself; practical ceiling is determined by hosting server resources/database performance at very large catalog sizes.",
+      "note": "Unlike hosted platforms, there is no plan-based product cap.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "0% platform fee from WooCommerce itself; payment-gateway processing fees apply (e.g., WooPayments ~2.5-2.9% + $0.30/transaction), same as any processor-based checkout",
+      "note": "No WooCommerce/WordPress-imposed transaction cut, unlike some hosted ecommerce platforms.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Extensive: Stripe, PayPal, Square, Authorize.net, Mollie, Worldpay, WooPayments, and dozens more via official and third-party extensions; merchants can use any gateway or BNPL provider without platform penalty.",
+      "note": "Widest gateway choice among platforms compared, since it is a plugin ecosystem rather than a closed system.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "WooCommerce natively supports downloadable/virtual products; Easy Digital Downloads is a dedicated alternative plugin for digital-only stores.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Requires the paid WooCommerce Subscriptions extension (or a third-party plugin); not included in free WooCommerce core.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "Not native to WooCommerce core; requires a currency-switcher plugin (CURCY, YayCurrency, FOX, Aelia) or WooPayments' built-in multi-currency feature.",
+      "source": "https://wordpress.org/plugins/woo-multi-currency/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Via the official Square for WooCommerce plugin (Woo's preferred POS partner), syncing inventory/payments between online store and in-person Square POS/Terminal; available in US, Canada, Australia, Japan, Ireland, France, Spain, and the UK.",
+      "source": "https://woocommerce.com/products/square/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Not tracked by WooCommerce core by default; requires a third-party plugin (free options include Cart Abandonment Recovery, Abandoned Cart Lite) or the paid official WooCommerce Abandoned Cart Recovery extension.",
+      "source": "https://woocommerce.com/products/abandoned-cart-recovery/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "WooCommerce core includes basic flat-rate/free/local-pickup shipping zones and manual tax rate tables; automated tax calculation (WooCommerce Tax) and live carrier rates (UPS/USPS/FedEx extensions) require additional free or paid extensions.",
+      "note": "Baseline tools are native; advanced automation is plugin-gated.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Native WordPress Exporter (Tools > Export) and WP-CLI `wp export` produce a complete WXR (WordPress eXtended RSS) file of all posts, pages, comments, custom fields, and terms.",
+      "source": "https://developer.wordpress.org/cli/commands/export/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "WXR (WordPress eXtended RSS/XML) native export; database-level export via phpMyAdmin/mysqldump/WP-CLI for a full raw copy; media files must be transferred separately (not bundled in WXR).",
+      "note": "WXR does not include site configuration/options or attachment binary files, only content references.",
+      "source": "https://developer.wordpress.org/cli/commands/export/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Because you own the entire codebase (theme files, plugin files, database) on your own hosting, the whole site; design included; can be copied/migrated wholesale to any other host running PHP/MySQL.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Self-hosted WordPress imposes no domain lock-in; you register and point your own domain wherever you choose, and the official migration handbook documents changing domains/hosts without reinstalling.",
+      "source": "https://developer.wordpress.org/advanced-administration/upgrade/migrating/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Definitionally portable; WordPress.org software can run on any host supporting PHP and MySQL/MariaDB; this is the core distinction from WordPress.com.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The native REST API exposes full read/write content access (with authentication for private/write operations); WP-CLI and direct database access provide additional full-fidelity access paths.",
+      "source": "https://developer.wordpress.org/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: self-hosted, GPL-licensed, standard PHP/MySQL stack with full database/file access and no vendor-controlled hosting makes this the lowest lock-in risk of any platform category; the main risk vector is accumulated plugin/theme dependencies rather than the platform itself.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "60,000+ free plugins in the official WordPress.org directory (as of early 2026), plus 90,000+ when including premium/third-party marketplaces (CodeCanyon, individual vendors); 8,353 free themes in the official directory",
+      "note": "Count is a third-party tracking estimate (WP Monitor), since WordPress.org itself does not publish a running total on-page; still by far the largest plugin ecosystem of any CMS/website platform.",
+      "source": "https://wordpress.org/plugins/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native REST API, ships in core since WordPress 4.7 (2016).",
+      "source": "https://developer.wordpress.org/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native to WooCommerce (order/product webhooks) and available in core content workflows via plugins; core WordPress itself has action/filter hooks but outbound webhooks specifically are most commonly used via WooCommerce or a webhook plugin.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Unrestricted custom code embedding via theme files, plugins, code blocks (with unfiltered_html capability), or header/footer injection plugins; no platform-level gating on self-hosted installs.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "PHP (core language), MySQL/MariaDB (database), JavaScript/React for the block editor (Gutenberg); theme development uses PHP templates or block-based theme.json/HTML templates for block themes",
+      "note": "One of the most widely known and documented stacks in web development, which underpins its large developer/plugin ecosystem.",
+      "source": "https://developer.wordpress.org/themes/global-settings-and-styles/settings/typography/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "WP-CLI is the official command-line tool, shipping continuously since 2011, covering nearly everything doable in wp-admin (users, content, plugins, multisite, search-replace) from the terminal.",
+      "source": "https://wp-cli.org/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Via plugin, not core: Zapier publishes an official \"Zapier for WordPress\" plugin in the WordPress.org directory, Make connects via the REST API, and WooCommerce has dedicated Zapier support for order/customer events.",
+      "source": "https://wordpress.org/plugins/zapier/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Jetpack (official Automattic plugin) bundles stats, security, and CDN features; WooCommerce for ecommerce; Akismet (bundled by default) for comment spam filtering; broad first-party and third-party plugin coverage for CRM, email marketing, forms, and analytics rather than built-in native integrations.",
+      "note": "WordPress's extensibility model is plugin-based rather than a curated native-integrations list. Source is the official directory listing for Jetpack, the flagship first-party integration plugin.",
+      "source": "https://wordpress.org/plugins/jetpack/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "Not native to WordPress core as of version 7.0 (May 2026); AI Client and Abilities API (introduced WP 6.9/7.0) provide infrastructure for AI features, and a separate official AI plugin (launched Feb 2026, built on this infrastructure) adds content/image generation, but full AI site generation is not a core capability; closer to hosted-builder AI site builders like Wix ADI.",
+      "source": "https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "The official WordPress AI plugin (built on the new AI Client/Abilities API infrastructure) provides drafting, rewriting for tone/clarity, and title generation; not bundled in core by default, added as a plugin.",
+      "source": "https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "The official AI plugin adds AI image generation directly in the Media Library; not part of default core install.",
+      "source": "https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "The official AI plugin includes alt-text generation and content classification; broader AI SEO assistance is more commonly delivered via SEO plugins (Yoast, Rank Math) that have added AI features.",
+      "source": "https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: self-hosted WordPress renders full server-side HTML with no JS-dependent hydration required for content, and the SEO plugin ecosystem (Yoast, Rank Math) gives complete control over schema.org/JSON-LD, meta, canonical tags, and llms.txt, all directly parseable by AI crawlers and answer engines; full server access also means no platform-level crawler restrictions.",
+      "source": null,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No core WordPress feature generates llms.txt. It is exclusively a plugin-ecosystem capability: Yoast SEO (since June 2025) and Rank Math both ship llms.txt generators as plugin add-ons, not core functionality.",
+      "source": "https://yoast.com/press/yoast-launches-the-first-llms-txt-generator-in-an-seo-plugin-ushering-in-a-new-era-of-ai-ready-content/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "granular",
+      "note": "Core exposes a filterable robots_txt hook allowing full custom robots.txt content, including per-bot rules for GPTBot, ClaudeBot, PerplexityBot, Google-Extended, and CCBot; SEO plugins (Yoast, Rank Math) add a dedicated robots.txt editor UI on top. No single one-click AI-bot toggle ships in core, but full custom-rule editing meets the granular bar.",
+      "source": "https://developer.wordpress.org/reference/hooks/robots_txt/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "The WordPress project (under its AI Building Blocks for WordPress initiative) ships an official MCP Adapter bridging the core Abilities API (WordPress 6.9+) to the Model Context Protocol, letting AI agents call site abilities. It ships as a separate official WordPress/Automattic package rather than being merged into WordPress core itself.",
+      "source": "https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "WordPress 7.0 (May 2026) introduced core AI infrastructure: the Abilities API (lets plugins register standardized capabilities) and the AI Client (a provider-agnostic PHP interface for plugins to call AI models), plus an MCP Adapter exposing site abilities to external AI assistants. Actual end-user AI features (content drafting, image generation, alt text) ship via a separate official \"AI\" plugin built on this foundation, not bundled into core by default; WordPress's AI strategy is infrastructure-first, letting any plugin/host plug in its own AI provider rather than shipping one baked-in assistant.",
+      "note": "This is architecturally different from hosted builders that bundle one first-party AI assistant.",
+      "source": "https://github.com/WordPress/ai",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Native capability-based system with 6 default roles (Super Admin, Administrator, Editor, Author, Contributor, Subscriber) and dozens of individually assignable capabilities (add_cap/remove_cap), plus support for fully custom roles.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Core ships a native Multisite (network) feature letting one install run many sites sharing core files and users, with no core-imposed cap on the number of sites in a network; real-world networks scale to thousands of sites, limited only by server resources.",
+      "source": "https://developer.wordpress.org/advanced-administration/multisite/",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Core has native post-locking (wp_check_post_lock() prevents two users editing the same post simultaneously, shows \"someone else is editing\" notice) rather than true simultaneous co-editing; real-time concurrent editing (like Google Docs) requires a plugin.",
+      "source": "https://developer.wordpress.org/reference/functions/wp_check_post_lock/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "plugin",
+      "note": "Core has a basic \"Pending Review\" post status usable by Contributors, but structured multi-step editorial approval workflows require a plugin (e.g., PublishPress, Edit Flow).",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Core provides native Preview (draft preview before publishing, documented officially); a true staging environment (clone of production for testing) is not a core feature and requires a hosting-provider tool (Kinsta, Pressable, WP Engine one-click staging) or a plugin (WP Staging).",
+      "source": "https://wordpress.org/documentation/article/how-to-use-the-preview-function/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/annotation on drafts (distinct from public post comments, which are native); editorial commenting requires a plugin. It is planned work under Gutenberg Phase 3 (Collaboration) on the official roadmap, not yet shipped in core.",
+      "source": "https://wordpress.org/about/roadmap/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No native audit/activity log of admin actions in core; requires a plugin (e.g., WP Activity Log, Simple History) or host-level logging. Source is the official directory listing for a leading audit-log plugin.",
+      "source": "https://wordpress.org/plugins/simple-history/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Community-run support forums at wordpress.org/support (volunteer-staffed, no guaranteed response time); no official vendor support line since there is no single vendor. Hosting providers and premium plugin/theme vendors offer their own separate support channels (chat, ticket, phone) at their own SLA.",
+      "note": "Support model differs fundamentally from single-vendor platforms; no central paid support tier for WordPress itself.",
+      "source": "https://wordpress.org/support/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No official 24/7 support exists for WordPress core itself (community forums only); many managed-WordPress hosts offer 24/7 support for their hosting/infrastructure layer, but that is a host feature, not a WordPress.org one.",
+      "source": "https://wordpress.org/support/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: wordpress.org/documentation and developer.wordpress.org provide extensive, actively maintained official documentation (user docs, developer handbooks, REST API reference, WP-CLI reference, theme/plugin handbooks), backed by one of the largest volunteer communities and third-party knowledge bases of any web platform.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Largest CMS community in the world: WordPress powers roughly 43% of all websites (per W3Techs, commonly cited industry figure); WordCamp events run globally; wordpress.org/support forums have millions of threads; Stack Overflow, Reddit, and independent WordPress-focused sites add further community support depth.",
+      "note": "Community size claim (~43% of the web) is a widely repeated W3Techs statistic; treat as approximate and time-sensitive rather than an official WordPress.org figure.",
+      "source": "https://wordpress.org/about/features/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "Not applicable to WordPress core itself; the free software carries no security certification since it is not a hosted service. Certifications apply to individual hosting vendors (e.g., WordPress VIP holds SOC 2 Type I and FedRAMP Moderate; WP Engine holds SOC 2 Type II and ISO/IEC 27001:2013).",
+      "note": "This is a structural difference from hosted platforms, which can certify their own infrastructure; self-hosted WordPress's security posture depends on the chosen host and the site owner's own practices.",
+      "source": "https://wpvip.com/blog/soc2-type1-attestation/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "No automatic backups in core; requires a plugin (UpdraftPlus, BlogVault) or a host-provided backup feature (most managed-WordPress hosts include automated backups, but that is a hosting feature, not core software).",
+      "source": "https://developer.wordpress.org/advanced-administration/security/backup/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Core editor includes accessibility prompts (e.g., alt-text nudges, color-contrast warnings) and core itself is built to accessibility coding standards; \"Accessibility Ready\" is an official tag for themes meeting WordPress's baseline accessibility review (not full WCAG AA certification). Full WCAG compliance auditing/remediation requires third-party plugins (e.g., accessibility overlay/statement-generator tools) or manual development work.",
+      "note": "Core provides a foundation, not a complete accessibility solution.",
+      "source": "https://wordpress.org/about/accessibility/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "WordPress core ships translated in 70+ languages (the admin/software UI), but multi-language content on a single site (multiple language versions of the same page) is not native; requires a plugin, dominantly WPML (1.5M+ sites) or Polylang (800,000+ active installs).",
+      "source": "https://wordpress.org/about/features/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Not native to core, but standard once a multilingual plugin (WPML, Polylang) is installed; both provide structured translation-management workflows.",
+      "source": "https://polylang.pro/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Not native to core; both WPML and Polylang automatically generate hreflang tags and per-locale URL structures once installed, and integrate with major SEO plugins.",
+      "source": "https://polylang.pro/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Native RTL (right-to-left) language support built into WordPress core and the block editor for languages like Arabic and Hebrew; theme-level RTL stylesheet support (rtl.css / style-rtl.css) is a documented core convention.",
+      "source": "https://codex.wordpress.org/Right-to-Left_Language_Support",
+      "verified": "2026-07-08"
+    }
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "version": "0.2.0",
+  "updated": "2026-07-09",
+  "value_format": "Each platform attribute value in platforms/{slug}.json is an object: {\"value\": <typed value or null>, \"note\": \"optional terse context\", \"source\": \"URL (official docs/pricing preferred)\", \"verified\": \"YYYY-MM-DD\"}. null value = not yet verified; say why in note.",
+  "pricing_rules": "All prices USD, US market, annual-billing monthly equivalent unless noted. Editorial attributes (marked editorial:true) are SiteVersus judgments, not vendor claims: justify in note.",
+  "categories": [
+    {
+      "id": "overview",
+      "label": "Overview",
+      "scored": false
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing & Value",
+      "scored": true
+    },
+    {
+      "id": "editor",
+      "label": "Editor & Ease of Use",
+      "scored": true
+    },
+    {
+      "id": "design",
+      "label": "Design & Templates",
+      "scored": true
+    },
+    {
+      "id": "hosting",
+      "label": "Hosting & Infrastructure",
+      "scored": true
+    },
+    {
+      "id": "performance",
+      "label": "Performance",
+      "scored": true
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics & Insight",
+      "scored": true
+    },
+    {
+      "id": "seo",
+      "label": "SEO Controls",
+      "scored": true
+    },
+    {
+      "id": "content",
+      "label": "Content & Blogging",
+      "scored": true
+    },
+    {
+      "id": "ecommerce",
+      "label": "Ecommerce",
+      "scored": true
+    },
+    {
+      "id": "ownership",
+      "label": "Ownership & Lock-in",
+      "scored": true
+    },
+    {
+      "id": "extensibility",
+      "label": "Extensibility & Integrations",
+      "scored": true
+    },
+    {
+      "id": "ai",
+      "label": "AI & AEO",
+      "scored": true
+    },
+    {
+      "id": "collaboration",
+      "label": "Collaboration & Workflow",
+      "scored": true
+    },
+    {
+      "id": "support",
+      "label": "Support & Trust",
+      "scored": true
+    },
+    {
+      "id": "i18n",
+      "label": "Multilingual & Localization",
+      "scored": true
+    }
+  ],
+  "attributes": [
+    {
+      "id": "overview.vendor",
+      "label": "Vendor / maintainer",
+      "category": "overview",
+      "type": "text"
+    },
+    {
+      "id": "overview.launched",
+      "label": "Year launched",
+      "category": "overview",
+      "type": "number"
+    },
+    {
+      "id": "overview.type",
+      "label": "Platform type",
+      "category": "overview",
+      "type": "enum",
+      "options": [
+        "hosted-builder",
+        "hosted-cms",
+        "self-hosted-cms",
+        "headless-cms",
+        "ecommerce-platform"
+      ]
+    },
+    {
+      "id": "overview.open_source",
+      "label": "Open source",
+      "category": "overview",
+      "type": "boolean"
+    },
+    {
+      "id": "overview.license",
+      "label": "License",
+      "category": "overview",
+      "type": "text"
+    },
+    {
+      "id": "overview.best_for",
+      "label": "Best for (use cases)",
+      "category": "overview",
+      "type": "list"
+    },
+    {
+      "id": "overview.pricing_url",
+      "label": "Official pricing page",
+      "category": "overview",
+      "type": "url"
+    },
+    {
+      "id": "pricing.free_plan",
+      "label": "Free plan",
+      "category": "pricing",
+      "type": "boolean"
+    },
+    {
+      "id": "pricing.free_plan_limits",
+      "label": "Free plan limits",
+      "category": "pricing",
+      "type": "text"
+    },
+    {
+      "id": "pricing.free_trial",
+      "label": "Free trial",
+      "category": "pricing",
+      "type": "text"
+    },
+    {
+      "id": "pricing.entry_monthly_usd",
+      "label": "Cheapest plan with custom domain ($/mo)",
+      "category": "pricing",
+      "type": "number"
+    },
+    {
+      "id": "pricing.popular_monthly_usd",
+      "label": "Most-popular tier ($/mo)",
+      "category": "pricing",
+      "type": "number"
+    },
+    {
+      "id": "pricing.ecommerce_entry_monthly_usd",
+      "label": "Cheapest ecommerce plan ($/mo)",
+      "category": "pricing",
+      "type": "number"
+    },
+    {
+      "id": "pricing.remove_branding_tier",
+      "label": "Cheapest tier without platform branding",
+      "category": "pricing",
+      "type": "text"
+    },
+    {
+      "id": "pricing.renewal_pricing_differs",
+      "label": "Renewal price higher than intro",
+      "category": "pricing",
+      "type": "boolean"
+    },
+    {
+      "id": "pricing.money_back_days",
+      "label": "Money-back window (days)",
+      "category": "pricing",
+      "type": "number"
+    },
+    {
+      "id": "pricing.typical_total_cost_notes",
+      "label": "Hidden/total cost notes (plugins, hosting, apps)",
+      "category": "pricing",
+      "type": "text"
+    },
+    {
+      "id": "editor.model",
+      "label": "Editing model",
+      "category": "editor",
+      "type": "enum",
+      "options": [
+        "freeform-canvas",
+        "section-based",
+        "block-based",
+        "code-first",
+        "api-only"
+      ]
+    },
+    {
+      "id": "editor.drag_drop",
+      "label": "Drag-and-drop editing",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.inline_editing",
+      "label": "Inline (click-to-edit) content",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.undo_revision_history",
+      "label": "Undo / version history in editor",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.autosave",
+      "label": "Autosave",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.mobile_app_editing",
+      "label": "Mobile app editing",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.template_switch_safe",
+      "label": "Switch templates without content rebuild",
+      "category": "editor",
+      "type": "boolean"
+    },
+    {
+      "id": "editor.learning_curve",
+      "label": "Learning curve",
+      "category": "editor",
+      "type": "enum",
+      "options": [
+        "low",
+        "moderate",
+        "steep"
+      ],
+      "editorial": true
+    },
+    {
+      "id": "design.template_count",
+      "label": "Official templates (count)",
+      "category": "design",
+      "type": "number"
+    },
+    {
+      "id": "design.custom_fonts",
+      "label": "Custom font upload",
+      "category": "design",
+      "type": "boolean"
+    },
+    {
+      "id": "design.responsive_control",
+      "label": "Responsive behavior control",
+      "category": "design",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "breakpoint-editing",
+        "full-control"
+      ]
+    },
+    {
+      "id": "design.custom_css",
+      "label": "Custom CSS",
+      "category": "design",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "no"
+      ]
+    },
+    {
+      "id": "design.custom_js",
+      "label": "Custom JavaScript",
+      "category": "design",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "no"
+      ]
+    },
+    {
+      "id": "design.animations",
+      "label": "Native animation/interaction tools",
+      "category": "design",
+      "type": "boolean"
+    },
+    {
+      "id": "design.global_styles",
+      "label": "Global styles / design tokens",
+      "category": "design",
+      "type": "boolean"
+    },
+    {
+      "id": "design.design_flexibility",
+      "label": "Design flexibility",
+      "category": "design",
+      "type": "enum",
+      "options": [
+        "template-bound",
+        "moderate",
+        "unconstrained"
+      ],
+      "editorial": true
+    },
+    {
+      "id": "hosting.managed_included",
+      "label": "Managed hosting included",
+      "category": "hosting",
+      "type": "boolean"
+    },
+    {
+      "id": "hosting.self_host_option",
+      "label": "Self-hosting option",
+      "category": "hosting",
+      "type": "boolean"
+    },
+    {
+      "id": "hosting.update_burden",
+      "label": "Software update burden",
+      "category": "hosting",
+      "type": "enum",
+      "options": [
+        "managed",
+        "hybrid",
+        "self-managed"
+      ]
+    },
+    {
+      "id": "hosting.cdn_included",
+      "label": "CDN included",
+      "category": "hosting",
+      "type": "boolean"
+    },
+    {
+      "id": "hosting.free_ssl",
+      "label": "Free SSL",
+      "category": "hosting",
+      "type": "boolean"
+    },
+    {
+      "id": "hosting.uptime_sla",
+      "label": "Uptime SLA",
+      "category": "hosting",
+      "type": "text"
+    },
+    {
+      "id": "hosting.bandwidth_storage_limits",
+      "label": "Bandwidth/storage limits",
+      "category": "hosting",
+      "type": "text"
+    },
+    {
+      "id": "hosting.static_export",
+      "label": "Static export",
+      "category": "hosting",
+      "type": "boolean"
+    },
+    {
+      "id": "performance.cwv_pass_rate",
+      "label": "% of real sites passing Core Web Vitals (CrUX)",
+      "category": "performance",
+      "type": "number",
+      "help": "HTTP Archive CWV Technology Report, origins with good CWV, latest month available"
+    },
+    {
+      "id": "performance.image_optimization",
+      "label": "Image optimization (compression/next-gen formats)",
+      "category": "performance",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "manual",
+        "no"
+      ]
+    },
+    {
+      "id": "performance.responsive_images",
+      "label": "Responsive images (srcset) + LQIP/blur placeholders",
+      "category": "performance",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "manual",
+        "no"
+      ]
+    },
+    {
+      "id": "performance.lazy_loading",
+      "label": "Lazy loading",
+      "category": "performance",
+      "type": "boolean"
+    },
+    {
+      "id": "performance.caching_control",
+      "label": "Cache control for site owner",
+      "category": "performance",
+      "type": "boolean"
+    },
+    {
+      "id": "analytics.builtin",
+      "label": "Built-in analytics dashboard",
+      "category": "analytics",
+      "type": "enum",
+      "options": [
+        "native",
+        "basic",
+        "none"
+      ]
+    },
+    {
+      "id": "analytics.privacy_first",
+      "label": "Privacy-first / cookieless analytics",
+      "category": "analytics",
+      "type": "boolean"
+    },
+    {
+      "id": "analytics.session_replay",
+      "label": "Session replay",
+      "category": "analytics",
+      "type": "enum",
+      "options": [
+        "native",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "analytics.heatmaps",
+      "label": "Heatmaps",
+      "category": "analytics",
+      "type": "enum",
+      "options": [
+        "native",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "seo.title_meta_editable",
+      "label": "Editable title/meta description",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.slug_editable",
+      "label": "Editable URL slugs",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.url_structure_constraints",
+      "label": "Forced URL structure constraints",
+      "category": "seo",
+      "type": "text"
+    },
+    {
+      "id": "seo.redirects_301",
+      "label": "301 redirects",
+      "category": "seo",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "plugin",
+        "no"
+      ]
+    },
+    {
+      "id": "seo.canonical_control",
+      "label": "Canonical tag control",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.robots_txt_editable",
+      "label": "Editable robots.txt",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.xml_sitemap",
+      "label": "XML sitemap",
+      "category": "seo",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "configurable",
+        "plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "seo.structured_data",
+      "label": "Structured data (schema.org)",
+      "category": "seo",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "manual-json-ld",
+        "plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "seo.hreflang",
+      "label": "hreflang support",
+      "category": "seo",
+      "type": "enum",
+      "options": [
+        "native",
+        "manual",
+        "plugin",
+        "no"
+      ]
+    },
+    {
+      "id": "seo.social_meta_og",
+      "label": "Open Graph / social meta control",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.noindex_per_page",
+      "label": "Per-page noindex",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "seo.image_alt_editable",
+      "label": "Image alt text control",
+      "category": "seo",
+      "type": "boolean"
+    },
+    {
+      "id": "content.blog_native",
+      "label": "Native blog engine",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.custom_content_types",
+      "label": "Custom content types / collections",
+      "category": "content",
+      "type": "enum",
+      "options": [
+        "native",
+        "plugin",
+        "no"
+      ]
+    },
+    {
+      "id": "content.taxonomies",
+      "label": "Categories/tags/taxonomies",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.scheduling",
+      "label": "Content scheduling",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.revisions",
+      "label": "Content revisions/rollback",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.multi_author",
+      "label": "Multi-author support",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.rss",
+      "label": "RSS feeds",
+      "category": "content",
+      "type": "boolean"
+    },
+    {
+      "id": "content.content_api",
+      "label": "Content API",
+      "category": "content",
+      "type": "enum",
+      "options": [
+        "read-write",
+        "read-only",
+        "plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "content.forms",
+      "label": "Native form builder",
+      "category": "content",
+      "type": "enum",
+      "options": [
+        "native",
+        "plan-gated",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "content.membership",
+      "label": "Membership / gated content",
+      "category": "content",
+      "type": "enum",
+      "options": [
+        "native",
+        "plugin",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "ecommerce.native",
+      "label": "Ecommerce capability",
+      "category": "ecommerce",
+      "type": "enum",
+      "options": [
+        "native",
+        "app-addon",
+        "plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "ecommerce.product_limits",
+      "label": "Product limits by plan",
+      "category": "ecommerce",
+      "type": "text"
+    },
+    {
+      "id": "ecommerce.platform_transaction_fee",
+      "label": "Platform transaction fees",
+      "category": "ecommerce",
+      "type": "text"
+    },
+    {
+      "id": "ecommerce.payment_gateways",
+      "label": "Payment gateways",
+      "category": "ecommerce",
+      "type": "text"
+    },
+    {
+      "id": "ecommerce.digital_products",
+      "label": "Digital products",
+      "category": "ecommerce",
+      "type": "boolean"
+    },
+    {
+      "id": "ecommerce.subscriptions_recurring",
+      "label": "Subscriptions / recurring payments",
+      "category": "ecommerce",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "ecommerce.multi_currency",
+      "label": "Multi-currency selling",
+      "category": "ecommerce",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "ecommerce.pos",
+      "label": "Point of sale",
+      "category": "ecommerce",
+      "type": "boolean"
+    },
+    {
+      "id": "ecommerce.abandoned_cart",
+      "label": "Abandoned cart recovery",
+      "category": "ecommerce",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "app",
+        "no"
+      ]
+    },
+    {
+      "id": "ecommerce.shipping_tax_tools",
+      "label": "Shipping & tax tools",
+      "category": "ecommerce",
+      "type": "text"
+    },
+    {
+      "id": "ownership.content_export",
+      "label": "Content export",
+      "category": "ownership",
+      "type": "enum",
+      "options": [
+        "full",
+        "partial",
+        "none"
+      ]
+    },
+    {
+      "id": "ownership.export_formats",
+      "label": "Export formats",
+      "category": "ownership",
+      "type": "text"
+    },
+    {
+      "id": "ownership.design_export",
+      "label": "Design/site export (take the built site elsewhere)",
+      "category": "ownership",
+      "type": "enum",
+      "options": [
+        "full",
+        "partial",
+        "none"
+      ]
+    },
+    {
+      "id": "ownership.domain_portable",
+      "label": "Domain freely portable",
+      "category": "ownership",
+      "type": "boolean"
+    },
+    {
+      "id": "ownership.hosting_portable",
+      "label": "Site can run off-platform",
+      "category": "ownership",
+      "type": "boolean"
+    },
+    {
+      "id": "ownership.api_full_content_access",
+      "label": "Full content access via API",
+      "category": "ownership",
+      "type": "boolean"
+    },
+    {
+      "id": "ownership.lock_in_risk",
+      "label": "Lock-in risk",
+      "category": "ownership",
+      "type": "enum",
+      "options": [
+        "low",
+        "moderate",
+        "high"
+      ],
+      "editorial": true
+    },
+    {
+      "id": "extensibility.app_marketplace_size",
+      "label": "App/plugin marketplace size",
+      "category": "extensibility",
+      "type": "text"
+    },
+    {
+      "id": "extensibility.public_api",
+      "label": "Public API",
+      "category": "extensibility",
+      "type": "boolean"
+    },
+    {
+      "id": "extensibility.webhooks",
+      "label": "Webhooks",
+      "category": "extensibility",
+      "type": "boolean"
+    },
+    {
+      "id": "extensibility.custom_code_embed",
+      "label": "Custom code embeds",
+      "category": "extensibility",
+      "type": "enum",
+      "options": [
+        "yes",
+        "plan-gated",
+        "no"
+      ]
+    },
+    {
+      "id": "extensibility.dev_framework",
+      "label": "Developer framework/stack",
+      "category": "extensibility",
+      "type": "text"
+    },
+    {
+      "id": "extensibility.cli_tooling",
+      "label": "CLI / dev tooling",
+      "category": "extensibility",
+      "type": "boolean"
+    },
+    {
+      "id": "extensibility.zapier_make",
+      "label": "Zapier/Make support",
+      "category": "extensibility",
+      "type": "boolean"
+    },
+    {
+      "id": "extensibility.native_integrations_notes",
+      "label": "Notable native integrations",
+      "category": "extensibility",
+      "type": "text"
+    },
+    {
+      "id": "ai.site_generation",
+      "label": "AI site generation",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.copy_assistant",
+      "label": "AI writing assistant",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.image_tools",
+      "label": "AI image tools",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.seo_assist",
+      "label": "AI SEO assistance",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.aeo_ready",
+      "label": "AEO readiness (structured for AI answer engines)",
+      "category": "ai",
+      "type": "enum",
+      "options": [
+        "strong",
+        "partial",
+        "weak"
+      ],
+      "editorial": true
+    },
+    {
+      "id": "ai.llms_txt",
+      "label": "llms.txt support",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.crawler_control",
+      "label": "AI crawler control (GPTBot/ClaudeBot/etc.)",
+      "category": "ai",
+      "type": "enum",
+      "options": [
+        "granular",
+        "basic",
+        "no"
+      ]
+    },
+    {
+      "id": "ai.mcp_server",
+      "label": "MCP server for AI agents",
+      "category": "ai",
+      "type": "boolean"
+    },
+    {
+      "id": "ai.notable",
+      "label": "Notable AI capabilities/limits",
+      "category": "ai",
+      "type": "text"
+    },
+    {
+      "id": "collaboration.roles_permissions",
+      "label": "Roles & permissions",
+      "category": "collaboration",
+      "type": "enum",
+      "options": [
+        "granular",
+        "basic",
+        "single-user"
+      ]
+    },
+    {
+      "id": "collaboration.multisite",
+      "label": "Multiple sites per account",
+      "category": "collaboration",
+      "type": "enum",
+      "options": [
+        "unlimited",
+        "limited",
+        "single"
+      ]
+    },
+    {
+      "id": "collaboration.concurrent_editing",
+      "label": "Concurrent editing",
+      "category": "collaboration",
+      "type": "boolean"
+    },
+    {
+      "id": "collaboration.approval_workflow",
+      "label": "Editorial approval workflow",
+      "category": "collaboration",
+      "type": "enum",
+      "options": [
+        "native",
+        "plugin",
+        "no"
+      ]
+    },
+    {
+      "id": "collaboration.staging_preview",
+      "label": "Staging / preview environments",
+      "category": "collaboration",
+      "type": "enum",
+      "options": [
+        "staging-env",
+        "preview-only",
+        "none"
+      ]
+    },
+    {
+      "id": "collaboration.commenting",
+      "label": "In-editor commenting",
+      "category": "collaboration",
+      "type": "boolean"
+    },
+    {
+      "id": "collaboration.audit_log",
+      "label": "Audit log",
+      "category": "collaboration",
+      "type": "boolean"
+    },
+    {
+      "id": "support.channels",
+      "label": "Support channels",
+      "category": "support",
+      "type": "text"
+    },
+    {
+      "id": "support.support_24_7",
+      "label": "24/7 support",
+      "category": "support",
+      "type": "boolean"
+    },
+    {
+      "id": "support.docs_quality",
+      "label": "Documentation quality",
+      "category": "support",
+      "type": "enum",
+      "options": [
+        "excellent",
+        "good",
+        "thin"
+      ],
+      "editorial": true
+    },
+    {
+      "id": "support.community_size",
+      "label": "Community size",
+      "category": "support",
+      "type": "text"
+    },
+    {
+      "id": "support.certifications",
+      "label": "Security certifications (SOC 2, ISO)",
+      "category": "support",
+      "type": "text"
+    },
+    {
+      "id": "support.backups_restore",
+      "label": "Backups & restore",
+      "category": "support",
+      "type": "enum",
+      "options": [
+        "automatic",
+        "manual",
+        "plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "support.accessibility_tooling",
+      "label": "Accessibility tooling",
+      "category": "support",
+      "type": "text"
+    },
+    {
+      "id": "i18n.multilingual",
+      "label": "Multilingual sites",
+      "category": "i18n",
+      "type": "enum",
+      "options": [
+        "native",
+        "app-plugin",
+        "none"
+      ]
+    },
+    {
+      "id": "i18n.translation_workflow",
+      "label": "Translation workflow",
+      "category": "i18n",
+      "type": "boolean"
+    },
+    {
+      "id": "i18n.multi_locale_seo",
+      "label": "Localized SEO (per-locale URLs, hreflang)",
+      "category": "i18n",
+      "type": "boolean"
+    },
+    {
+      "id": "i18n.rtl",
+      "label": "RTL language support",
+      "category": "i18n",
+      "type": "boolean"
+    }
+  ]
+}

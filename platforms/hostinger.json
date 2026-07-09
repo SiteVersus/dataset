@@ -1,0 +1,730 @@
+{
+  "slug": "hostinger",
+  "name": "Hostinger Website Builder",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Hostinger International Ltd.",
+      "note": "Hostinger Website Builder is a product of Hostinger, a privately held global hosting company (Lithuanian-founded, HQ registered in Cyprus). The builder began life as Zyro (launched 2019 as a Hostinger-backed side project), fully merged into and rebranded as Hostinger Website Builder by April 2024; Zyro sales/service are discontinued.",
+      "source": "https://www.hostinger.com/blog/zyro-joins-forces-with-hostinger",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2019,
+      "note": "Launched 2019 as Zyro, a Hostinger-incubated drag-and-drop builder; rebranded/merged into Hostinger Website Builder by April 2024. Reporting the original product launch year per SiteVersus convention.",
+      "source": "https://www.hostinger.com/blog/zyro-joins-forces-with-hostinger",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Fully hosted, managed drag-and-drop site builder bundled with Hostinger hosting plans. Distinct from Hostinger Horizons (AI \"vibe coding\" app builder) and from Hostinger's separate WordPress/shared hosting products.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary SaaS, bundled with Hostinger hosting subscription; no source license and no self-hosting of the builder itself.",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Budget-conscious small businesses and freelancers wanting a low-cost all-in-one builder plus hosting bundle",
+        "Simple online stores up to 1,000 products with zero platform transaction fees",
+        "Users who want AI-generated first drafts (site copy, images, logo, blog posts) to speed up setup",
+        "Portfolio, small business, and landing-page sites that don't need advanced SEO controls (no native robots.txt/canonical/redirects) or deep customization"
+      ],
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.hostinger.com/website-builder",
+      "note": "A dedicated /website-builder/pricing URL returns a 404; pricing is presented inline on the main Website Builder product page.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No permanent free tier; Hostinger offers a 14-day free trial of paid plans instead.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Not applicable, no free plan exists.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "14-day free trial on Website Builder plans, plus a separate 30-day money-back guarantee after purchase.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 2.99,
+      "note": "Premium Website Builder plan, promotional price shown for long-term (48-month) commitment; includes a free custom domain for the first year. Regular (non-promo) list price is $11.99/mo; renews at $10.99/mo after the first term. See pricing.renewal_pricing_differs.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 3.79,
+      "note": "Business Website Builder plan, marked \"Most Popular\" on Hostinger's own pricing table; promotional price at 48-month commitment. Regular list price $18.99/mo, renews at $16.99/mo.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 3.79,
+      "note": "Business Website Builder is the cheapest plan with ecommerce (sell up to 1,000 products, 0% platform transaction fee); the Premium plan cannot sell online.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Premium Website Builder (cheapest paid plan, $2.99/mo promo). Since there is no free plan, all paid tiers are ad/branding-free by default.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Confirmed intro-vs-renewal gap on official pricing: Premium promo $2.99/mo (48-month term) renews at $10.99/mo; Business promo $3.79/mo renews at $16.99/mo, both roughly 3-4x the promotional rate. Promotional prices also require paying for the full multi-year term upfront (e.g., $143.52 or $181.92 at once), not a low recurring monthly charge.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Advertised per-month prices require paying the full 48-month term upfront (e.g., $143.52 or $181.92 in one charge); renewal rates after the first term are roughly 3-4x the promo rate. Free domain and email mailboxes are free for year one only, then bill separately at renewal. No platform transaction fee on Business-plan ecommerce, but Stripe/PayPal/dLocal Go processing fees still apply per transaction. Shorter billing terms (monthly/annual) exist but list at meaningfully higher per-month rates than the multi-year promo used here.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "Drag-and-drop editor built around sections and pre-designed blocks/elements within a fixed template structure; not a fully freeform absolute-position canvas.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text and elements directly on the canvas, consistent across desktop and mobile browser editing.",
+      "source": "https://www.hostinger.com/support/6475658-hostinger-website-builder-how-to-edit-the-mobile-version-of-a-website/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Automatic backups/versions are created on publish and on each subsequent update (kept for 30 days), viewable and restorable from a backup manager panel. This functions as version history, though Hostinger's own docs frame it as \"backups\" rather than a dedicated undo/history feature, and there's no confirmed granular in-session undo stack.",
+      "source": "https://www.hostinger.com/support/6436203-hostinger-website-builder-how-to-create-and-restore-website-backups/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": null,
+      "note": "Could not confirm continuous autosave-while-editing from official docs; confirmed automatic backup snapshots occur on publish/update (see editor.undo_revision_history), but whether in-progress edits autosave before an explicit save/update action was not verified in official sources.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Mobile editing works via a responsive browser-based editor (no separate app required, described by Hostinger as feeling app-like) that supports full page building, plus a dedicated Hostinger mobile app (iOS/Android) for analytics, basic content edits, and blog post management; deeper design/ecommerce management remains desktop-oriented.",
+      "source": "https://www.hostinger.com/support/6475658-hostinger-website-builder-how-to-edit-the-mobile-version-of-a-website/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Confirmed: once a template is chosen and the site created, you cannot switch to a different template while keeping content structure. Changing designs requires building a new site with the new template and manually re-adding/transferring content (or disconnecting/reconnecting the domain), a known limitation shared with several hosted builders (e.g., Wix).",
+      "source": "https://www.hostinger.com/support/6475646-hostinger-website-builder-how-to-customize-a-website-template/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: AI site generation (describe your business, get a starter site) plus a simple drag-and-drop block editor make first-site setup fast for non-technical users; the tradeoff is very limited advanced control (no template switching, no robots.txt/canonical, basic collaboration), which keeps the learning curve low precisely because there's less to learn.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 300,
+      "note": "Hostinger consistently advertises \"300+\" designer-made templates across ~20 categories (portfolio, business, ecommerce, blog, resume, wedding, restaurant, etc.) on its own marketing pages.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": null,
+      "note": "Could not confirm from official Hostinger docs in this research pass whether arbitrary custom font file upload is supported (vs. a curated font library only). Flagging null rather than guessing; the built-in font library is extensive but a dedicated custom-font-upload feature page was not found.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Site is auto-optimized for mobile, but the builder provides a distinct, separately editable mobile version/view (adjust layout, hide elements, reorder) rather than a single fully-automatic responsive render or a full multi-breakpoint system with cascading custom breakpoints.",
+      "source": "https://www.hostinger.com/support/6475658-hostinger-website-builder-how-to-edit-the-mobile-version-of-a-website/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom CSS can be added via the Custom code integration field (placed in the document <head> using <style> tags); available without an explicit higher-plan gate documented, though it does require a published site with a connected domain in practice for most custom-code use cases.",
+      "source": "https://www.hostinger.com/support/6445594-website-builder-how-to-integrate-custom-code",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Custom JavaScript can be embedded via the same Custom code / Embed code mechanism (script/iframe/noscript tags placed at end of body, or head-targeted with a data-render-head attribute); no plan-specific gate was documented for this feature itself.",
+      "source": "https://www.hostinger.com/support/6445594-website-builder-how-to-integrate-custom-code",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Editor includes native style controls covering colors, fonts, buttons, and animations as part of standard site customization.",
+      "source": "https://www.hostinger.com/support/6475658-hostinger-website-builder-how-to-edit-the-mobile-version-of-a-website/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Site-wide style settings (colors, fonts, buttons) are configurable at the site level and applied across pages, though this is template-bound rather than a formal design-token system.",
+      "source": "https://www.hostinger.com/support/6475658-hostinger-website-builder-how-to-edit-the-mobile-version-of-a-website/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial judgment: the block/section-based editor, combined with a hard template lock-in (no safe template switching) and a curated template library, makes this one of the more constrained builders in the comparison set, closer to Squarespace/Weebly than to freeform tools like Wix Editor or code-first platforms.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Website Builder plans bundle managed Hostinger hosting; there is no unbundled \"builder-only\" SKU.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "The builder produces a site that runs only on Hostinger's platform; no mechanism exists to self-host or export the built site to run elsewhere (see ownership.design_export).",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Hosting plans include CDN as part of the bundled infrastructure per Hostinger's own hosting plan feature lists.",
+      "source": "https://www.hostinger.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Unlimited free SSL certificates included on all plans.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.9% uptime guarantee (allows up to ~43 minutes downtime/month); account credit offered if not met. Framed by Hostinger as a guarantee/commitment rather than a formal enterprise SLA document.",
+      "source": "https://www.hostinger.com/blog/uptime-guarantee",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Premium Website Builder: 20 GB SSD storage, up to 3 websites. Business Website Builder: 50 GB storage, up to 50 websites. Bandwidth is not separately capped/advertised as a hard limit on Website Builder plans in the way storage and site counts are.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No static HTML/asset export of the built site; leaving the platform requires manual content copy (text/images) or a lossy export to WordPress that drops style, layout, store, integrations, forms, and SEO settings (see ownership.design_export).",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 58.5,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API (technology 'Hostinger Website Builder'): combined 58.5% (desktop 1,124/1,440 = 78.1%, mobile 4,546/8,258 = 55.0%). Mobile-heavy sample pulls the combined figure down. Legacy 'Zyro' tag is stale (last data April 2023) and excluded.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Hostinger%20Website%20Builder&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Hostinger's CDN automatically converts images to WebP ('approximately 30% smaller than JPEG without losing quality') and automatically determines the best image width/quality for desktop vs. mobile; for Website Builder specifically this is unconditional and cannot be modified by the site owner (unlike WordPress/PHP hosting on the same CDN, where it is a togglable setting). Note: format conversion and compression happen at the CDN delivery layer, not the editor/media-library level.",
+      "source": "https://www.hostinger.com/support/7935917-hostinger-cdn-website-optimization",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Confirmed automatic device-appropriate image sizing ('images automatically adapt, slightly stretch or shrink, depending on your website visitor's device properties') plus automatic CDN-level WebP conversion and automatic width/quality selection per device. LQIP/blur-up placeholders and explicit srcset/sizes markup were not confirmed by name in official docs.",
+      "source": "https://www.hostinger.com/support/6466243-website-builder-responsive-web-design-and-image-size",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Could not confirm explicit official documentation of lazy-loading behavior for images/media specifically. Given automatic performance optimization is claimed broadly, lazy loading is plausible but not directly verified in official sources during this pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No official documentation found giving site owners direct cache-control configuration for Website Builder sites; caching/performance is handled automatically by the platform with no owner-facing controls identified.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page and per-post meta titles/descriptions editable via SEO settings, with an AI SEO Assistant to help draft them; recommended title length up to 60 characters.",
+      "source": "https://www.hostinger.com/support/6466356-hostinger-website-builder-how-to-add-meta-titles-and-descriptions/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Per-page URL editing is available within SEO/page settings.",
+      "source": "https://www.hostinger.com/support/6466320-hostinger-website-builder-seo-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Standard pages use editable slugs, but blog and store sit under builder-controlled URL patterns similar to other hosted builders; no official doc enumerating exact forced prefixes was found in this pass, so this is not fully verified beyond the general per-page slug editability confirmed above.",
+      "source": "https://www.hostinger.com/support/6466320-hostinger-website-builder-seo-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "no",
+      "note": "Confirmed via Hostinger's own support documentation on common Google Search Console warnings: Hostinger Website Builder has no built-in 301 redirect management. Hostinger's own guidance for fixing duplicate-content/canonical GSC warnings is to use a third-party workaround (Cloudflare Page Rules), not a native feature.",
+      "source": "https://www.hostinger.com/support/6493053-hostinger-website-builder-common-warnings-in-google-search-console/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": false,
+      "note": "Confirmed via official Hostinger support content: canonical tag control is explicitly called out as not yet supported on Hostinger Website Builder, contributing to \"Duplicate without user-selected canonical\" warnings in Google Search Console, which Hostinger recommends resolving via external (Cloudflare) redirects instead.",
+      "source": "https://www.hostinger.com/support/6493053-hostinger-website-builder-common-warnings-in-google-search-console/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "Confirmed via official Hostinger support documentation: \"Websites created with Hostinger Website Builder don't have robots.txt files.\" This is a documented, verified absence, not an assumption. Note this is distinct from the separate Hostinger Horizons product and from an opt-in llms.txt toggle, which IS available on Website Builder (Website Settings > General > Web2Agent > Enable LLMs.txt).",
+      "source": "https://www.hostinger.com/support/6493053-hostinger-website-builder-common-warnings-in-google-search-console/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Sitemap auto-generated and auto-updated on every site update, available at domain.tld/sitemap.xml with no manual configuration required or offered.",
+      "source": "https://www.hostinger.com/support/6491673-hostinger-website-builder-website-s-sitemap/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "none",
+      "note": "No official Hostinger documentation found describing automatic or manual JSON-LD/schema.org structured data output for Website Builder pages, products, or blog posts. Given the platform doesn't support canonical tags or robots.txt either, this is consistent with a generally thin native technical-SEO layer; flagging as a verified-absence-by-omission rather than an explicit \"not supported\" statement, since no official source directly addresses it either way.",
+      "source": "https://www.hostinger.com/support/6466320-hostinger-website-builder-seo-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "no",
+      "note": "The built-in multilingual feature (duplicates pages/content per added language, plus an HTML lang attribute setting) does not include automatic hreflang tag generation per official/community-verified behavior; third-party tools (e.g., Linguise) are positioned specifically to add hreflang support that the native builder lacks.",
+      "source": "https://www.hostinger.com/support/6435770-hostinger-website-builder-how-to-add-more-languages/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "SEO settings include preview image / social share controls alongside meta title and description per Hostinger's SEO settings documentation (referenced as \"preview images\" in related outdated-metadata support content).",
+      "source": "https://www.hostinger.com/support/6575874-website-builder-outdated-titles-descriptions-and-preview-images-of-website-pages",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page \"Hide from search engines\" / search visibility toggle is available in page SEO settings; enabling it also removes the page from the sitemap.",
+      "source": "https://www.hostinger.com/support/6493053-hostinger-website-builder-common-warnings-in-google-search-console/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Image alt text is configurable per image element as part of standard SEO settings.",
+      "source": "https://www.hostinger.com/support/6466320-hostinger-website-builder-seo-settings/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Built-in blog engine with block-based post editor and categories; explicitly described by Hostinger as covering \"blogging basics.\"",
+      "source": "https://www.hostinger.com/support/6462842-hostinger-website-builder-how-to-create-a-blog/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "No official documentation of a custom content type / collections system (comparable to Wix CMS or WordPress custom post types) was found for Hostinger Website Builder; the platform's structured content is limited to fixed built-in types (pages, blog posts, store products).",
+      "source": "https://support.hostinger.com/en/collections/3587143-website-builder",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog posts support an unlimited number of categories (multi-category assignment supported); however, official docs confirm blog post tags are NOT supported, a notable gap versus most competitors' full category+tag taxonomy.",
+      "source": "https://www.hostinger.com/support/6491536-hostinger-website-builder-how-to-categorize-blog-posts/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Blog posts can be scheduled for future publication via a toggle in post General settings.",
+      "source": "https://www.hostinger.com/support/6491429-website-builder-how-to-schedule-a-blog-post",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Automatic backups on publish/each update, retained 30 days, restorable from a version list; functions as a content revision/rollback mechanism (see editor.undo_revision_history for detail).",
+      "source": "https://www.hostinger.com/support/6436203-hostinger-website-builder-how-to-create-and-restore-website-backups/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": null,
+      "note": "Could not confirm per-author attribution/profiles for blog posts (vs. simple multi-collaborator site access) from official docs in this pass. Collaborator access exists at the whole-site level (see collaboration.roles_permissions) but a distinct blog-author-profile system was not verified either way.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": null,
+      "note": "Could not confirm from official documentation whether Hostinger Website Builder blogs generate an RSS feed. Flagging null rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "none",
+      "note": "No official documentation of a public content API for Website Builder was found; the integrations support page lists only marketing/analytics script integrations (Google Analytics, Hotjar, Facebook Pixel, GTM, AdSense, AdMob, WhatsApp, custom code), not a content read/write API.",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Built-in online store module included on the Business Website Builder plan and above; not a bolt-on plugin.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Up to 1,000 products on the Business Website Builder plan, spanning physical products, digital products, services/appointments, and donations with multiple variants.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "0% platform transaction fee advertised on the Business plan (\"zero transaction fees, keep 100% profits\"); standard third-party payment processor fees (Stripe/PayPal/dLocal Go) still apply per transaction.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe, PayPal, and dLocal Go as the three core payment gateways, collectively supporting 100+ payment methods (cards, Apple Pay, Google Wallet, Klarna where available by region/currency) across 100+ countries per Hostinger's own marketing claim.",
+      "source": "https://www.hostinger.com/support/6538413-hostinger-website-builder-online-payment-gateways/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Digital product sales supported with automatic delivery/download email on purchase.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "No native subscriptions/recurring billing support was confirmed for the standard Hostinger Website Builder store; recurring/subscription payment functionality is documented for the separate Hostinger Horizons product, not the Website Builder ecommerce module.",
+      "source": "https://www.hostinger.com/blog/hostinger-horizons-subscriptions",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Confirmed limitation: a store can be set up with only one selling currency (tied to the connected payment gateway), not simultaneous multi-currency checkout.",
+      "source": "https://www.hostinger.com/support/6815760-website-builder-supported-currencies-in-the-online-store",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No native point-of-sale capability; confirmed as a gap versus competitors like Shopify that offer built-in POS/omnichannel selling.",
+      "source": "https://www.hostinger.com/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Native automated abandoned-cart reminder emails included in the store toolset.",
+      "source": "https://www.hostinger.com/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Shipping: unlimited shipping zones, up to 25 shipping options per zone, flat-rate pricing configurable by order price or weight with optional min/max conditions; no real-time carrier rate integration (UPS/FedEx/USPS). Tax: fully manual, create tax zones/regions and assign flat rates per country, with a simple toggle for taxing shipping; no automated tax calculation, no per-product/category tax rates, and no compliance automation (e.g., no Avalara-grade tooling).",
+      "source": "https://www.hostinger.com/support/7055016-hostinger-website-builder-shipping-based-on-the-order-price-or-weight/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Exporting to WordPress carries over regular pages, text, and images/files, but explicitly does NOT carry over site style/layout, the online store, integrations, forms, form submissions, or SEO settings. Otherwise, content must be copied manually (select/copy text, right-click-save images); there is no bulk structured export (e.g., CSV) confirmed for products/blog posts as some competitors offer.",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "One-way, lossy export/migration path to Hostinger-hosted WordPress (pages, text, images/files only). No CSV/XML/JSON structured export, and no full site package export format exists.",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Confirmed no mechanism to export the built site's design, layout, or code to run elsewhere; leaving the platform means manually recreating the design on a new system. Builder-to-builder account transfers are also confirmed unavailable (sites built with Website Builder or Horizons cannot even be moved between Hostinger accounts).",
+      "source": "https://www.hostinger.com/support/11767392-hostinger-website-builder-moving-your-content/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains registered or connected through Hostinger are portable subject to standard registrar transfer rules; the free first-year domain applies only to new registrations through Hostinger.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The built site cannot run off Hostinger's platform; this is the same architectural lock-in pattern as hosting.self_host_option and ownership.design_export.",
+      "source": "https://www.hostinger.com/support/6639802-how-to-switch-from-hostinger-website-builder-to-wordpress-or-another-content-management-system/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "No public content API exists for programmatic read/write access to pages, blog posts, or store data (see content.content_api).",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: no self-hosting, no design/site export, no template switching, a lossy one-way WordPress export path that drops store/forms/style/SEO settings entirely, and no full content API combine to make this one of the highest lock-in risk platforms in the comparison set, more restrictive than Wix (which at least offers CSV export of structured data) and comparable to or worse than Squarespace.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "No dedicated third-party app marketplace; extensibility is limited to a short, fixed list of built-in integrations (Google Analytics, Hotjar, Facebook Pixel, Google Tag Manager, Google AdSense, Google AdMob, WhatsApp) plus a generic custom-code embed field. This is a materially smaller extensibility surface than app-marketplace platforms like Wix, Shopify, or WordPress.",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": false,
+      "note": "No official public API documentation for Hostinger Website Builder was found; Hostinger's developer-facing APIs (documented separately) cover hosting/VPS/DNS account management, not Website Builder site content.",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native webhook trigger/receiver system documented for Website Builder itself; any \"webhook\" workflows found in research referred to generic Zapier Catch Hook usage on the Zapier side, not a Hostinger-native webhook feature.",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom HTML/CSS/JS embeddable via the Integrations > Custom code field (head-targeted for meta/link/style tags, body-end for script/iframe/noscript), no plan-specific gate documented.",
+      "source": "https://www.hostinger.com/support/6445594-website-builder-how-to-integrate-custom-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "None. Hostinger Website Builder is a closed, template/block-based visual editor with no exposed developer framework, SDK, or theming language; custom code is limited to embedded snippets, not a build system.",
+      "source": "https://www.hostinger.com/support/6445594-website-builder-how-to-integrate-custom-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI or local development tooling exists for Website Builder; it is a browser-only hosted editor.",
+      "source": "https://www.hostinger.com/support/6445594-website-builder-how-to-integrate-custom-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Zapier connectivity exists via generic webhook catch/send patterns (Webhooks by Zapier), rather than a dedicated official Hostinger Website Builder Zapier app with native triggers/actions. No official Make.com integration was confirmed.",
+      "source": "https://zapier.com/apps/webhook/integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Limited, fixed integration list: Google Analytics, Google Tag Manager, Google AdSense, Google AdMob, Meta/Facebook Pixel, Hotjar, and WhatsApp. No native CRM, email marketing platform, or review-widget integrations were documented beyond Hostinger's own bundled AI email tool (Hostinger Reach).",
+      "source": "https://www.hostinger.com/support/6463270-website-builder-how-to-add-integrations",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "AI website generator builds a full starter site (including product pages, forms, booking features per Hostinger's own description) from a natural-language business description.",
+      "source": "https://www.hostinger.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI text tools generate/edit page copy, product descriptions, blog posts (up to ~2,000 words, multiple tone options), and emails.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI Image Generator (text-to-image) and AI Logo Maker; image generation became free (credit system removed) as of September 2025 per Hostinger's own product updates.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "AI SEO Assistant helps generate SEO titles, meta descriptions, and keywords directly within SEO settings.",
+      "source": "https://www.hostinger.com/support/6466320-hostinger-website-builder-seo-settings/",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Broad but generalist AI toolkit (site generation, copy, images, logo, blog posts, SEO titles/descriptions) bundled at a low price point, which is a differentiator versus pricier competitors. Caveat: the underlying technical SEO layer the AI SEO Assistant operates within is thin (no robots.txt, no canonical tags, no structured data confirmed), so AI-optimized metadata sits on top of a platform with real native SEO gaps. AI-generated output still needs human review; Hostinger does not publish independent quality benchmarks.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "Website collaborators can be invited to a single site, but confirmed to all share the same editing access level rather than granular per-role permissions (contrast with Hostinger Horizons, which does have Owner/Administrator/Editor/Viewer roles; that granularity is NOT present in the standard Website Builder).",
+      "source": "https://www.hostinger.com/support/1583777-how-to-share-access-to-your-account-at-hostinger/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "Could not confirm true real-time simultaneous multi-user editing on the same site from official documentation. Flagging null rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native editorial review/approval-before-publish workflow was found; all collaborators share the same edit/publish-level access (see collaboration.roles_permissions), which is inconsistent with a formal approval gate.",
+      "source": "https://www.hostinger.com/support/1583777-how-to-share-access-to-your-account-at-hostinger/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Editor supports a preview mode before publishing plus a backup/version history to roll back after the fact, but there is no confirmed separate persistent staging environment/URL distinct from the live site.",
+      "source": "https://www.hostinger.com/support/6436203-hostinger-website-builder-how-to-create-and-restore-website-backups/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": null,
+      "note": "Could not confirm in-editor commenting/annotation functionality for Website Builder from official docs in this pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No confirmed audit log of who made which change; the backup/version system records save/update snapshots but official docs do not confirm per-collaborator attribution logging (contrast with Wix's Site History, which explicitly attributes changes to a collaborator's email).",
+      "source": "https://www.hostinger.com/support/6436203-hostinger-website-builder-how-to-create-and-restore-website-backups/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "24/7 live chat is the primary channel; broader Hostinger account support also includes ticket/email support. No direct-dial public phone support line was confirmed for Website Builder specifically.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: Hostinger's Help Center has extensive, well-organized, and generally current articles covering the builder in detail (this research relied heavily on it), including candid documentation of the platform's own limitations (e.g., the GSC-warnings article plainly states no robots.txt/canonical support). That candor and coverage keep it out of \"thin,\" but occasional stale/conflicting content (e.g., some articles conflate Website Builder with Horizons) caps it below \"excellent.\"",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Moderate: an official public product roadmap/feedback board (roadmap.hostinger.com) with active user voting, plus a large surrounding third-party ecosystem of reviews/tutorials given Hostinger's broad hosting user base; no official standalone Website Builder community forum or membership count was found.",
+      "source": "https://roadmap.hostinger.com/tabs/3-website-builder",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "ISO/IEC 27001:2022 certified (audited by TÜV Thüringen); GDPR compliant. No SOC 2 or PCI DSS certification confirmed on Hostinger's own Trust Center page as of this research.",
+      "source": "https://trust.hostinger.com/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Automatic backups created on first publish and on every subsequent site update, retained for 30 days, restorable via a backup manager in the editor sidebar; restoring loads the version into the editor, and changes go live only after re-updating.",
+      "source": "https://www.hostinger.com/support/6436203-hostinger-website-builder-how-to-create-and-restore-website-backups/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No dedicated accessibility-checker/wizard tool (comparable to Wix's Accessibility Wizard) was found in official Hostinger Website Builder documentation during this research pass.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Built-in multilingual feature: adding a language duplicates existing pages/content into that language for manual (or AI-assisted) translation; not automatic machine translation of the whole site out of the box.",
+      "source": "https://www.hostinger.com/support/6435770-hostinger-website-builder-how-to-add-more-languages/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Per-language content duplication provides a structured (manual) translation workflow; official docs note translation itself is manual or via external tools (Google Translate/DeepL) rather than one-click native machine translation, and products can also be managed per language.",
+      "source": "https://www.hostinger.com/support/7261946-hostinger-website-builder-products-in-multiple-languages/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "Per-page HTML lang attribute is configurable, but automatic hreflang tag generation for multilingual pages is not natively supported (confirmed gap, see seo.hreflang); third-party tools like Linguise are marketed specifically to add hreflang and multilingual sitemap support that the native builder lacks.",
+      "source": "https://www.hostinger.com/support/6435770-hostinger-website-builder-how-to-add-more-languages/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not confirm from official Website Builder documentation whether the editor/output supports RTL (right-to-left) page layout for languages like Arabic or Hebrew. The Hostinger hPanel account dashboard is available in Arabic/Hebrew, but that is a control-panel localization, not confirmation of RTL site-content layout support in the builder itself. Flagging null rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "basic",
+      "note": "Native Analytics panel (not just a GA integration) shows sessions over time, total sessions including bot traffic, unique visitors, sessions by country, and desktop vs. mobile breakdown, plus dashboard eCommerce metrics (Total Sales, Orders, Average Order Value). This is real built-in analytics but limited to traffic/geo/device/ecommerce summary stats, with no funnels, custom events, or traffic-source/referrer breakdown found, placing it above 'none' but below a full native analytics suite.",
+      "source": "https://www.hostinger.com/support/6816041-hostinger-website-builder-how-to-check-the-website-s-traffic/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": true,
+      "note": "Hostinger's own support article states the built-in analytics tool 'doesn't require visitor's consent and is irrelevant to mention in your Privacy policy' because it doesn't collect personal data and is used only for traffic overview, not shared or connected with data from other websites, a direct official statement of cookieless/no-consent-banner analytics by default.",
+      "source": "https://www.hostinger.com/support/6816041-hostinger-website-builder-how-to-check-the-website-s-traffic/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No official documentation, blog post, or public roadmap item mentions session recording/replay for Website Builder. The only user-behavior-adjacent tool is the AI Heatmap (see analytics.heatmaps), which explicitly does not track real sessions.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "Hostinger's official 'AI website heatmap' tool is a standalone tool (alongside its other AI tools like image upscalers/logo makers), not embedded in the Website Builder editor, and it explicitly does NOT track actual user clicks or scrolls; it predicts attention hotspots on an uploaded screenshot using a model trained on real user behavior data. Closest enum fit is 'app' since it's a separate tool rather than in-product tracking, though it is prediction-based design guidance rather than real visitor heatmap telemetry, a materially different category than a typical bolted-on heatmap service.",
+      "source": "https://www.hostinger.com/ai-heatmap",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "weak",
+      "note": "No robots.txt access, no canonical tag control, no structured data/schema markup found documented anywhere, and the llms.txt toggle (Web2Agent) is a single binary on/off switch with no configuration of what gets included, no per-page control, and no granular AI-crawler management. AEO fundamentally depends on crawlability control, structured markup, and canonicalization, none of which Website Builder offers beyond the one-click llms.txt flag; it has an emerging feature but lacks the technical SEO substrate that makes AEO durable.",
+      "source": "https://www.hostinger.com/web2agent",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Confirmed: Website Settings > General Settings > Web2Agent > toggle on 'Enable LLMs.txt', then publish. Hostinger's support article gives a dedicated Website Builder path distinct from its WordPress instructions.",
+      "source": "https://www.hostinger.com/support/how-to-enable-llms-txt-on-your-website/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "Web2Agent is an enablement feature, not a control feature: it respects robots.txt/llms.txt standards but provides no interface for configuring robots.txt directives and no per-bot controls for GPTBot, ClaudeBot, PerplexityBot, Google-Extended, or CCBot; it is a single on/off toggle for publishing the llms.txt discovery file, not a crawler access gate. Combined with the confirmed absence of any robots.txt access on Website Builder, there is no mechanism to differentiate between AI crawlers.",
+      "source": "https://www.hostinger.com/support/11729400-web-2-agent-in-hostinger/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "Hostinger does operate an official MCP server (hostinger/api-mcp-server), but it is scoped to general account/infrastructure management (Websites, VPS, Domains/DNS, Email Marketing, Subscriptions, Ecommerce) for sysadmin-style automation via AI coding assistants, not a Website-Builder-specific content/design MCP server with tools for building or editing Website Builder pages. Hostinger Horizons (a separate AI app-builder product) has its own distinct MCP integration; neither counts as a Website Builder feature.",
+      "source": "https://www.hostinger.com/support/11079316-hostinger-api-mcp-server/",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Native drag-and-drop contact form element/section built into the editor; submissions land in account email and are viewable in Website Settings > Form Submissions, with automatic integration into Hostinger Reach (email marketing tool). No official source states this is gated to a specific plan tier, unlike store/ecommerce features which are clearly Business-tier only.",
+      "source": "https://www.hostinger.com/support/6463265-hostinger-website-builder-how-to-add-and-manage-contact-forms/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "Official support confirms per-page password protection exists (a single shared password per page, different passwords/designs per login area), but this is access-restriction, not true membership functionality (no individual user accounts, registration, or tiered access levels). With no plugin ecosystem (closed hosted builder) and no separate membership app confirmed, 'no' is the closest fit for genuine membership/gated-content support.",
+      "source": "https://www.hostinger.com/support/6899183-website-builder-how-to-password-protect-a-page",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully hosted SaaS builder; all infrastructure and optimization (CDN image handling, WebP conversion, etc.) is automatic and, for Website Builder specifically, explicitly cannot be modified by the user (in contrast to self-managed WordPress/PHP hosting on the same platform, where such settings are togglable). No plugin/theme/core update surface is exposed to the site owner.",
+      "source": "https://www.hostinger.com/support/7935917-hostinger-cdn-website-optimization",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Official current pricing page states Premium plan includes up to 3 sites and Business plan includes 50 sites, both hard numeric caps under one subscription, not uncapped.",
+      "source": "https://www.hostinger.com/website-builder",
+      "verified": "2026-07-09"
+    }
+  }
+}

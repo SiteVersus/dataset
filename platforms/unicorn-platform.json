@@ -1,0 +1,739 @@
+{
+  "slug": "unicorn-platform",
+  "name": "Unicorn Platform",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Unicorn Platform (Mars/MarsX, operated by John Rush)",
+      "note": "Founded 2018 by Alexander Isora as a bootstrapped landing-page builder. Acquired by John Rush (Mars/MarsX) on August 28, 2023; Isora stayed on in a product-vision role per the official acquisition announcement. Now positioned as part of Rush's MarsX portfolio of founder tools.",
+      "source": "https://unicornplatform.com/blog/acquired/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2018,
+      "note": "Founder Alexander Isora's official bio page states the product launched in 2018; company/product acquired by John Rush/MarsX in August 2023 but the product itself dates to 2018.",
+      "source": "https://isora.me/what-is-unicorn-platform/",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Section/template-based hosted website and landing-page builder with managed hosting; not a general-purpose CMS.",
+      "source": "https://unicornplatform.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary closed-source commercial SaaS; no open-source repository or license offered for the builder/hosting product.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (commercial SaaS)",
+      "note": "No dedicated licensing page found; inferred from standard SaaS subscription pricing model and absence of any open-source claim.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "SaaS and startup marketing/landing pages",
+        "Mobile app landing pages",
+        "Solo founders and indie hackers needing to ship fast",
+        "Directory sites (Google Sheets/API-driven)",
+        "Simple blogs paired with a marketing site"
+      ],
+      "note": "Per the platform's own homepage positioning: 'AI Website Builder for Busy Founders' serving SaaS, apps, directories, blogs, and personal pages. Not positioned for complex ecommerce or large content operations.",
+      "source": "https://unicornplatform.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://unicornplatform.com/pricing",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Called the 'Lurker' plan; marketed elsewhere on-site as a 'free lifetime plan.'",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "0 published websites (build/preview only, no live publish), 10 pages, 10 blog posts, 1 collaborator; no custom domain, no branding removal, no HTML export.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No separate paid-plan free trial found; the free 'Lurker' plan itself serves as the no-cost evaluation tier, plus a 30-day money-back guarantee on paid plans.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 9,
+      "note": "Cheapest plan with a custom domain is 'Maker' at $9/mo billed annually ($14/mo billed monthly). Branding is not removed until the Startup tier.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 29,
+      "note": "'Startup' plan at $29/mo (annual) / $49/mo (monthly) is the first tier with unlimited blog posts and branding removal; treated as the most broadly useful tier for a real business site, though the pricing page does not explicitly badge a 'most popular' plan.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Unicorn Platform has no dedicated ecommerce plan or store product; payments are a Stripe Checkout / pricing-table integration available via custom code on any paid plan, not a gated ecommerce tier, so there is no distinct 'ecommerce plan' price to report.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Startup ($29/mo annual, $49/mo monthly)",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Pricing page shows a standard annual-vs-monthly billing split (annual roughly 30-36% cheaper per month) with no evidence of an introductory-then-higher renewal price; no promotional/renewal pricing distinction found.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Base plans cover hosting, SSL, CDN, and custom code; most integrations (Zapier, Mailchimp, Google Analytics, Stripe, chat widgets, etc.) are free connections to third-party services whose own costs (e.g., a paid Zapier or Mailchimp plan) are separate. Stripe/payment processing fees are Stripe's, not Unicorn Platform's. AI usage is capped at 10 uses/month on the free plan and unlimited on paid plans per official docs.",
+      "source": "https://help.unicornplatform.com/en/article/unicorn-platform-ai-hwl6fa/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Editor works by assembling pre-built page sections/components (hero, pricing table, FAQ, etc.) rather than a freeform canvas or content blocks like Notion-style editors.",
+      "source": "https://unicornplatform.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Marketed as a 'drag-and-drop interface' for arranging page sections; help docs also cover moving components on a page.",
+      "source": "https://help.unicornplatform.com/en/category/website-settings-4lg2yz/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text and content directly within components, per website-settings and component documentation (e.g., changing page name, fonts, colors inline in the editor).",
+      "source": "https://help.unicornplatform.com/en/category/website-settings-4lg2yz/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "No self-service version history or undo in the editor. Reverting requires emailing support with the site/page, description of the change, and desired date; Unicorn Platform retains site copies for only up to 5 days.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-cancel-changes-made-to-the-site-return-to-the-previous-version-of-the-site-qwz3y8/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": null,
+      "note": "No official documentation found explicitly confirming or denying autosave behavior in the editor.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No native iOS/Android editing app found on the official site, pricing page, or help center; editing is web-based only.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "No official documentation describes switching a live site's template without rebuilding content; help docs instead describe cloning a website to create variants, implying templates are chosen at site creation rather than swapped later.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-clone-a-website",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: section-based drag-and-drop editor with inline text/color/font controls and no CSS box-model exposure, targeted explicitly at non-technical solo founders; official docs describe most setup tasks (redirects, fonts, forms) as 'easy' or 'a few minutes' with step-by-step three-dot menus.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "No official page reliably reachable to confirm an exact current template count (the templates gallery URL returned 404 on this check); third-party estimates exist but are excluded per sourcing rules requiring official confirmation.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Three default fonts plus the full Google Fonts library are selectable natively. Fonts outside Google Fonts require pasting custom @font-face code (with self-hosted font file URLs) into the Global head HTML section, so true custom upload is code-based, not a native uploader.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-fonts-8s5j2u/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Components are responsive by default; docs describe setting different images for phone vs. desktop but no breakpoint-level layout editing system was found.",
+      "source": "https://help.unicornplatform.com/en/category/website-settings-4lg2yz/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom CSS is supported on all plans (including free) via a Code/custom CSS section and per-component CSS class fields; not gated behind a specific paid tier per the pricing page's 'Custom code' row.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Custom JS/HTML injection is listed as included on all plans (Lurker through Major) on the pricing page under 'Custom code injection.'",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Help docs document native animation features such as typing text animation and scroll-triggered popups; not a full animation timeline tool, but native interaction effects exist.",
+      "source": "https://help.unicornplatform.com/en/article/typing-text-animation-1oikjjw/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Website-wide theme settings (fonts, font size, colors) apply globally across all pages via a Theme settings panel, functioning as basic global design tokens.",
+      "source": "https://help.unicornplatform.com/en/category/website-settings-4lg2yz/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial judgment: sites are built from a library of pre-designed sections/components with theme-level color and font controls, not a freeform canvas or CSS box-model editor; custom CSS/JS injection allows advanced tweaks but the core building blocks remain template sections.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "All plans include hosting with free SSL and CDN per the pricing page.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "No self-hosted/on-premise version of the platform exists; sites can be exported as static HTML to host elsewhere, but the platform itself is SaaS-only.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or guarantee found on the pricing page, help center FAQ, or terms of service excerpts reviewed.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "No bandwidth cap stated on any tier; image/file upload size limited to 1 MB on the free plan and 5 MB on paid plans per help docs. No explicit total storage quota published.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Export downloads static pages only as HTML/CSS/asset files in an 'exported_website' folder for hosting elsewhere. Dynamically generated pages (e.g., non-Google-Sheets directory pages) do not function post-export, forms/blog are not exported, and re-import isn't supported.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-export-website-j21oyq/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 65.8,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 65.8% combined pass rate across 196 tested origins with good overall CWV (desktop 72.7% of 88 tested, mobile 60.2% of 108 tested). Sample size is small (under 200 origins) relative to mature platforms, so treat as directional.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Unicorn%20Platform&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "no",
+      "note": "No official documentation confirms automatic image compression, resizing, or format conversion at upload or serve time; the only official image-related documentation is upload size caps (1 MB free, 5 MB paid), which is a limit rather than evidence of an optimization pipeline. 'Manual' was considered but rejected since no user-facing optimization controls (e.g., a compression setting or format picker) are documented either.",
+      "source": "https://help.unicornplatform.com/en/article/limitations-on-image-and-file-sizes-maximum-file-or-image-size-12y75ap/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "no",
+      "note": "No official documentation anywhere on unicornplatform.com or help.unicornplatform.com mentions automatic srcset/sizes generation, modern format conversion (WebP/AVIF), or LQIP/blur-up placeholders. The only image-related documentation covers upload size caps, and no dedicated lazy-loading or image-SEO help articles exist either, consistent with minimal native image handling.",
+      "source": "https://help.unicornplatform.com/en/article/limitations-on-image-and-file-sizes-maximum-file-or-image-size-12y75ap/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "No official documentation found confirming or denying native lazy loading of images.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": null,
+      "note": "No official documentation found describing site-owner-facing cache controls (e.g., manual cache purge) beyond the specific 'refresh Open Graph cache' utility, which is narrow in scope, not general page caching control.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-refresh-open-graph-cache-1k36a3a/",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Meta title and meta description are editable per page and per blog post via each page's Settings menu.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-meta-title-meta-description-social-networks-image-1yj98le/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Page slugs are user-set and referenced directly in the redirects documentation ('a valid slug consisting of letters, numbers, underscores or hyphens'), confirming slugs are editable.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-up-redirects-vk84go/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Unicorn Platform enforces trailing slashes on all URLs (e.g., /page/ not /page) as a platform-wide, non-optional convention; Google Search Console can flag the non-slash variant as unindexed as a result. Multi-language sites use either subdomains or path-based structures set at the site level.",
+      "source": "https://help.unicornplatform.com/en/category/google-search-console-as5wpr/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native redirect tool in Settings > SEO ('Add new redirect') available to set up slug-to-URL redirects; official docs don't explicitly label the HTTP status code used, but describe it as a standard redirect feature available without a plugin.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-up-redirects-vk84go/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": false,
+      "note": "No documentation found for setting a canonical URL tag on a page; not mentioned anywhere in the meta-tags, advanced-features, or SEO help articles reviewed.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-meta-title-meta-description-social-networks-image-1yj98le/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "robots.txt is platform-generated (confirmed live at unicornplatform.com/robots.txt with fixed Disallow rules for asset file types) and not user-editable; the only site-owner control is a global on/off toggle ('Allow robots to crawl your website') in SEO settings, not custom rule editing.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-hide-your-website-from-google-1kfl0wj/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "sitemap.xml is generated automatically for every site (confirmed live at unicornplatform.com/sitemap.xml); individual pages can be excluded from it via a per-page 'Exclude from sitemap.xml' toggle.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-hide-your-page-from-google-1cgr69f/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "none",
+      "note": "No native schema.org/JSON-LD structured-data feature found in any official docs category reviewed (Features, Advanced Features, Website Settings, Blogs); would require hand-coded JSON-LD via the custom code/head HTML field, which is manual custom code rather than a platform feature.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "hreflang tags are not generated automatically; the official multi-language guide has users add `<link rel=\"alternate\" hreflang=...>` tags by hand into each page's Settings > Custom code field. Unicorn Platform does auto-add some meta tags to signal the language setup, but the hreflang link tags themselves are manual.",
+      "source": "https://help.unicornplatform.com/en/article/guide-multi-language-website-10alhky/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Per-page and site-wide Open Graph social-share image, title, and description are configurable, plus a dedicated OG cache-refresh tool for updating stale social previews.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-set-meta-title-meta-description-social-networks-image-1yj98le/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page 'Exclude the page from sitemap.xml' toggle 'excludes the page from the sitemap and prevent[s] all bots (including search engines) from crawling your page' -- functionally a per-page noindex, though implemented via sitemap exclusion/crawl-block rather than a literal <meta name=\"robots\" content=\"noindex\"> tag.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-hide-your-page-from-google-1cgr69f/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": null,
+      "note": "No official documentation found explicitly confirming a user-facing alt-text field on images; not listed among the Website Settings or Features articles reviewed.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Built-in blog engine with dedicated help-center Blogs category covering creation, navigation, authors, table of contents, reading time, and more.",
+      "source": "https://help.unicornplatform.com/en/category/blogs-w3evvo/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "'Dynamic data' pages can be generated from a Google Sheets spreadsheet or an external API to template out multiple pages (e.g., a directory), functioning as a lightweight native custom-content-type system, though it is read-only (data flows in from the external source, not edited within Unicorn Platform).",
+      "source": "https://help.unicornplatform.com/en/category/dynamic-data-cms-qnq7kn/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": null,
+      "note": "No official documentation found describing blog categories or tags; the Blogs help category covers authors, reading time, and TOC but no taxonomy/category-tag system.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": null,
+      "note": "No official documentation found confirming scheduled/future-dated publishing for blog posts or pages; only immediate publish/unpublish controls are documented.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-publish-unpublish-any-website-page-or-blog-post",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "Same limitation as editor undo: no self-service revision history; reverting to a prior version requires a support request and is only possible within a 5-day retention window.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-cancel-changes-made-to-the-site-return-to-the-previous-version-of-the-site-qwz3y8/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "A documented 'How to add blog post author' feature lets posts display different author names/bios; combined with website access-sharing (Startup plan+), multiple people can contribute content, though there is no granular author-role permission system.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-add-blog-post-author-4wepqd/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": null,
+      "note": "No official documentation found confirming an RSS feed feature for the native blog.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Public API documents Create, Get (read), Edit, and Delete operations for blog posts, i.e. full CRUD on blog content via API.",
+      "source": "https://help.unicornplatform.com/en/category/api-1dkmw9e/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "app-addon",
+      "note": "No shopping cart, product catalog, or storefront exists; selling is done by wiring a Stripe publishable key into a Pricing Table component (or custom code) for direct Stripe Checkout, which is closer to a bolted-on payment widget than native ecommerce.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "No product/plan quantity limit documented for the Stripe Checkout integration; products themselves are managed in Stripe's own dashboard, not inside Unicorn Platform.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None found. Payments flow directly through the merchant's own Stripe account (Stripe Client-only Checkout), so Unicorn Platform does not appear in the payment path to charge a platform fee; only Stripe's standard processing fees apply.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe only (Stripe Checkout, client-side integration via publishable API key on a Pricing Table component). No PayPal or other gateway found in official docs.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": null,
+      "note": "No official documentation found describing digital product delivery (e.g., automated file/license delivery after purchase); Stripe integration docs cover checkout setup only, not fulfillment.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Stripe Checkout integration explicitly supports both One-time and Recurring payment types, selectable when configuring a price in the Pricing Table component.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Billing/checkout currency can be changed by selecting a different country on the checkout page per official docs; this is currency selection at checkout rather than a true multi-currency storefront (no cart), so treat as basic support.",
+      "source": "https://help.unicornplatform.com/en/category/payments-1boil87/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale feature exists; Unicorn Platform is a web-only landing page/site builder with no physical retail integration found in official docs.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No shopping cart exists at all (checkout is a direct Stripe pricing-table flow), so there is nothing to document for cart abandonment recovery in official sources.",
+      "source": "https://help.unicornplatform.com/en/article/stripe-checkout-integration-1ji5u1/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": null,
+      "note": "No official documentation found for shipping calculation or tax collection tools; consistent with there being no native product catalog/storefront, only a direct Stripe Checkout/pricing-table integration.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Static pages export as HTML/CSS/assets, but blog posts, forms, and dynamically generated pages (directory/API pages, unless sourced from Google Sheets) are explicitly excluded from export per official docs.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-export-website-j21oyq/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Static HTML files with associated CSS/asset folders, packaged as an 'exported_website' folder for hosting on an external server.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-export-website-j21oyq/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "Only static pages export as usable HTML/CSS; dynamic pages 'won't function after the export,' images hosted on Unicorn's servers are deleted 30 days after cancellation unless separately backed up, and exported sites cannot be re-imported.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-export-website-j21oyq/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are connected via standard user-owned DNS records pointed at Unicorn Platform; domains are registered and owned by the customer elsewhere (e.g., a registrar), not sold or locked by Unicorn Platform, per the custom-domain help category.",
+      "source": "https://help.unicornplatform.com/en/category/custom-domain-qyexpr/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "Live sites run only on Unicorn Platform's hosting; the export feature produces a static offline copy of static pages only, not a way to run the actual dynamic site (blog, forms, dynamic data pages) off-platform.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-export-website-j21oyq/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "Public API documented scope is limited to blog post CRUD (create/get/edit/delete); no documented API access to page content, forms, or site settings, so it is not full content access.",
+      "source": "https://help.unicornplatform.com/en/category/api-1dkmw9e/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: export covers static pages only, with blog/forms/dynamic-content excluded, hosted images auto-deleted 30 days after cancellation, no re-import path, and the CMS/dynamic-data layer depends on Unicorn's own page-templating rather than a portable data format -- moving off the platform means largely rebuilding rather than migrating.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "No formal app marketplace/directory; extensibility is via ~20+ documented one-off third-party widget integrations (Zapier, Mailchimp, Google Analytics, Meta Pixel, GTM, Hotjar, Intercom, Crisp, Zendesk, Drift, Typeform, Airtable, Calendly, Weglot, Cookiebot, Trustpilot, Senja, Famewall, Discord, WhatsApp) plus custom code embeds, not an installable-app ecosystem like Shopify's or Wix's.",
+      "source": "https://help.unicornplatform.com/en/category/widgets-and-integrations-r288wt/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Public API documented for blog post CRUD operations (create, get, edit, delete).",
+      "source": "https://help.unicornplatform.com/en/category/api-1dkmw9e/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "'Guide: Webhook Form Integration' and 'How to access webhook response data' are documented for form submissions.",
+      "source": "https://help.unicornplatform.com/en/category/forms-hcmuul/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom HTML/CSS/JS injection (page-level and global head code) is included on every plan, including the free Lurker tier, per the pricing page.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": null,
+      "note": "No official documentation discloses the underlying tech stack/framework used to render sites; this is a closed hosted builder without a documented developer framework for building on top of it (contrast with Webflow's or Framer's code-component systems).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI or local dev tooling found in the help center or pricing page; all configuration happens in the web-based editor.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Zapier form integration is explicitly documented ('Setting up Zapier form integration') and listed on the pricing page's Form Integrations row. No official mention of Make (Integromat) specifically was found -- Zapier confirmed, Make unconfirmed.",
+      "source": "https://help.unicornplatform.com/en/category/forms-hcmuul/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Analytics/tracking: Google Analytics, Google Tag Manager, Meta Pixel, Hotjar, CountVisits, UTM relay. Chat/support: Crisp, Intercom, Zendesk, Drift, WhatsApp, Discord widget. Forms/data: Zapier, Mailchimp, MailerLite, Google Sheets, webhooks, Rapidforms, Typeform, Airtable, Calendly. Payments: Stripe Checkout. Trust/social proof: Trustpilot, Senja, Famewall testimonials. Compliance: Cookiebot. Localization: Weglot. Auth: Clerk sign-up.",
+      "source": "https://help.unicornplatform.com/en/category/widgets-and-integrations-r288wt/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "AI can populate/build out website templates from a text prompt ('Unicorn Platform AI' feature); homepage also markets 'Build a website or make changes with prompts.' Positioned as the platform's core pitch alongside its AI co-pilot framing.",
+      "source": "https://help.unicornplatform.com/en/article/unicorn-platform-ai-hwl6fa/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "In-editor 'Ask AI' tool on components supports adding/removing content, improving writing, and translating text directly within page sections.",
+      "source": "https://help.unicornplatform.com/en/article/unicorn-platform-ai-hwl6fa/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": null,
+      "note": "No official documentation found describing native AI image generation or editing; the 'Unicorn Platform AI' help article covers only component content editing and page/site generation, not imagery.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": null,
+      "note": "No official documentation found describing a dedicated AI SEO auditing/optimization feature (distinct from the general AI copy/content assistant); Unicorn Platform's SEO tooling documented elsewhere (meta tags, redirects, sitemap) is manual, not AI-driven.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "AI usage is capped at 10 uses/month on the free Lurker plan and unlimited on all paid plans. Core AI capabilities per official docs are: (1) prompt-based site/page generation from templates, and (2) an in-component 'Ask AI' assistant that can add/remove content, improve writing, or translate existing text. No official documentation confirms AI image generation or a dedicated AI SEO auditor, despite AI being the platform's primary current marketing angle (homepage: 'AI Website Builder for Busy Founders' with an 'AI Co-Pilot' framing).",
+      "source": "https://help.unicornplatform.com/en/article/unicorn-platform-ai-hwl6fa/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "single-user",
+      "note": "Access-sharing (Startup plan+) grants collaborators full uniform edit access (view, edit content/settings, publish/clone/delete pages) with only two hard-coded exceptions (cannot delete the site/blog or change collaborator settings) -- no granular role tiers like editor/viewer/admin exist.",
+      "source": "https://help.unicornplatform.com/en/article/share-access-to-a-website-83vvsa/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Official docs explicitly warn: 'only the latest saved changes will be applied. Do not edit a website simultaneously with others!' -- concurrent edits silently overwrite each other rather than being merged or blocked.",
+      "source": "https://help.unicornplatform.com/en/article/share-access-to-a-website-83vvsa/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No editorial approval/review workflow found in official docs; collaborators with shared access can publish directly with no approval gate.",
+      "source": "https://help.unicornplatform.com/en/article/share-access-to-a-website-83vvsa/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Editor changes are only live once saved/published (no separate staging environment or draft URL system documented); pages can be individually published/unpublished, which acts as a basic draft state per page rather than a full staging environment.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-publish-unpublish-any-website-page-or-blog-post",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature found in official docs or pricing page.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No audit log/activity history feature found; the only change-tracking mechanism documented is manually emailing support to request a rollback within a 5-day window, which is not a self-service audit log.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-cancel-changes-made-to-the-site-return-to-the-previous-version-of-the-site-qwz3y8/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Live chat, email (support@unicornplatform.com), and a public Discord community. No phone support found.",
+      "source": "https://help.unicornplatform.com/en/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": null,
+      "note": "No official documentation found stating specific support hours or a 24/7 commitment for chat/email support.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "thin",
+      "note": "Editorial judgment: help center covers common how-to tasks reasonably well (redirects, fonts, forms, blog setup) but has clear gaps on core buyer-decision topics -- no documented robots.txt customization, no structured data, no canonical tags, no uptime SLA, no security certifications, and several plan-gating questions (export eligibility, redirect limits) are left unanswered in the linked articles. Consistent with a young, thinly-staffed product per the scope note.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Homepage claims '100,000+ founders' / '104,000+ websites built' have used the platform; a public Discord server exists as the primary community hub. No numeric Discord member count published.",
+      "source": "https://unicornplatform.com/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "None found",
+      "note": "No SOC 2, ISO 27001, or other formal security certification found on the pricing page, help center, or dedicated compliance pages. A HIPAA-Compliance help category exists but only claims certain templates/components (buttons, forms, sliders) 'comply with HIPAA standards' -- this is not a platform-wide certification or a signed BAA offering documented in the excerpt reviewed.",
+      "source": "https://help.unicornplatform.com/en/category/hipaa-compliance-qj2roz/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "No self-service backup/restore tool; site copies are retained internally for only up to 5 days and restoring a prior version requires emailing support with specifics of the desired rollback.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-cancel-changes-made-to-the-site-return-to-the-previous-version-of-the-site-qwz3y8/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No official documentation found describing accessibility auditing tools, alt-text prompts, contrast checking, or WCAG-focused features.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native multi-language support exists but is workflow-heavy: it requires cloning/rebuilding a separate website per language (not a single site with locale switching), linking them via SEO settings, and manually populating content -- native in that no third-party app is required, but far more manual than a true localization system.",
+      "source": "https://help.unicornplatform.com/en/article/guide-multi-language-website-10alhky/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "Official guide states translation is fully manual: 'Re-make your website in another language' and populate it with content by hand; no AI-assisted or managed translation workflow is documented for the multi-language site feature (separate from the in-editor 'Ask AI' translate-this-text action on individual components).",
+      "source": "https://help.unicornplatform.com/en/article/guide-multi-language-website-10alhky/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Official docs describe linking language versions via meta tags in SEO settings and manually adding hreflang <link> tags per page via custom code; per-locale URLs (subdomain or path-based, e.g. de.example.com or example.com/pricing) are supported, though hreflang itself must be added manually rather than generated automatically.",
+      "source": "https://help.unicornplatform.com/en/article/guide-multi-language-website-10alhky/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Dedicated help article: 'Change the text direction to Rtl' confirms native RTL language support.",
+      "source": "https://help.unicornplatform.com/en/article/change-the-text-direction-to-rtl-10c1r4z/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "CountVisits, the only analytics tool referenced in official docs, is confirmed third-party: the help article instructs pasting the CountVisits tracking script into the head section, a manual code-snippet integration like any other embed. No native analytics dashboard is documented anywhere in the help center or marketing pages.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-connect-countvisits-for-analytics-i4yml9/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Since there is no native analytics feature at all (see analytics.builtin), there is nothing built-in to be privacy-first; any analytics on a site comes from third-party embeds the user chooses (CountVisits, Google Analytics, Hotjar), each with its own privacy/cookie posture.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-connect-countvisits-for-analytics-i4yml9/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "Session replay is available only via connecting Hotjar, described in official docs as a behavior analytics/user feedback service offering heatmaps, session recordings, and surveys, set up by pasting a code snippet into Settings > General > Global head HTML. This is a third-party app connection, not a native feature.",
+      "source": "https://help.unicornplatform.com/en/article/setting-up-hotjar-3zbx4m/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "Same Hotjar integration covers heatmaps; no native heatmap tooling is documented.",
+      "source": "https://help.unicornplatform.com/en/article/setting-up-hotjar-3zbx4m/",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "weak",
+      "note": "robots.txt is platform-generated and not directly user-editable (only a single global 'allow robots to crawl' checkbox, all-or-nothing, no per-crawler control); sitemap exclusion is only a per-page checkbox rather than attribute-level control over structured data or canonicalization; no official documentation of canonical tag control was found; no official documentation of structured data/schema markup support was found despite searching. Combined with confirmed llms.txt absence and no MCP server for AI content access, this is a platform with blunt, binary SEO controls rather than the granular signals (schema, canonicals, per-crawler robots directives) that AEO readiness typically requires.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-hide-your-website-from-google-1kfl0wj/",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "Live-checked unicornplatform.com/llms.txt, which returns HTTP 404. No help-center article mentions llms.txt generation or support for customer sites either.",
+      "source": "https://unicornplatform.com/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "The live robots.txt only disallows static asset file types (images, CSS, JS, etc.) plus /.well-known/, with no per-bot rules beyond a generic User-agent: * and a Googlebot stanza. The only user control is one global on/off toggle ('Allow robots, including Google, to crawl your website'), with no ability to target GPTBot, ClaudeBot, PerplexityBot, Google-Extended, or CCBot individually, and no direct robots.txt editing. This single global toggle is a real, if crude, control, distinguishing it from a complete absence of control.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-hide-your-website-from-google-1kfl0wj/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No official Unicorn Platform MCP server exists. Third-party wrapper platforms (Zapier's MCP connector, viaSocket) expose Unicorn Platform's existing API as MCP tools for other agents to call, but these are not built or published by Unicorn Platform itself. The official AI help article covers only the in-editor 'Ask AI' assistant and prompt-based page generation, with no mention of MCP or agent protocols.",
+      "source": "https://help.unicornplatform.com/en/article/unicorn-platform-ai-hwl6fa/",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Form building is a native, in-editor feature independent of any integration: the call-to-action form/button section within component settings lets users add/remove/reorder fields, set dropdown options, and configure input masks/validation/required fields without connecting Zapier or any third party. Zapier/Mailchimp/webhook integrations are optional destinations for submitted data, not prerequisites for the form itself.",
+      "source": "https://help.unicornplatform.com/en/article/how-to-add-remove-and-change-order-for-form-fields-to-collect-different-data-13wckhy/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "app",
+      "note": "No native membership system exists. The Clerk integration guide frames this as a client-side workaround using custom HTML/JS to redirect unauthenticated visitors, with the official docs themselves warning 'this approach does not guarantee protection and has several vulnerabilities,' recommending it only for non-sensitive use cases. This is a third-party app (Clerk) bolted on via custom code, not a native gating feature.",
+      "source": "https://help.unicornplatform.com/en/article/sign-up-with-clerk-1xqb60i/",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully hosted SaaS builder (site built, edited, and hosted entirely within the platform, with free SSL and CDN bundled on all plans); the only path off-platform is optional static HTML export. While on-platform, all patching/updates are handled by Unicorn Platform.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Every plan has a specific, finite published-website cap per the pricing page: Lurker (free) = 0 published sites, Maker/Startup = 1, Business = 3, Freelancer = 8, Agency = 20, Major = 100. The ceiling scales by plan but is always a fixed number, not uncapped.",
+      "source": "https://unicornplatform.com/pricing",
+      "verified": "2026-07-09"
+    }
+  }
+}

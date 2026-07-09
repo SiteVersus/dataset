@@ -1,0 +1,757 @@
+{
+  "slug": "wordpress-com",
+  "name": "WordPress.com",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Automattic, Inc.",
+      "note": "Proprietary hosted service owned and operated by Automattic; runs a modified version of the WordPress software but is not affiliated with the WordPress Foundation or the WordPress.org open-source project.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2005,
+      "note": "Launched November 21, 2005, by Automattic founder Matt Mullenweg, as a hosted version of the WordPress software he co-created in 2003.",
+      "source": "https://en.wikipedia.org/wiki/WordPress.com",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-cms",
+      "note": "Fully managed, hosted WordPress product; scope of this listing is the hosted .com product, distinct from self-hosted WordPress.org (listed separately in this dataset).",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "The underlying WordPress core software is GPL open source, but WordPress.com as a hosted service is a proprietary, closed commercial platform with Automattic-controlled infrastructure, plan gating, and Terms of Service. You cannot self-host or fork \"WordPress.com\" itself.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary hosted service (built on GPLv2-or-later WordPress core)",
+      "note": "The service/business itself is not licensed to the public the way the underlying software is; standard commercial Terms of Service apply to the hosted product.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Bloggers and writers who want zero server management",
+        "Small businesses wanting managed hosting without picking a host",
+        "Sites that will grow into needing plugins/ecommerce without switching platforms",
+        "Users who want WordPress's editing model without any technical maintenance",
+        "Agencies wanting a single-vendor billing/support relationship for client sites (Business/Commerce tiers)"
+      ],
+      "note": "Best fit narrows compared to WordPress.org: it trades some flexibility (managed environment, plan-gated plugins/themes, no root server access) for zero-maintenance hosting.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://wordpress.com/pricing/",
+      "note": null,
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free plan exists indefinitely with no expiration, hosted on a wordpress.com subdomain.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "1 GB storage; forced yoursite.wordpress.com subdomain (no custom domain); WordPress.com ad banners shown to visitors; no plugin installs; limited free themes only; visitor stats limited to the last 7 days; AI assistant capped at 20 lifetime requests.",
+      "note": "Unlimited pages/posts/users/visitors on Free, but the domain and branding restrictions are the practical dealbreakers for a business site.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No time-limited free trial of paid plans; instead WordPress.com offers a permanent Free plan and a 14-day money-back refund window on annual plan purchases (7 days on monthly) in lieu of a trial.",
+      "note": "Functionally trial-like since you can upgrade, use paid features, and get a full refund within the window if unsatisfied.",
+      "source": "https://wordpress.com/support/refunds/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 4,
+      "note": "Personal plan: $4/mo billed annually ($48/yr) is the cheapest tier that includes a free custom domain; $9/mo if billed monthly. The Free plan cannot use a custom domain at all.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 8,
+      "note": "Premium plan at $8/mo billed annually ($96/yr) is WordPress.com's positioned mid-tier for creators/monetizing sites (payment buttons, VideoPress, advanced analytics); Business at $25/mo annually is the step-up for full plugin/theme freedom and priority support.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 45,
+      "note": "Commerce plan: $45/mo billed annually ($540/yr), $70/mo if billed monthly. This is the dedicated WooCommerce-integrated store tier with 0% WordPress.com transaction fees; basic payment buttons exist on lower tiers but full store functionality requires Commerce.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Personal ($4/mo annual) removes WordPress.com ads shown to visitors; a free custom domain also replaces the wordpress.com subdomain at this tier",
+      "note": "The Free plan both shows platform ads to visitors and forces a wordpress.com subdomain; both go away starting at Personal.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Unlike many hosts that lure with a low intro rate then increase renewal price, WordPress.com's published monthly-equivalent price for a given billing term (monthly/annual/2-year/3-year) is the standard ongoing rate at that term, not a limited-time discount. Prices can still change over time platform-wide, and the domain's first year is discounted, but there is no bait-and-switch renewal jump built into the plan pricing itself.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 14,
+      "note": "14-day refund window for annual and multi-year plan purchases/renewals; 7 days for monthly plans. Domain registrations have a separate, shorter 96-hour (4-day) refund window, and a 100-year plan carries a 120-day window.",
+      "source": "https://wordpress.com/support/refunds/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Plan price is close to true total cost since hosting, SSL, and a base plugin/theme set are bundled. Add-on costs to budget for: premium themes ($0-100+ one-time), premium plugins beyond the free directory, a custom domain after year one (typically $10-20/yr), Google Workspace or Professional Email if used ($worth checking separately), payment-processing fees layered on top of WordPress.com's own transaction-fee cut (10% Free, 8% Personal/Premium tiers, 0% Business/Commerce, plus the payment processor's own ~2.9%+$0.30), and $200 in ad credits offered as a perk (not a cost) on Business.",
+      "note": "Total cost of ownership is far more predictable than self-hosted WordPress.org because hosting/security/updates are bundled into the plan price rather than sourced separately.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "Same Gutenberg block editor and full Site Editor (theme.json-powered global styles, template editing) as WordPress.org, run in Automattic's managed environment.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Blocks can be reordered via drag-and-drop; media can be drag-and-dropped into the uploader, identical to core WordPress block editor behavior.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text directly within blocks in the WYSIWYG block editor.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "In-editor undo/redo plus full post/page revision history; Business/Commerce plans add real-time full-site backup restore points on top of content revisions.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Native autosave of drafts in the block editor, same behavior as WordPress.org.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Official WordPress/Jetpack mobile apps (iOS/Android) support full post/page editing, block editing, and media upload for WordPress.com sites.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Same underlying risk as WordPress.org: switching themes can break custom layouts and block placements. WordPress.com's curated/vetted theme catalog and Global Styles reduce breakage risk somewhat versus arbitrary third-party WordPress.org themes, but it is not guaranteed content-preserving.",
+      "source": "https://wordpress.com/themes/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial judgment: publishing via the block editor is approachable and hosting/maintenance is fully handled by Automattic (easier than WordPress.org), but the block editor and Site Editor still have more depth than a pure drag-and-drop builder like Wix or Squarespace, and plan-gating adds a layer of \"which tier unlocks this\" decision-making for new users.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "WordPress.com's theme showcase does not publish an exact total count (marketing copy says \"thousands of free and premium themes\"); it draws from the same WordPress.org free theme directory (8,353 themes per that listing) plus WordPress.com-exclusive premium and partner themes layered on top, so no single official number exists.",
+      "source": "https://wordpress.com/themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Native Font Library for uploading custom font files on block themes, available on all paid plans as part of the Global Styles unlock (Free plan has limited styling options).",
+      "source": "https://wordpress.com/blog/2026/04/02/plugins-and-customization-on-every-paid-plan/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Site Editor includes a desktop/tablet/mobile viewport preview toggle and block-level responsive settings on block themes; full arbitrary breakpoint CSS control requires Custom CSS (Personal+) or Business-plan custom code, so out-of-the-box control sits between fully automatic and fully open.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "As of the April 2026 plan overhaul, Custom CSS and Global Styles are included on every paid plan starting at Personal ($4/mo annual); not available on the Free plan.",
+      "source": "https://wordpress.com/blog/2026/04/02/plugins-and-customization-on-every-paid-plan/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Arbitrary custom JavaScript/code injection is a Business-plan-and-up capability (via SFTP/SSH, WP-CLI, Git/GitHub Deployments, or code-block plugins that themselves require Personal+ for plugin access); not available on Free, and only plugin-mediated (not raw file/theme code) on Personal/Premium.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native visual animation/interaction builder in the Site Editor; achieved via plugins (available Personal+) or custom CSS/JS (Business+), same gap as WordPress.org core.",
+      "source": "https://wordpress.com/support/site-editor/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "theme.json-powered Global Styles panel (colors, typography, spacing) on block themes, included on all paid plans since the April 2026 change; not on Free.",
+      "source": "https://wordpress.com/blog/2026/04/02/plugins-and-customization-on-every-paid-plan/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment: with plugins/custom CSS now open from Personal up and full custom code/SFTP on Business, WordPress.com narrows the flexibility gap with WordPress.org considerably versus its older, more locked-down plan structure. It still falls short of \"unconstrained\" because core files stay Automattic-managed (no root server access even on Business), some plugins/services are disallowed for platform stability/security reasons, and the Free tier is template-bound. Landing on moderate rather than unconstrained to reflect that managed-platform ceiling.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Fully managed hosting is the core premise of WordPress.com across every plan, including Free.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "WordPress.com sites run exclusively on Automattic's infrastructure; there is no option to self-host a \"WordPress.com\" site. Site owners wanting self-hosting must migrate content to separate WordPress.org software on their own host.",
+      "source": "https://wordpress.com/support/moving-a-blog/export-and-migrate-a-wordpress-com-site/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Automattic's global CDN and edge caching (via Jetpack's underlying infrastructure) are included automatically on every WordPress.com site at no extra charge.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Free SSL certificates are automatically provisioned and included for every WordPress.com site, custom domain or subdomain, on all plans including Free.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "No formal contractual uptime SLA / guaranteed percentage published for standard WordPress.com plans",
+      "note": "Automattic publishes a public status/incident history page (automatticstatus.com) for transparency, but this is historical reporting, not a contractual guarantee with penalties/credits like some managed hosts offer. Enterprise-tier WordPress VIP (a separate Automattic product) does publish a formal platform SLA, but that is out of scope for standard WordPress.com plans.",
+      "source": "https://automatticstatus.com/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Storage: 1 GB (Free), 6 GB (Personal), 13 GB (Premium), 50 GB base on Business/Commerce (expandable up to 350 GB as a paid add-on). No published hard bandwidth/traffic cap on any plan; Automattic's infrastructure and CDN are built to absorb normal traffic, with fair-use enforcement for extreme outliers rather than a stated GB/month ceiling.",
+      "note": "Video specifically is stored via VideoPress with its own separate allotment (250 GB on Business/Commerce) that doesn't count against the base storage figure.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No native one-click static-site export/generation feature for WordPress.com sites; the platform is architected as a managed dynamic CMS. Content can be exported as WXR/XML and migrated elsewhere, but that is a content migration path, not a static HTML export of the live site.",
+      "source": "https://wordpress.com/support/moving-a-blog/export-and-migrate-a-wordpress-com-site/",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "WordPress.com is fully managed SaaS hosting: Automattic handles infrastructure, security, automatic core/plugin updates, real-time backups, burst scaling, and CDN, with no server setup or software installation required, in contrast to self-hosted WordPress.org where the site owner patches core and plugins.",
+      "source": "https://wordpress.com/hosting/",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 70.5,
+      "note": "HTTP Archive CWV Technology Report tracks \"WordPress.com\" as its own distinct technology, separate from the general \"WordPress\" (self-hosted) entry. Latest available month (May 2026, CrUX data): 70.5% of 96,252 combined desktop+mobile origins passed all Core Web Vitals (desktop 65.9% of 34,391; mobile 73.0% of 61,861). Notably higher than self-hosted WordPress's 50.7% in this dataset, consistent with WordPress.com running on Automattic-optimized, uniformly-configured managed infrastructure rather than the highly variable hosting quality across the self-hosted ecosystem.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=WordPress.com&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Automattic's Photon/Site Accelerator image CDN automatically detects browser support and serves WebP with reported size reductions up to ~34% versus equivalent JPEG, active by default site-wide with no manual configuration, unlike bare WordPress.org core which lacks this without a plugin.",
+      "source": "https://jetpack.com/blog/webp-support/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Site Accelerator (Jetpack's image CDN) automatically rewrites image URLs and resizes based on container/attribute dimensions, active by default on WordPress.com, not an opt-in plugin config; no native LQIP/blur-up placeholder feature documented.",
+      "source": "https://developer.wordpress.com/docs/site-accelerator/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Native lazy-loading for images, inherited from WordPress core (default since version 5.5) and reinforced by Jetpack's performance features.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Page/edge caching is handled automatically by Automattic's managed infrastructure; site owners do not get direct cache-control configuration (no server-level caching plugin/config access) the way a self-hosted WordPress.org site owner does, even on Business/Commerce with SFTP access, since core caching layers remain platform-managed.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "basic",
+      "note": "Jetpack Stats is built into every WordPress.com site, but the free tier is capped to the last 7 days of views/visitors/likes/comments; full history, date filters, and advanced modules (UTM, device, location) require Personal plan and up, and commercial sites exceeding 5,000 monthly views on a free plan must upgrade to a paid Stats subscription.",
+      "source": "https://wordpress.com/support/stats/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "WordPress.com's own Stats documentation emphasizes data anonymity (aggregate view counts, 28-day log retention) but does not claim to be cookieless or consent-free by default; no official statement confirms cookieless operation.",
+      "source": "https://wordpress.com/support/stats/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No native session replay feature in Jetpack Stats or elsewhere in WordPress.com; only obtainable by installing a third-party plugin, which itself requires a plugin-capable plan (Business/Commerce).",
+      "source": "https://wordpress.com/support/stats/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "Same as session replay: no native heatmap feature in Jetpack Stats or WordPress.com core; only available via a third-party plugin requiring a plugin-capable plan.",
+      "source": "https://wordpress.com/support/stats/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Basic excerpt/description editing is available on all plans; the dedicated SEO Tools panel for full custom meta titles/descriptions with live previews and custom title-tag formatting requires Premium, Business, or Commerce (not Free or Personal).",
+      "source": "https://wordpress.com/support/seo/seo-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Native permalink/slug editing for every post and page on all plans, including Free.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Minimal on custom domains: permalink structure is configurable under site settings, following core WordPress permalink conventions, with the same category/tag base prefix as WordPress.org. The Free plan and any site still on a wordpress.com subdomain is additionally constrained by that forced subdomain (yoursite.wordpress.com) as the entire root URL.",
+      "note": "Once on a custom domain (Personal+), URL flexibility closely matches WordPress.org.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "No native redirect manager; WordPress.com's own support documentation directs users to install a plugin (Redirection, or 301 Redirects) to manage 301s. Since plugin installation itself now requires Personal plan or higher, page-level redirects are effectively gated behind Personal+.",
+      "source": "https://wordpress.com/support/courses/seo/manage-redirects-for-better-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Self-referencing canonical tags are output automatically on all plans (inherited from WordPress core behavior); the SEO Tools panel (Premium+) adds the ability to add canonical URLs to archive pages specifically.",
+      "source": "https://wordpress.com/support/seo/seo-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Native \"discourage search engines from indexing this site\" toggle in site visibility/privacy settings controls the robots meta output; this is a site-wide switch rather than direct raw robots.txt file editing, matching WordPress core's virtual-robots.txt behavior.",
+      "source": "https://wordpress.com/support/settings/privacy-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "XML sitemap automatically generated and enabled by default at yoursite.com/sitemap.xml for every WordPress.com site (via built-in Jetpack functionality), including image/video sitemaps and a News sitemap; limited to 1,000 recently-updated posts per the support docs. No manual setup required on any plan.",
+      "source": "https://wordpress.com/support/sitemaps/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "plugin",
+      "note": "No dedicated native schema.org/JSON-LD markup builder documented for WordPress.com beyond what Jetpack outputs for specific content types (e.g., Publicize-related markup); comprehensive custom structured data (Article, Product, FAQ, etc.) requires an SEO/schema plugin, available starting at the Personal plan once plugin access is unlocked.",
+      "source": "https://wordpress.com/support/seo/seo-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "No native hreflang generation; requires a multilingual plugin (WPML or Polylang), both of which generate hreflang tags automatically once installed. Plugin installation requires Personal plan or higher.",
+      "source": "https://wordpress.com/blog/2025/11/06/how-to-build-a-multilingual-wordpress-website/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Jetpack's built-in Social/Publicize features generate Open Graph and Twitter Card meta tags automatically once a social connection module is active; the Premium+ SEO Tools panel adds further social preview controls.",
+      "source": "https://wordpress.com/support/seo/seo-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": false,
+      "note": "The native \"discourage search engines\" control documented in WordPress.com's own privacy settings is a site-wide toggle, not a per-page/per-post noindex field; true per-page noindex requires an SEO plugin (available Personal+).",
+      "source": "https://wordpress.com/support/settings/privacy-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Native alt text field in the Media Library and block editor's image block on every plan, including Free.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Blogging (Posts) is native and central to WordPress.com, inherited from WordPress core, available on every plan including Free.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "plugin",
+      "note": "Unlike self-hosted WordPress.org (where register_post_type() is a core PHP API any developer can call), WordPress.com site owners without server/code access rely on plugins (e.g., Advanced Custom Fields, Pods) or Business-plan custom code to create true custom post types/collections; not a point-and-click native feature in the dashboard.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Categories and tags are native taxonomies on every plan, inherited from WordPress core.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native \"Publish\" date/time scheduling for posts and pages on every plan, including Free.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native post/page revision history and restore, same as WordPress core; Business/Commerce additionally layer on real-time full-site backups with one-click restore.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Native roles (Administrator, Editor, Author, Contributor, Subscriber, plus a WordPress.com-specific Viewer role for private sites) support multi-author workflows on every plan.",
+      "source": "https://wordpress.com/support/user-roles/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Native RSS feeds auto-generated for posts, categories, tags, and comments on every WordPress.com site, no setup required.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "WordPress.com's public REST API (developer.wordpress.com) supports reading public content openly and writing content via OAuth2-authenticated requests; same read/write capability model as the WordPress.org REST API, hosted and managed by Automattic.",
+      "source": "https://developer.wordpress.com/docs/api/",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "The Form block (built on Jetpack Forms) is included in the block editor by default and activated out of the box on all sites including Free, not explicitly plan-gated for the core form-building capability.",
+      "source": "https://wordpress.com/support/wordpress-editor/blocks/form-block/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Fully native Paid Newsletters/subscriptions system: site owners can gate posts to free or paid subscribers using the Paywall block with custom pricing, explicitly available on any WordPress.com plan including the free plan (Automattic takes a transaction fee via Stripe on payments).",
+      "source": "https://wordpress.com/support/paid-newsletters/",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Commerce plan bundles fully managed WooCommerce (store setup, hosting, and store tools included without needing to separately install/host WooCommerce); lower plans support only simple payment buttons (PayPal/Stripe), not a full storefront.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Free/Personal/Premium: no true storefront, only payment/donation buttons for individual items, no product catalog. Business: WooCommerce available via plugin install with no WordPress.com-imposed product cap. Commerce: unlimited products and unlimited orders explicitly stated.",
+      "note": "Practical ceiling at very large catalog sizes is server/database performance, not a stated plan limit, matching WooCommerce's behavior on WordPress.org.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "WordPress.com's own cut on top of payment-processor fees: 10% (Free plan payment buttons), 8% (Personal/Premium payment buttons), 0% (Business and Commerce, both of which waive the WordPress.com fee for WooCommerce/WooPayments transactions). Payment processor fees (e.g., Stripe/WooPayments ~2.9% + $0.30/transaction) always apply on top, regardless of plan.",
+      "note": "This tiered platform fee (separate from payment processing) is a meaningful cost difference from self-hosted WordPress.org + WooCommerce, which charges 0% platform fee at every tier.",
+      "source": "https://wordpress.com/blog/2023/06/22/introducing-payments-for-the-free-plan-and-up/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Commerce plan: WooPayments plus standard WooCommerce gateway ecosystem (Stripe, PayPal, Square, and others via extensions), in-person payments in the US/Canada. Lower tiers (Free through Premium): payment buttons only, limited to PayPal and Stripe.",
+      "note": "Gateway breadth on Commerce approaches WordPress.org + WooCommerce; lower tiers are far more limited since they lack a real checkout/cart system.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Commerce plan explicitly supports digital downloads with instant delivery; Premium plan payment buttons can also sell simple digital/paid content via paid content gating.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Commerce plan lists subscription/recurring revenue models as a supported product type via the bundled WooCommerce Subscriptions-class functionality; Premium plan also supports simple recurring payment buttons for memberships/donations at a smaller scale.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Commerce plan explicitly advertises selling in 60+ countries and accepting 135+ currencies as a built-in capability, not requiring a separate paid extension the way base WooCommerce on WordPress.org typically does.",
+      "source": "https://wordpress.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Commerce plan includes in-person payments/point-of-sale support for the US and Canada via the Woo mobile app and card-reader integration.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Commerce plan includes built-in abandoned cart recovery as part of its bundled email marketing automation, without needing a separate paid extension purchase (unlike bare WooCommerce on WordPress.org, which typically requires an add-on for this).",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Commerce plan includes shipping carrier integrations (UPS, USPS, FedEx, Canada Post, Royal Mail, Australia Post) and automated tax calculation (TaxJar, Avalara AvaTax) bundled into the plan, rather than requiring separate paid WooCommerce extensions as on self-hosted WordPress.org.",
+      "note": "This bundling is a meaningful convenience/cost advantage over assembling the same stack manually on WordPress.org.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Native export tool produces a complete WXR (WordPress eXtended RSS/XML) file covering posts, pages, comments, categories, and tags, on any plan including Free; available at any time, no plan restriction found in official docs.",
+      "source": "https://wordpress.com/support/moving-a-blog/export-and-migrate-a-wordpress-com-site/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "WXR (WordPress eXtended RSS/XML), the same standard format used by WordPress.org, importable into self-hosted WordPress or other XML-import-capable platforms. Export does not bundle actual media files (only reference links requiring the original site to stay live during import) and excludes themes/design customizations and plugin data/settings.",
+      "note": "Design/theme and plugin configuration do not travel with a standard content export, only post/page/comment content.",
+      "source": "https://wordpress.com/support/moving-a-blog/export-and-migrate-a-wordpress-com-site/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "Business/Commerce plans provide SFTP/SSH and phpMyAdmin database access, but core WordPress files remain Automattic-managed and are not downloadable via SFTP; a full like-for-like design/site copy to another host requires a migration plugin (e.g., All-in-One WP Migration) or manual theme rebuild, not a single clean export. Free through Premium have no file-level access at all.",
+      "source": "https://wordpress.com/forums/topic/export-whole-website-with-sftp-or-another-way/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains registered or connected through WordPress.com can be transferred out to another registrar at any time (after unlocking and obtaining an auth code), per official domain-transfer documentation. No lock-in on the domain itself.",
+      "source": "https://wordpress.com/support/domains/transfer-domain-registration/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "This is the defining structural difference from WordPress.org: a WordPress.com site cannot be picked up and run on other infrastructure as-is. Content can be exported/migrated (see ownership.content_export), but the live site itself only runs on Automattic's managed platform.",
+      "source": "https://wordpress.com/support/moving-a-blog/export-and-migrate-a-wordpress-com-site/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The public WordPress.com REST API exposes full read access to public content and authenticated read/write access to private/owned content, matching the WordPress.org REST API's content model.",
+      "source": "https://developer.wordpress.com/docs/api/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment: content (posts/pages/comments) exports cleanly via WXR on any plan, which caps the downside meaningfully below a true walled-garden builder like Wix or Squarespace. But hosting itself is not portable (site only runs on Automattic's infrastructure), design/theme migration is only partial even on Business/Commerce, and plugin/ecommerce configuration doesn't travel with a standard export. That combination lands WordPress.com in the middle: safer to leave than a proprietary hosted builder, but with real friction versus WordPress.org's \"just move the files and database\" portability.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "50,000+ plugins from the WordPress.org plugin directory, available starting on the Personal plan ($4/mo annual) and up; thousands of free and premium themes via the WordPress.com theme showcase, drawing on the same underlying WordPress.org free theme directory plus WordPress.com-exclusive premium/partner themes",
+      "note": "Same underlying plugin directory as WordPress.org, so ecosystem size is effectively shared; the meaningful difference is plan-gating (not available on Free) rather than a smaller catalog.",
+      "source": "https://wordpress.com/blog/2026/04/02/plugins-and-customization-on-every-paid-plan/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native, documented public REST API (developer.wordpress.com) available for every WordPress.com site, with OAuth2 authentication for write access.",
+      "source": "https://developer.wordpress.com/docs/api/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native to WooCommerce on the Commerce plan (order/product webhooks, same as WordPress.org's WooCommerce); general-purpose outbound webhooks outside ecommerce typically require a plugin, available Personal+.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "note": "Custom code blocks/header-footer injection require either a plugin (Personal+) or, for full theme-file-level custom code, SFTP/SSH/Git access on Business and Commerce. Not available on Free.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Same underlying stack as WordPress core: PHP, MySQL/MariaDB, JavaScript/React (Gutenberg block editor). Business/Commerce plans expose SFTP/SSH, WP-CLI, and Git/GitHub Deployments for a developer workflow closer to self-hosted WordPress, within the constraints of Automattic-managed core files.",
+      "note": "Developer tooling (WP-CLI, Git deploys) is a Business-plan-and-up feature, not available on lower tiers.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "WP-CLI access is included on Business and Commerce plans via SSH; not available on Free, Personal, or Premium.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Via plugin (Zapier's official WordPress plugin, Make via REST API), same integration path as WordPress.org; requires Personal plan or higher for plugin installation, plus WooCommerce-specific Zapier support on Commerce.",
+      "source": "https://wordpress.com/blog/2026/04/02/plugins-and-customization-on-every-paid-plan/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Jetpack features (stats, security, CDN, social sharing/Publicize, image optimization) are built directly into the WordPress.com dashboard rather than installed as a separate plugin, since WordPress.com runs on the same underlying infrastructure Jetpack was built to extend. Google Analytics integration on Premium+; Google Ads credits and email marketing automation on Business/Commerce; marketplace integrations (Amazon, Google Shopping, eBay, Facebook, TikTok, Pinterest) bundled into Commerce via WooCommerce extensions.",
+      "note": "First-party integration depth is notably deeper out-of-the-box than WordPress.org, where equivalent functionality (stats, CDN, image optimization) requires installing and configuring Jetpack or comparable plugins yourself.",
+      "source": "https://wordpress.com/ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "The built-in AI Assistant can generate and modify full page layouts, colors, and fonts through the Appearance/Site Editor via natural-language prompts, going beyond copy drafting into structural site generation.",
+      "source": "https://wordpress.com/support/wordpress-editor/ai-assistant/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "Native AI Assistant handles drafting, rewriting for tone/clarity, and title generation directly inside the block editor. Free plan gets 20 lifetime requests; unlimited(-ish) fair-use access is included on all paid plans (Personal and up).",
+      "source": "https://wordpress.com/support/wordpress-editor/ai-assistant/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "Native AI image generation and editing within the block editor and Media Library (e.g., \"generate an image of X\"), included in the same AI Assistant feature as copy generation.",
+      "source": "https://wordpress.com/support/wordpress-editor/ai-assistant/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "The Premium+ SEO Tools panel includes AI-powered metadata generation for titles/descriptions; separate from the general-purpose AI Assistant.",
+      "source": "https://wordpress.com/support/seo/seo-tools/",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Editorial judgment: WordPress.com runs WordPress core (PHP), fundamentally server-rendered HTML favorable for AI crawlers. But no official doc claims automatic schema.org/structured-data generation out of the box (schema requires a plugin, which requires a plugin-capable plan); custom meta descriptions/titles per page are gated to Premium and up; and llms.txt is manual and restricted to Business/Commerce. Solid technical foundation, but AI-specific and schema tooling is either absent by default or locked behind upper tiers.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "WordPress.com has an official support doc for adding an llms.txt file (lightweight llms.txt or full llms-full.txt), but it's a manual SFTP-upload workflow (or via an SEO plugin), not an automatic one-click generator, and restricted to Business and Commerce plans only.",
+      "source": "https://wordpress.com/support/add-llms-txt-to-your-site/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "A single sitewide 'Prevent third-party sharing' toggle (Settings > Reading > Site Visibility) excludes public content from Automattic's network of third-party content/research partners (covering AI training use), available to all sites regardless of plan; but it's one on/off switch, not per-bot control. True robots.txt editing (allowing per-bot rules) requires Business/Commerce via SFTP/file editor.",
+      "source": "https://wordpress.com/blog/2024/02/27/more-control-over-the-content-you-share/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "WordPress.com has an official, built-in MCP server enabling AI agents (Claude Desktop, VS Code, Cursor, ChatGPT) to interact with WordPress.com accounts/sites via OAuth 2.1, announced October 2025; available on all paid plans (Personal and up), not on the Free plan.",
+      "source": "https://developer.wordpress.com/docs/mcp/",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "WordPress.com's AI Assistant (relaunched February 2026, built into the block editor) covers content drafting/rewriting, title generation, AI image generation/editing, and design/layout changes via natural-language prompts in the Site Editor, plus @ai mentions in collaborative block notes for fact-checking. Free plan is capped at 20 lifetime requests; all paid plans (Personal and up) include materially higher fair-use limits. This is a first-party, single-vendor AI assistant baked into the editor, in contrast to WordPress.org's infrastructure-first approach (Abilities API/AI Client added in WP 7.0) that lets any plugin plug in its own AI provider rather than shipping one default assistant.",
+      "note": "Architecturally opposite approach from WordPress.org: WordPress.com ships one integrated first-party assistant, WordPress.org ships a provider-agnostic framework for others to build on.",
+      "source": "https://wordpress.com/blog/2026/02/17/wordpress-ai-assistant/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "Six-role hierarchical system (Administrator, Editor, Author, Contributor, Subscriber, plus a WordPress.com-specific Viewer role for private sites) where each role inherits the capabilities of the one below it. This is simpler and less customizable than WordPress.org's granular, individually-assignable capability system (add_cap/remove_cap), per WordPress.com's own documentation contrasting the two.",
+      "source": "https://wordpress.com/support/user-roles/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "A single WordPress.com account can own and manage multiple separate sites, and additional sites can be created at any time, but each individual site needs its own separate paid plan/subscription to unlock that plan's features; there is no bundled multi-site license or pooled discount on a standard account (Automattic for Agencies is a separate program for agencies managing many client sites).",
+      "source": "https://wordpress.com/support/account-and-site-management/",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Post-locking prevents two users from editing the same post simultaneously and shows a \"someone else is editing\" notice, inherited from WordPress core; not true simultaneous co-editing (like Google Docs).",
+      "source": "https://wordpress.com/support/user-roles/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "plugin",
+      "note": "Native \"Pending Review\" post status exists for Contributors, but structured multi-step editorial approval workflows require a plugin (e.g., PublishPress), available starting at the Personal plan.",
+      "source": "https://wordpress.com/support/user-roles/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "True staging site environments (a full clone of the production site for testing changes, with two-way database/file sync back to production) are a native, one-click feature on Business and Commerce plans; production and staging share the plan's storage allocation 50/50. Lower plans get preview-only (draft preview before publishing), same as WordPress.org core.",
+      "source": "https://wordpress.com/blog/2023/05/02/announcing-staging-sites/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "The AI Assistant's collaborative block notes support @ai mentions for in-editor commentary/fact-checking on drafts, a WordPress.com-specific capability not present in bare WordPress.org core (which has no native in-editor commenting as of this dataset's WordPress.org entry).",
+      "source": "https://wordpress.com/support/wordpress-editor/ai-assistant/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No dedicated native admin-action audit/activity log surfaced in official plan-feature documentation; Business/Commerce activity/backup history logs changes for restore purposes but is not documented as a general-purpose security audit log the way a plugin like WP Activity Log provides on WordPress.org.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Free plan: community forums only. Personal/Premium: email/ticket support (documented as \"priority support\" starting Personal). Business/Commerce: 24/7 live chat and email support from Automattic's own \"Happiness Engineers,\" covering both hosting and website-building questions.",
+      "note": "Support channel breadth scales directly with plan tier, unlike WordPress.org where support is entirely community-forum-based regardless of \"plan\" since there is no vendor plan.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "note": "24/7 priority support from Automattic's own support staff (\"Happiness Engineers\") is included on Business and Commerce plans; lower tiers get email/community support without a 24/7 guarantee.",
+      "source": "https://wordpress.com/support/plan-features/business-plan/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: wordpress.com/support provides extensive, actively maintained, plan-aware official documentation (per-plan feature pages, guided courses like the SEO course referenced above, developer docs at developer.wordpress.com), on par with WordPress.org's documentation depth and easier to navigate for non-technical users since it's written for a single managed product rather than a sprawling ecosystem.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "WordPress.com sites are a large subset of the broader WordPress ecosystem (WordPress overall powers roughly 43% of all websites per the commonly cited W3Techs figure, spanning both .com and .org); WordPress.com specifically runs dedicated community forums at wordpress.com/forums and en.forums.wordpress.com with millions of threads, plus access to the wider WordPress community (WordCamps, Stack Overflow, third-party WordPress content).",
+      "note": "Community size is shared with the broader WordPress ecosystem rather than being a WordPress.com-exclusive figure; treat the 43% stat as approximate and covering all WordPress deployments, not .com alone.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": null,
+      "note": "No SOC 2, ISO 27001, or similar third-party security certification found published specifically for the standard WordPress.com consumer/business product. Automattic's separate enterprise product, WordPress VIP, does hold SOC 2 Type I attestation and other enterprise certifications, but that is a distinct, higher-tier offering outside the scope of the plans covered in this listing (Free through Commerce).",
+      "source": "https://wpvip.com/blog/soc2-type1-attestation/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Real-time automatic backups (via the same underlying technology as Jetpack VaultPress Backup) with one-click restore are included natively on Business and Commerce plans, no plugin/setup required; saved at least daily and more frequently during active editing. Lower plans (Free/Personal/Premium) rely on content revision history rather than full-site backup/restore.",
+      "source": "https://wordpress.com/blog/real-time-backups",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No dedicated native accessibility-auditing tool built into the WordPress.com dashboard beyond what's inherited from WordPress core (accessibility-coding-standard editor prompts, alt-text nudges). WCAG/ADA scanning, accessibility statements, and toolbar widgets are available via third-party plugins (e.g., Accessibility Checker, Accessibility Tool Kit) from the shared WordPress.org plugin directory, available starting on the Personal plan.",
+      "note": "Same plugin-dependent model as WordPress.org for deeper accessibility tooling; WordPress.com adds no first-party accessibility product on top.",
+      "source": "https://wordpress.com/plugins/accessibility-checker",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "No native multi-language content system (multiple language versions of the same page with automatic switching); WordPress.com's own guidance for multilingual sites points to either a manual approach (separate pages per language, manually linked) or third-party plugins like Polylang/WPML for a real system, both of which require Personal plan or higher for plugin installation.",
+      "source": "https://wordpress.com/blog/2025/11/06/how-to-build-a-multilingual-wordpress-website/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Not native, but standard once a multilingual plugin (WPML, Polylang) is installed (Personal+); both provide structured translation-management workflows, identical to the WordPress.org experience since it's the same plugins.",
+      "source": "https://wordpress.com/blog/2025/11/06/how-to-build-a-multilingual-wordpress-website/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Not native; WPML and Polylang (Personal+ plugin access) automatically generate hreflang tags and per-locale URL structures once installed, matching WordPress.org's plugin-based approach.",
+      "source": "https://wordpress.com/blog/2025/11/06/how-to-build-a-multilingual-wordpress-website/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Native RTL (right-to-left) language support inherited from WordPress core and the block editor for languages like Arabic and Hebrew; the WordPress.com dashboard/admin interface itself is also available in RTL for supported languages.",
+      "source": "https://wordpress.com/support/plan-features/",
+      "verified": "2026-07-08"
+    }
+  }
+}

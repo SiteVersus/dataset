@@ -1,0 +1,746 @@
+{
+  "slug": "durable",
+  "name": "Durable",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Durable Technologies Inc.",
+      "note": "Founded by James Clift (CEO); headquartered between Vancouver, Canada and San Francisco, California per third-party company profiles (Durable's own About page does not state HQ city). Legal entity name per Terms of Service.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2021,
+      "note": "Durable's own About page frames the company's founding story without a single explicit year, but third-party sources (BetaKit funding coverage, founder bio) place founding in September 2021, with the public product ramping through 2022. No Wikipedia article exists for Durable. Used 2021 as the incorporation/founding year rather than the later public-launch-momentum year some reviews cite as 2022.",
+      "source": "https://durable.com/about",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "AI-generated website plus bundled managed hosting; positioned by the vendor as a full 'AI business builder' (site + CRM + invoicing + bookings + marketing), not a traditional CMS.",
+      "source": "https://durable.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary closed-source SaaS; no source-available or open-source licensing found anywhere in vendor materials.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (commercial SaaS)",
+      "note": "No Wikipedia page exists for Durable; sourced from the official Terms of Service instead.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Solo service-based businesses launching quickly (contractors, cleaners, coaches, salons)",
+        "Home services (landscaping, plumbing, electrical, painting)",
+        "Health, wellness and beauty appointment-based businesses",
+        "Photography, creative and consulting freelancers",
+        "Businesses wanting a bundled site + CRM + invoicing + booking tool instead of separate SaaS subscriptions"
+      ],
+      "note": "Inferred from Durable's own homepage industry examples and positioning ('the complete AI business builder'); explicitly not positioned for ecommerce or content-heavy publishing.",
+      "source": "https://durable.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://durable.com/pricing",
+      "note": "Legacy durable.co domain 301-redirects to durable.com.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free plan lets you build and preview a site, but publishing to a live custom domain requires a paid plan; free sites run on a Durable subdomain with Durable branding.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Free Durable subdomain only (no custom domain), 5 AI images/month, 10 AI chat messages/month, CRM capped at 10 customers, Durable branding shown; site cannot be published live without upgrading.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No separate time-limited trial of paid plans; the Free plan itself functions as an indefinite hands-on trial (build and preview for free), but going live requires converting to a paid Launch or Grow subscription.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 22,
+      "note": "Launch plan, billed annually (monthly equivalent); $25/month if billed monthly. Launch is the cheapest tier that includes a free custom domain and lets you actually publish. Official pricing FAQ: 'A Launch subscription starts at $22 per month.'",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 41,
+      "note": "Grow plan, billed annually (monthly equivalent); marketed as unlocking unlimited team members, unlimited AI chat, daily blog posting, and 10x AI usage over Launch. Official pricing FAQ: 'A Grow subscription starts at $41 per month.'",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Durable has no dedicated ecommerce plan or product-catalog/cart tier. Selling is done via individual product pages plus external Stripe Payment Links (see ecommerce.native); no separate ecommerce-specific price point exists to report.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Launch ($22/mo annual)",
+      "note": "Durable branding appears on the Free plan; removed starting at the Launch tier, which is also the first tier with a real custom domain.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Official pricing FAQ states the Launch plan is '$22/month (billed annually) or $25/month (billed monthly)'; monthly billing costs more than the annual-equivalent rate, consistent with a standard annual discount structure (about 15% per the toggle savings labels).",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No money-back guarantee is documented in official sources. Durable's Terms of Service explicitly state fees are 'non-cancelable and non-refundable' and quantities cannot be decreased mid-term; some third-party review sites claim a '30-day money-back guarantee' but this directly contradicts the official ToS language and could not be corroborated on durable.com, so it is treated as unverified/likely inaccurate rather than reported as fact.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Durable's core pitch is bundling: it markets the Launch plan ($25/mo list) against a claimed ~$396/month cost of buying a website builder, CRM, booking tool, and marketing suite separately. Custom domain registration is included free (vendor cites up to $20-40 value) rather than billed separately. Selling products requires layering in Stripe's own processing fees (2.9% + $0.30 standard US card rate) since Durable has no native commerce/cart fees of its own. No documented per-overage add-on pricing (e.g., extra AI credits) was found beyond the plan-tier step-ups themselves.",
+      "source": "https://durable.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "AI generates a full page/section layout from a business description; editing happens through a drag-and-drop interface for swapping images, adjusting headings/fonts, and reordering or regenerating sections, rather than a freeform pixel canvas or a rigid fixed-template system.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Vendor copy: 'use the intuitive drag-and-drop editor to control layouts, swap images, adjust headings, and customize fonts.'",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text can be edited inline directly on the page; an AI rewriting toolbar can also make selected copy longer, shorter, more casual, or more professional.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "Durable only documents a single-step Undo (a toast notification with an 'Undo' button appears after an edit like a section deletion). No dedicated version-history panel or multi-step rollback feature is documented in the help center, unlike competitors with snapshot-based history.",
+      "source": "https://help.durable.com/en/articles/15199755-how-to-undo-your-last-change-in-the-editor",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Standard behavior for the web-based editor; changes are saved as you edit without a manual save step (implicit in the undo/toast-notification workflow and general product design).",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "Durable has no dedicated iOS or Android app; the site is built and edited entirely through the web-based editor, including on a mobile browser, but there is no native app for editing.",
+      "source": "https://durable.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "No official claim of a safe template-switch feature. Because each site is freshly AI-generated from a business description rather than picked from a swappable template gallery, changing the overall design/layout is not documented as a non-destructive operation.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: the entire value proposition is speed and simplicity (answer 3 questions, get a full site in about 30 seconds), with a straightforward drag-and-drop editor layered on top; this is the lowest-friction entry point of any AI builder profiled, at the cost of design depth.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Durable does not publish a browsable template gallery or an official template count; the AI selects and customizes a layout per business rather than offering a numbered template library, so there is no comparable official figure to cite.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": null,
+      "note": "Vendor copy confirms font selection/customization from within the editor ('adjust headings, and customize fonts') but does not specify whether arbitrary custom font file upload is supported versus choosing from a preset palette of fonts; could not independently verify true file-upload custom fonts from official sources.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Vendor states all Durable sites are 'automatically responsive and optimized for mobile devices, tablets, and desktops' with no documented manual breakpoint editor.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom code (including CSS) can be added via a head/footer embed on the Add Custom Code feature; applies site-wide (not per-page). Plan-gating of this specific feature could not be independently confirmed from official sources.",
+      "source": "https://help.durable.com/en/articles/14087408-add-custom-code-to-your-website",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Same custom code embed feature supports JavaScript (e.g., tracking/ad pixels, third-party widgets), applied to the site header/footer across all pages rather than per-page.",
+      "source": "https://help.durable.com/en/articles/14087408-add-custom-code-to-your-website",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native animation, interaction, or scroll-effect toolset is documented anywhere in official Durable marketing or help content; the product's design surface is limited to layout, image, color, and font adjustments.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": null,
+      "note": "Durable applies a consistent AI-selected color palette and font pairing across a generated site, but no official documentation describes a dedicated global design-tokens/style-guide panel distinct from per-section editing; unverified either way from official sources.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial judgment: Durable optimizes hard for speed over control. Layouts are AI-generated and adjusted within a constrained section/drag-and-drop system with no freeform canvas, no native animation tools, and unconfirmed custom-font upload; site-wide (not per-page) custom code is the main escape hatch. This is the most constrained editing model among AI-generation-first builders in this comparison set.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Vendor: 'Durable includes free hosting with all plans.'",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "No self-hosting path exists; sites run exclusively on Durable's own infrastructure (Cloudflare-fronted). No reverse-proxy or bring-your-own-infrastructure option is documented, unlike some competitors that offer a proxy workaround.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Official pricing-page FAQ: 'All Durable domains are hosted on a content delivery network called Cloudflare. We chose Cloudflare because they offer fast and secure SSL generation, firewalls, and excellent protection from all web attacks including DDoS.'",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Included as part of the Cloudflare-backed hosting described in the pricing FAQ ('fast and secure SSL generation').",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or guaranteed percentage found in official Durable materials (no trust center or dedicated infrastructure/status page located).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": null,
+      "note": "No bandwidth or storage caps are published on the pricing page; plan limits are expressed instead as AI-usage quotas (images/month, AI chat messages/month, blog posts/month), not bandwidth/storage. Could not confirm whether a hidden bandwidth ceiling exists.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Multiple independent reviews and Durable's own domain-transfer FAQ (which offers only to hand over the custom domain name, not the site) corroborate that there is no HTML/code export; you cannot copy or export a Durable site's underlying code to self-host it elsewhere.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": null,
+      "note": "Durable is not tracked as a distinct technology in the HTTP Archive CWV Technology Report as of the latest available month; the API call https://cdn.httparchive.org/v1/cwv?technology=Durable&geo=ALL&rank=ALL returns an empty result set (no origins attributed to 'Durable'), consistent with it being a comparatively young/lower-adoption platform not yet crawled at sufficient volume for CrUX/HTTP Archive to report on. Durable's own help center instead cites internal Google Lighthouse audit scores (see performance.image_optimization note) rather than field CWV data.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Durable&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Help center: 'All images uploaded to your Durable website are automatically compressed and optimized for web delivery without sacrificing visual quality,' unconditional with no manual/opt-in step described. Durable also cites internal Lighthouse audits showing sites 'typically achieve 90+ scores for categories like SEO, Accessibility, and Best Practices' (a vendor-reported lab metric, not independently verified field data).",
+      "source": "https://help.durable.com/en/articles/14808637-optimizing-website-performance-for-search-engines",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "no",
+      "note": "Durable's dedicated performance article documents automatic image compression and lazy loading in detail, but contains no mention of srcset/sizes, responsive breakpoints, WebP/AVIF format conversion, or LQIP/blur-up placeholders. Given the article documents performance features in specific detail and would likely mention responsive image markup if it existed (a common marketing point), the silence is treated as a verified absence rather than an unknown, though not 100% conclusive.",
+      "source": "https://help.durable.com/en/articles/14808637-optimizing-website-performance-for-search-engines",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Help center confirms images/media load only as they approach the viewport to reduce initial page load time.",
+      "source": "https://help.durable.com/en/articles/14808637-optimizing-website-performance-for-search-engines",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Content delivery is handled automatically through the Cloudflare CDN with no documented site-owner-facing cache-control settings or configuration panel.",
+      "source": "https://help.durable.com/en/articles/14808637-optimizing-website-performance-for-search-engines",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO title and meta description are editable via page settings; an 'AI generate SEO' action can also regenerate them automatically after content changes.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": null,
+      "note": "Durable's foundational-SEO help article covers meta tags, sitemap, robots.txt, structured data, OG tags, and noindex in detail but does not explicitly address whether page URL slugs are user-editable; could not independently confirm from official sources.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": null,
+      "note": "No official documentation describing forced URL patterns (e.g., blog post path structure, page nesting rules) was found.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "no",
+      "note": "No native redirect-management feature is documented anywhere in Durable's help center or SEO guide (the SEO & GEO collection and the dedicated SEO-features article cover meta tags, sitemap, robots.txt, canonical/OG, and noindex, but redirects are absent), and no third-party source references a redirects tool. Treated as a verified absence rather than an unknown.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": null,
+      "note": "Durable's own blog SEO guide page uses a canonical tag in its metadata (confirming the platform emits canonical tags on its own content), but the foundational-SEO help article does not explicitly describe self-referencing canonical tag behavior or owner-level canonical overrides for customer sites; unverified for end-user sites specifically.",
+      "source": "https://durable.com/blog/seo-guide-for-durable-websites",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "Help center: robots.txt is generated automatically 'to guide search engine crawlers' with no dashboard configuration option offered to site owners.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "sitemap.xml is auto-generated and auto-updated listing all public pages with last-modified timestamps; owners may submit it to Google Search Console but cannot manually configure its contents.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Help center: JSON-LD structured data is automatically generated from the business profile and page content on all published pages and is explicitly 'not directly editable in the dashboard'; fully automatic with no manual JSON-LD authoring path documented.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "no",
+      "note": "Durable has no native multi-locale site structure (see i18n.multilingual), so there is no native hreflang implementation; multilingual/hreflang support would depend entirely on a third-party translation widget layered on top (e.g., Weglot), which is out of platform scope.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph tags are generated automatically, with the OG social-share image customizable per page via page settings.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "A per-page 'noIndex' toggle in page settings adds a noindex meta directive, and also excludes the page from both the XML sitemap and Durable's llms.txt file (Durable's own AI-crawler-facing file); a notably AI-search-aware implementation detail.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "All uploaded images automatically receive AI-generated descriptive alt text; whether owners can manually override/edit the AI-written alt text per image was not explicitly confirmed in official docs, but automatic generation itself is documented.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native AI Blog Builder lets owners create long-form posts with AI-generated text and images; part of the core product, not a third-party plugin.",
+      "source": "https://durable.com/blog/seo-guide-for-durable-websites",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "Durable's content model is limited to pages and blog posts; no documented ability to define custom content types/collections (e.g., a portfolio or events collection) beyond the built-in page and blog structures, unlike CMS-style competitors with a generic collections/CMS layer.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog posts can be organized into categories within the native blog builder; tagging beyond basic categories is not documented as available.",
+      "source": "https://durable.com/blog/seo-guide-for-durable-websites",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": false,
+      "note": "No native 'publish at a future date/time' scheduling for blog posts is documented; Durable's own SEO & GEO / blog materials describe on-demand AI generation and manual publishing, not a scheduling queue.",
+      "source": "https://durable.com/blog/seo-guide-for-durable-websites",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "Same single-step Undo mechanism covers all editing (design and blog content); no dedicated content revision log or rollback-to-a-prior-version feature is documented for blog posts or pages specifically.",
+      "source": "https://help.durable.com/en/articles/15199755-how-to-undo-your-last-change-in-the-editor",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Additional team members/users can be added to a Durable workspace (unlimited on Grow, per the pricing FAQ), with a documented 'view-only for website, team, and settings' contributor role that can still manage contacts, invoices, bookings, and the blog; i.e., a real (if basic) multi-role authoring setup rather than single-user only.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": null,
+      "note": "No official documentation confirms or denies native RSS feed generation for the blog; not covered in the SEO & GEO collection or the blog SEO guide.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "none",
+      "note": "No public content/CMS API is documented anywhere in Durable's help center or developer-facing materials; the platform exposes no way to programmatically read or write site/blog content.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "none",
+      "note": "Durable's own blog post on the topic confirms there is no native store: 'you can use Durable to create an e-commerce website... All you need to do is generate a website and add a link from Stripe.' There is no product catalog, cart, or checkout inside Durable itself; individual product pages plus a 'List' section block can approximate a shop front, but every purchase button redirects off-platform to a Stripe-hosted payment page. Official pricing FAQ corroborates: 'Durable is not designed specifically to support e-commerce businesses.'",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "No native product catalog exists, so there is no Durable-defined product limit; any practical limit would come from how many individual product pages/Stripe Payment Links an owner manually creates, not a platform-enforced cap.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Not applicable in the traditional sense: Durable has no native checkout, so it charges no per-transaction commerce fee of its own. All product-sale payments route through Stripe's own hosted Payment Links, subject only to Stripe's standard processing rates. Durable's native Payments/Invoicing feature (for services, not product sales) is Stripe-backed; whether Durable adds any markup on top of Stripe's standard invoicing fee was not confirmed in official documentation.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe only, via Payment Links (for one-off product sales) and via Durable's native Invoicing/Payments feature (Stripe-backed, for service billing). No PayPal, Square, or other gateway integration documented.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "No native digital product delivery mechanism (e.g., automatic file/license delivery post-purchase); a Stripe Payment Link can technically be used to charge for a digital product, but there is no built-in fulfillment.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring billing is possible only by configuring a recurring Stripe Payment Link externally; nothing native inside Durable manages subscriptions or recurring product billing (Durable's own native recurring-billing feature is its Invoicing tool, which is service/client-billing oriented rather than a product-subscription commerce feature).",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "No native multi-currency selling capability documented; since there is no native cart/checkout, currency handling would be whatever Stripe's Payment Link is configured for, not a Durable platform feature.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability documented anywhere in official Durable materials.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No cart concept exists on the platform at all (see ecommerce.native), so there is nothing to recover; abandoned-cart flows are structurally impossible without a native cart.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "None native. Any shipping or tax calculation would need to be handled entirely inside the external Stripe Payment Link/checkout configuration, outside Durable's own product surface.",
+      "source": "https://durable.com/blog/how-to-create-an-e-commerce-website-with-durable",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "none",
+      "note": "No documented content export feature (no CSV/JSON export of blog posts, CRM contacts, or page content) and no content API exists to pull data out programmatically; Terms of Service describe only a 7-day account-restoration window after a deletion request, not an export mechanism.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "None documented. No file-based export format (CSV, XML, JSON) or code export path exists for site content, design, or CRM/customer data.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Multiple corroborating sources (third-party reviews plus the absence of any export feature in official docs) confirm you cannot copy or export a Durable site's code; the site exists only on Durable's infrastructure and cannot be taken elsewhere.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains registered/connected through Durable can be transferred out. Official pricing FAQ: 'When cancelling your account, simply get in touch with us and we'll arrange to have your custom domain transferred to you. Note that it takes a couple of weeks to transfer over and has a minimum subscription time.'",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The built website itself cannot run anywhere except Durable's own Cloudflare-fronted infrastructure; there is no self-hosting, static export, or reverse-proxy path documented (see hosting.self_host_option and hosting.static_export).",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "No public content API exists (see content.content_api), so there is no programmatic path to full content access, automated or otherwise.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: no code export, no static export, no content API, no documented data-export feature, and Terms of Service granting Durable broad rights to use Customer Data plus explicit non-refundable/non-cancelable billing terms. The only portable asset is the custom domain name itself. This is among the highest lock-in profiles in the comparison set, comparable to or worse than other hosted-builder platforms with no export path.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "No app marketplace exists. Durable offers only a small, fixed set of officially-integrated third-party widgets/services (e.g., Calendly-style booking is native, Google Search Console, Google Reviews, WhatsApp, and social-feed embeds), not an installable app ecosystem comparable to Wix (300+ apps) or Shopify's app store.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": false,
+      "note": "No public developer API is documented anywhere on durable.com or help.durable.com; this is consistent with the platform's no-code, non-extensible positioning.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native webhook feature (e.g., for form submissions or CRM events) is documented in official Durable materials.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom HTML/CSS/JS can be embedded via a head/footer code panel; applies site-wide across all pages rather than per-page, and plan-gating could not be independently confirmed.",
+      "source": "https://help.durable.com/en/articles/14087408-add-custom-code-to-your-website",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": null,
+      "note": "Durable is a fully no-code, closed proprietary platform; there is no developer framework, local dev environment, or codebase to work against, so this attribute does not meaningfully apply. Left null rather than 'none' since the schema expects a text description of a framework/stack, and none exists to describe.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI, SDK, or developer tooling of any kind is documented; entirely a point-and-click, no-code product.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": false,
+      "note": "No official Zapier or Make app/integration listing found for Durable, and no native webhook mechanism exists that would allow an unofficial bridge either; multiple third-party reviews specifically flag Durable's lack of an integration ecosystem as a weakness.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Native/bundled business tools (not third-party 'integrations' in the traditional sense) are the platform's real extensibility story: built-in CRM, Invoicing (Stripe-backed), Bookings/appointment calendar, AI Agents (review-response, lead-reply, blog-writing automations), and AI Studio (image/brand asset generation). Confirmed lightweight third-party connections include Google Search Console, Google Business Profile/Reviews, and social-feed/chat widgets (per Commoninja-listed third-party widgets); no confirmed native Zapier, Make, email-marketing platform, or full app-store ecosystem.",
+      "source": "https://help.durable.com/en/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Core product mechanic: answer three questions (business type, name, location) and Durable's AI generates a complete, industry-specific, mobile-responsive website in roughly 30 seconds, including copy, images, contact form, and SEO-ready structure.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI copywriter generates initial site/section copy and an in-editor AI rewriting toolbar can lengthen, shorten, or change the tone (more casual/more professional) of existing text on demand.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "Dedicated 'Studio' AI image tool (a full help-center collection of its own) generates on-brand marketing images, logos, and ad visuals; usage is metered by plan (5 to 500 images/month across Free/Launch/Grow).",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "An 'AI generate SEO' action can regenerate a page's title/meta description after content changes; separately, Durable's SEO & GEO suite includes an AI Visibility Score, AI Visibility Rankings (tracking presence in ChatGPT, Gemini, Claude, Perplexity, Grok), competitor analysis, and curated directory-submission recommendations, going meaningfully beyond basic on-page SEO assistance into generative-engine-optimization territory.",
+      "source": "https://help.durable.com/en/articles/12841871-introduction-to-seo-geo",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Durable's AI surface is unusually broad for a website builder because the product is scoped as a full 'AI business builder,' not just a site generator. Distinct AI subsystems (per the help center's own collection structure): Studio (image/brand generation), Agents (automated review responses, lead-reply drafting up to 20-100+/month by plan, and blog-post generation up to 2-32 posts/month by plan), and SEO & GEO (AI Visibility Score/Rankings tracking citation frequency across ChatGPT/Gemini/Claude/Perplexity/Grok, competitor benchmarking, directory recommendations). Usage across all these is metered and scales by tier: Free (5 images, 10 AI chat messages/mo), Launch (50 images, 1,000 AI chat messages/mo, up to 20 automated lead replies), Grow (500 images, unlimited AI chat, daily blog posting, 100+ lead replies, daily AI visibility ranking refresh vs. weekly on Launch). A per-page noindex setting also excludes pages from Durable's own llms.txt file, showing explicit AI-crawler awareness baked into the SEO controls.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "At least two role levels are documented: full editor/owner access, and a restricted contributor role described in the pricing page's usage-limit copy as able to 'manage contacts, invoices, bookings, and your blog. View-only for the website, team, and settings.' This is real but coarse-grained role separation, not the fully granular permission systems seen on larger platforms.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "No official documentation confirms or denies real-time simultaneous multi-user editing of the same site/page; team members can be added and given access, but simultaneous live-collaboration behavior (e.g., multiplayer cursors) is not described anywhere in official materials.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No editorial approval/review workflow (e.g., draft-then-approve publishing) is documented; edits appear to publish directly, consistent with the single-step-undo model rather than a staged review process.",
+      "source": "https://help.durable.com/en/articles/15199755-how-to-undo-your-last-change-in-the-editor",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "none",
+      "note": "The Free plan explicitly frames 'build and preview' as the free-tier capability with publishing gated behind a paid plan, but this is a one-time pre-launch preview state rather than an ongoing staging environment for an already-live site; no dedicated staging/preview-environment feature for live sites is documented.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature is documented anywhere in official Durable materials or the Website Editor help collection.",
+      "source": "https://durable.com/ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "No official documentation of a customer-facing activity/audit log was found; unverified either way.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Help center (self-serve articles), live chat, email support, and a bookable 1:1 support/onboarding session; the Grow plan adds 'personalized onboarding.' No phone support documented.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": null,
+      "note": "No published support-hours commitment or 24/7 claim found in official materials; unverified.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: the Help Center is well-organized into 12 clear collections (Account, Website Editor, SEO & GEO, Bookings, Agents, Studio, Payments, Customers, Invoicing, Durable Essentials, Pro Tips, and a Legacy Editor archive) with substantive individual articles (e.g., the foundational SEO article is genuinely thorough on meta tags/sitemap/robots/structured data/OG/noindex). Falls short of 'excellent' because it's noticeably thinner than mature platforms in some areas (e.g., no clear documentation on slug editing, canonical control specifics, or concurrent editing), consistent with Durable being a comparatively young product.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "No official or reliably-sized community forum, Discord, or subreddit metric was found for Durable during research; unverified.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": null,
+      "note": "No SOC 2, ISO 27001, or other security certification is published anywhere in official Durable materials (no dedicated trust/security center found), and searches for one turned up nothing Durable-specific. Left null rather than asserting 'none' since absence of a public claim is not fully conclusive proof of no certification, but no evidence of one exists.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": null,
+      "note": "No documented backup/restore feature for site content was found; the only restore-adjacent mechanism in official materials is the 7-day account-restoration window after an account deletion request (Terms of Service), which is an account-recovery safeguard, not a content backup/versioning system.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No dedicated accessibility-checking tooling (contrast checker, alt-text audit panel, ARIA controls) is documented beyond the automatic AI-generated image alt text noted under seo.image_alt_editable; no official accessibility guide comparable to competitors' dedicated accessibility help articles was found.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "none",
+      "note": "Durable has no native multi-locale site structure or in-product translation workflow; the editor interface and generated sites are English-only from the platform itself. Multilingual sites are achievable only by layering a third-party translation widget (e.g., Weglot, Commoninja Translator) on top, which is explicitly a workaround rather than a Durable feature.",
+      "source": "https://www.weglot.com/integrations/durable-translation-solution",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native translation management workflow exists; would require a third-party widget entirely outside Durable's own product surface.",
+      "source": "https://www.weglot.com/integrations/durable-translation-solution",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No native hreflang or per-locale URL structure exists (see seo.hreflang and i18n.multilingual); this would be entirely dependent on a third-party translation integration.",
+      "source": "https://help.durable.com/en/articles/14808635-understanding-durable-s-foundational-seo-features",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "No official documentation confirms or denies RTL layout support; given the absence of any native localization system, this is unverified from official sources within research scope.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "basic",
+      "note": "Durable has an in-dashboard Analytics section; pricing page lists 'Website analytics' as a Launch-tier feature and 'Advanced site analytics' as a Grow-tier feature. Dashboard shows page views, visitor counts/device breakdown, and traffic patterns, with no mention anywhere in official docs of custom event tracking, funnels, or attribution modeling, consistent with basic rather than a full native analytics suite.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Durable's own privacy policy states the company uses cookies, including tracking cookies, and offers a Cookie Settings control for users to manage preferences, a standard consent-based model rather than cookieless by default. No official mention of a privacy-first/cookieless analytics option was found anywhere in help docs or pricing.",
+      "source": "https://durable.com/privacy-policy",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No mention in any official Durable source (pricing page, help center analytics collection, launch blog post) of session replay/recording functionality, native or via app; searches of help.durable.com for related terms returned no matching articles.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No official mention of heatmaps anywhere in Durable's pricing, help center, or launch materials.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Durable markets 'AI Visibility Rankings' tracking citation across ChatGPT, Gemini, Claude, Perplexity, and Grok with sample-question monitoring and competitor comparison, a genuinely differentiated AEO/GEO story for a website builder, plus automatic JSON-LD structured data on every page, automatic sitemap.xml, and confirmed llms.txt support. However, Durable's own guidance for improving AI visibility is explicitly non-technical (directory listings, Google Business Profile data, review activity) rather than crawler/markup control, and the underlying technical SEO surface is thin: no user-editable robots.txt, no redirects feature at all, no confirmed canonical control on customer sites, and no AI-crawler-specific settings within the GEO tooling. The AI-visibility feature is a monitoring/reporting layer, not a technical control layer, capping this at partial rather than strong.",
+      "source": "https://help.durable.com/en/articles/12841906-ai-visibility-rankings",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Durable's own domain serves a live, populated /llms.txt file (verified directly, HTTP 200) with structured company/product metadata, and Durable's own robots.txt explicitly references it ('AI and LLM guidance, https://durable.com/llms.txt'). Separately, help.durable.com confirms customer sites also get an auto-generated llms.txt, since the per-page noindex toggle explicitly excludes pages from it.",
+      "source": "https://durable.com/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "No evidence of per-bot control (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot individually). robots.txt is auto-generated with no user editing or dashboard configuration, consistent with Durable's own robots.txt being a simple blanket allow-all with no bot-specific rules. The AI Visibility Rankings article frames improvement entirely via SEO/GEO signals (directories, GBP, reviews) rather than crawler configuration, with no mention of crawler blocking/allowing controls anywhere in official docs.",
+      "source": "https://durable.com/robots.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No official MCP server exists for Durable the website builder. A same-named third-party PyPI package ('durable-mcp') is built on an unrelated 'Reboot' workflow-durability framework, not Durable Inc. No mention of MCP or Model Context Protocol anywhere on durable.com or help.durable.com.",
+      "source": "https://durable.com/terms-of-service",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "plan-gated",
+      "note": "Durable's pricing page explicitly lists 'custom forms' as a Launch-tier ($22/mo) feature, not included on the Free plan. The Contact section adds a form with predefined, editable fields, and submissions integrate automatically into the native CRM. Native to the platform (not a third-party app) but gated behind a paid tier.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "No mention anywhere in official Durable sources (pricing page, help center, launch blog, Discoverability announcement) of members-only areas, gated content, member login, or paywalled content sections; targeted searches of help.durable.com for related terms returned no results.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully managed SaaS; pricing page explicitly lists 'Secure hosting' and 'unlimited traffic' as included features across plans, even Free, with no mention of self-hosting, server management, or user-managed infrastructure anywhere in official materials.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Users can add multiple businesses/websites to one account (each gets its own dashboard, website, contacts, and invoices), but business settings include a per-business subscription, meaning each additional website requires its own paid plan rather than being bundled unlimited under one subscription.",
+      "source": "https://durable.com/pricing",
+      "verified": "2026-07-09"
+    }
+  }
+}

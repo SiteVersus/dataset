@@ -1,0 +1,755 @@
+{
+  "slug": "weebly",
+  "name": "Weebly",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Square (Block, Inc.)",
+      "note": "Acquired by Square, Inc. in June 2018; Square rebranded to Block, Inc. in December 2021. Weebly's own help center maintains a 'Weebly and Square FAQ', and Weebly signup now routes through Square account creation.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/weebly-and-square-faq",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2006,
+      "note": "Founded by David Rusenko, Chris Fanini, and Dan Veltri at Penn State; private beta launched September 2006.",
+      "source": "https://en.wikipedia.org/wiki/Weebly",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary, closed-source hosted SaaS; no source code is distributed or licensed.",
+      "source": "https://www.weebly.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (commercial SaaS)",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Weebly",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Simple small-business or personal sites",
+        "Solo sellers wanting a basic built-in store",
+        "Existing Weebly users maintaining legacy sites"
+      ],
+      "note": "Square directs genuinely new ecommerce-focused signups to Square Online instead; Weebly is positioned for legacy/simple use cases, not growth.",
+      "source": "https://www.weebly.com/signup",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.weebly.com/pricing",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No custom domain (weeblysite.com subdomain only), Square/Weebly branding shown, 500MB storage, 3% platform transaction fee on sales, no phone support.",
+      "note": "Shopping cart and 'unlimited items' are included even on Free, unusually generous vs. competitors that gate ecommerce entirely behind paid tiers.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No dedicated time-boxed free trial; the Free plan itself serves as an indefinite trial. Paid plans are covered by a 30-day money-back guarantee instead of a pre-purchase trial.",
+      "note": null,
+      "source": "https://community.squareup.com/t5/Getting-Started/Money-back-guarantee/td-p/35888",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 13,
+      "note": "Personal plan: $13/mo billed annually; $16/mo if billed month-to-month. Cheapest plan that allows a custom domain.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 15,
+      "note": "Professional plan: $15/mo annual ($20/mo month-to-month); adds advanced site stats, branding removal, and password protection; positioned as the mainstream tier.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 13,
+      "note": "Ecommerce (shopping cart, unlimited items) works on every plan including Free; $13/mo Personal is the cheapest tier that pairs it with a custom domain. All non-Performance plans still carry a 3% transaction fee on top.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Professional ($15/mo annual)",
+      "note": "Free and Personal plans both display Square/Weebly ads; branding removal starts at Professional.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Standard annual-vs-month-to-month spread (e.g., Personal $13/mo annual vs $16/mo month-to-month); no evidence of an intro-rate-that-jumps-at-renewal beyond this.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "note": "Applies to annual (non-month-to-month) paid plans; cancel within 30 days of activation or renewal for a full refund.",
+      "source": "https://community.squareup.com/t5/Getting-Started/Money-back-guarantee/td-p/35888",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "3% Weebly platform transaction fee applies on Free, Personal, and Professional plans (waived only on Performance, $32/mo annual); this is on top of standard payment-gateway processing fees (~2.9% + $0.30 for Stripe/Square/PayPal). Most premium App Center apps and the Performance-tier transaction-fee waiver are where real total cost accumulates.",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Drag-and-drop 'elements' (text, photo, video, etc.) are placed within stacked full-width sections; not a fully freeform canvas like Wix or Webflow.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/intro-to-content-elements",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text and elements directly on the canvas.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": null,
+      "note": "Could not verify a page/site-level version-history or rollback feature from official sources; only a manual ZIP 'Archive' backup exists (not true revision history). Setting null rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Editor saves changes automatically as you work; a manual Publish step pushes changes live.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/customizing-your-theme",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "The Weebly mobile app was removed from the App Store and Google Play on December 1, 2025 (announced to customers by email, discussed on Square's official developer forum); sites are now manageable only via desktop browser.",
+      "source": "https://developer.squareup.com/forums/t/weebly-website-builder-support-update-no-weebly-past-2025/19463",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": true,
+      "note": "Switching themes generally preserves page content and images (header images are the main exception); replacing an individual section layout, however, does wipe that section's content first.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/switch-and-manage-themes",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial: simple drag-and-drop, section-based model with minimal configuration; easier to pick up than Webflow or WordPress but slightly less immediate than Squarespace's more opinionated flow.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Weebly does not publish an official template count, and the public theme gallery (weebly.com/themes) requires login to browse; no countable public catalog like Wix or Squarespace. Third-party estimates range widely (50-350), so left null rather than guessing.",
+      "source": "https://www.weebly.com/themes",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Not exposed as a native UI upload option; requires manually uploading font files (.eot/.ttf/.woff/.woff2) into the theme's Code Editor asset folder and referencing them in custom CSS; a developer workaround, not a point-and-click feature.",
+      "source": "https://www.weebly.com/websites/code-editor",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Themes are responsive by default with no visible per-breakpoint editing controls in the standard editor.",
+      "source": "https://www.weebly.com/websites/seo",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Available on all plans via Theme > Edit HTML/CSS (Code Editor).",
+      "source": "https://www.weebly.com/websites/code-editor",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "JS can be added via the Embed Code element ('Add 3rd party embed code' is listed on every plan including Free in the official pricing table) and via site- or page-level header/footer code fields under Settings > SEO.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native scroll/interaction animation tools in the core editor; animation (e.g., 'Animator', 'Anchor') is only available via third-party App Center apps.",
+      "source": "https://www.weebly.com/app-center/animator",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": false,
+      "note": "No dedicated global design-tokens/style panel (like Squarespace's Style Editor); the official customization path for theme-wide changes is raw HTML/CSS editing via the Code Editor, with no structured global-styles UI documented.",
+      "source": "https://www.weebly.com/websites/code-editor",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial: section-based editor with a fixed element set and no freeform canvas; flexibility beyond the theme's structure requires hand-written CSS/JS workarounds.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Closed hosted platform; the official backup/Archive doc confirms the only takeaway is a static ZIP that cannot be re-imported, with no supported path to run the site elsewhere.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully hosted SaaS with no self-hosting option (hosting.self_host_option is false); Square manages all platform software, security patching, and infrastructure, with no owner-facing update or maintenance responsibility.",
+      "source": "https://www.weebly.com/websites/web-hosting",
+      "verified": "2026-07-09"
+    },
+    "hosting.cdn_included": {
+      "value": null,
+      "note": "Could not confirm a specifically-named CDN offering from official Weebly/Square sources; left null rather than assume.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Listed as 'Free SSL Security' on every plan including Free.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or guarantee found; Weebly's Terms of Service instead disclaim warranties that the service will be uninterrupted or error-free.",
+      "source": "https://www.weebly.com/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Free plan: 500MB storage. Personal, Professional, and Performance plans: unlimited storage. Bandwidth is not separately metered/published on any plan.",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Settings > General > Archive emails a ZIP of static HTML/CSS/images, but explicitly excludes blog posts, store/product data, and some interactive elements (contact forms, slideshows); a partial static snapshot, not a full portable export.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 46.0,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 46.0% of 32,673 origins with good CWV (desktop 55.8%, mobile 40.7%). Report technology name: 'Weebly'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Weebly&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": null,
+      "note": "Re-checked with the automatic/manual/no framing: Weebly's own image-optimization blog post instructs site owners to manually resize images before uploading and offers no mention of automatic server-side compression, resizing, or next-gen format (WebP/AVIF) conversion. That reads more like 'no' than 'automatic', but no official doc explicitly states images are left untouched either, so still unverifiable as a firm enum value. Left null rather than guess.",
+      "source": "https://www.weebly.com/blog/image-optimization-tips-for-your-website-blog-or-online-store",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Could not verify from official sources whether images are lazy-loaded by default. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Official hosting page describes fully managed, distributed infrastructure with no owner-facing cache, CDN, or infrastructure controls documented.",
+      "source": "https://www.weebly.com/websites/web-hosting",
+      "verified": "2026-07-08"
+    },
+    "performance.responsive_images": {
+      "value": null,
+      "note": "No official documentation found confirming srcset/sizes generation or automatic modern-format delivery; the official image-optimization guidance is entirely about site owners manually resizing files before upload, with no mention of server-side responsive-image handling. Same unverifiable gap as performance.image_optimization. Left null rather than guess.",
+      "source": "https://www.weebly.com/blog/image-optimization-tips-for-your-website-blog-or-online-store",
+      "verified": "2026-07-09"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "The dashboard's Insights section is a genuine built-in analytics product, not a bolted-on widget: Traffic (page views, unique visitors, top pages, search terms, referring sites), Sales, and Marketing summaries, available on every plan. 'Advanced Site Stats' is called out as a distinct Professional-tier upsell in the pricing table, but the official Insights help doc describes a full traffic dashboard already present below that tier, so the free/basic tier is 'native', not merely 'basic'.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/201563457-Your-Site-s-Stats-Dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "The official Insights help doc states unique-visitor and page-view counts are calculated using 'a front-end tracking method similar to the one used by Google Analytics', i.e. client-side/cookie-based tracking, not a cookieless server-side model. Weebly's own privacy documentation also directs site owners to install a third-party cookie-consent app (Cookiebot etc.) for GDPR compliance, confirming cookies are in play.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/201563457-Your-Site-s-Stats-Dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No native session-replay/recording feature in the official Insights dashboard or features page. Third-party App Center listings for tools like Smartlook and Mouseflow exist, but new App Center developer/app submissions have been frozen since February 2020 (per extensibility.app_marketplace_size), and no official Weebly-first-party session-replay app was confirmed, so scored as 'no' rather than 'app'.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No native heatmap feature in the official Insights dashboard or features page, and no first-party Weebly heatmap app could be confirmed on official sources given the App Center's frozen submission pipeline since February 2020.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page 'Page title' and 'Page description' fields under SEO Settings for standard pages, product pages, blog posts, and storefront pages.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/descriptions-and-keywords",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/websites/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Pages generally sit at root level with editable slugs; blog posts and store items follow fixed URL patterns tied to their section (e.g., blog, store) that can't be fully restructured.",
+      "note": null,
+      "source": "https://www.weebly.com/websites/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native 301 redirect tool under Settings > SEO > Add Redirect; only works for pages that keep the same domain used previously.",
+      "source": "https://www.weebly.com/seo/redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": null,
+      "note": "Could not verify a manual canonical-tag override in official docs; Weebly likely auto-generates canonicals but no site-owner control was confirmed. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Auto-generated on publish at /robots.txt, editable by the site owner; default allows full indexing.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/working-with-your-robots-txt-file",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Auto-generated and auto-updated at /sitemap.xml on every new page; referenced automatically in robots.txt.",
+      "source": "https://www.weebly.com/seo/sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No official documentation of automatic schema.org markup found; JSON-LD can be manually added via header/footer code injection or the Embed Code element.",
+      "source": "https://www.weebly.com/websites/code-editor",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "no",
+      "note": "No native multilingual/hreflang support; multilingual apps in the App Center (e.g., Weglot) are the only path, and none was confirmed to manage hreflang natively.",
+      "source": "https://www.weebly.com/app-center/multilanguage",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": null,
+      "note": "Could not verify explicit Open Graph tag controls (custom OG title/image) beyond the standard page title/description fields in official docs. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": null,
+      "note": "No official documentation found confirming a per-page noindex toggle. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Image Alt Tags and Captions are editable in the editor per official SEO guidance.",
+      "source": "https://www.weebly.com/websites/seo",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/app/help/us/en/topics/blog-categories",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "No native custom content types/collections (like Webflow CMS Collections); Weebly's dynamic content is limited to blog posts and store items. Workarounds involve external databases or misusing the blog as a generic content store.",
+      "source": "https://community.squareup.com/t5/-/-/td-p/571584",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog posts support categories and tags; store items support categories.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/blog-categories",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Blog posts can be scheduled to publish automatically at a chosen date and time via Post Options.",
+      "source": "https://hc.weebly.com/hc/en-us/articles/203524676-Schedule-Blog-Posts",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": null,
+      "note": "Could not verify a blog-post or page revision/rollback history feature from official sources. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Multiple collaborators can be invited to edit a site; granular per-page restriction requires a paid plan.",
+      "source": "https://www.weebly.com/blog/introducing-collaborative-website-editing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Blog pages only (not site-wide); feed available at /feed/ off the blog page URL.",
+      "source": "https://hc.weebly.com/hc/en-us/articles/201913808-What-is-an-RSS-Feed-",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "plugin",
+      "note": "A Platform API (OAuth2, REST, webhooks) exists for third-party App Center apps, but new developer-account/app registrations have been paused since February 2020; not a general-purpose content API for site owners.",
+      "source": "https://community.squareup.com/t5/Weebly-APIs-Auth/Access-the-API-using-the-Platform-API-Token/m-p/589628",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "The Contact Form element is a standard drag-and-drop editor element (with Survey and RSVP variants) documented with no plan restriction; the official help topic describes adding, deleting, and customizing fields, plus Google reCAPTCHA and GDPR opt-in options, with entries emailed and stored on the dashboard. Consistent with the drag-and-drop editor itself being available on Free.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/add-a-contact-form-to-your-website",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Distinct from the single shared-password site/page protection described in collaboration.staging_preview: Weebly's Membership feature (Professional and Performance plans) is a true native member system with individual sign-up/login, member groups/tiers, and per-page access restriction by member or group. Not as full-featured as Wix or Squarespace member areas (no native paid-membership tiers; members and store customer accounts can't be active simultaneously), but it is a first-party feature, not an App Center plugin.",
+      "source": "https://www.weebly.com/websites/membership",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Shopping cart, inventory management, and 'unlimited items' are built in on every plan including Free.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "\"Unlimited Items\" is listed for all plans (Free through Performance) on the official pricing table; the practical limiter is storage (500MB on Free, unlimited on paid plans).",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "3% Weebly platform fee on Free, Personal, and Professional plans; 0% (waived) on Performance ($32/mo annual). Standard payment-gateway processing fees (~2.9% + $0.30) apply on top on all plans.",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe, Square, and PayPal Express. Square and Stripe cannot both be connected simultaneously (choose one); PayPal can be added alongside either.",
+      "note": null,
+      "source": "https://www.weebly.com/online-store/payment-gateway",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Listed as 'Digital Goods' on Personal plan and above.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring/subscription payments are available via the App Center 'Payment Button' app (Stripe/PayPal subscriptions), not as a native checkout feature.",
+      "source": "https://www.weebly.com/app-center/payment-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Store operates in a single currency at a time, set under Settings > Checkout; no native multi-currency checkout. Third-party currency-converter widgets only display an estimated conversion, they don't process multi-currency payments.",
+      "source": "https://community.squareup.com/t5/Weebly-Promote/How-do-I-change-my-online-store-currency/m-p/560068",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Via Square POS integration (Weebly + Square), given common ownership.",
+      "source": "https://www.weebly.com/blog/new-weebly-square-features",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "plan-gated",
+      "note": "'Abandoned Cart Emails' listed only on Professional and Performance plans.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Automatic Tax Calculator and Shipping Calculator on Personal plan and above; Shipping Labels added on Professional and Performance.",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "The Settings > General > Archive tool exports a ZIP of static pages/images, but excludes blog posts, store/product data, and some interactive elements. Store data can be separately exported as CSV.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Static HTML/CSS/images (ZIP archive, site/pages only); CSV for store items/products.",
+      "note": null,
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "Static pages can be archived as HTML/CSS, but the exported ZIP cannot be re-imported into Weebly or another builder, some elements (forms, slideshows) break outside the Weebly environment, and blog/store content is excluded entirely.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Official help documents unlocking the registrar lock and generating an EPP/authorization code to transfer a Weebly-registered domain to another registrar; externally-purchased domains can be connected or repointed freely.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/unlock-your-domain-and-get-the-epp-code",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "No supported migration path; the official Archive export is a partial static snapshot that cannot be re-imported into Weebly or another host, and dynamic elements (forms, slideshows, blog, store) do not function outside Weebly.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "The Platform API exists for App Center integrations (site data, ecommerce products) but new developer/app registrations have been paused since February 2020, and it is not positioned as a general full-content-access API for site owners.",
+      "source": "https://community.squareup.com/t5/Weebly-APIs-Auth/Access-the-API-using-the-Platform-API-Token/m-p/589628",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial: no self-hosting, only a partial static export that excludes blog/store data and can't be reimported anywhere, a frozen developer/app platform, and a vendor that is openly steering new users to a different product (Square Online). Migrating off Weebly means manually rebuilding.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "400+ apps as of a 2021 Square community update; current live/actively-maintained count could not be verified from official sources, and new developer-account/app submissions have been paused since February 2020.",
+      "note": null,
+      "source": "https://community.squareup.com/t5/Weebly-App-Development/Important-update-regarding-Weebly-App-Center/td-p/588304",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "OAuth2/REST Platform API exists for sites, blogging, and commerce, but is oriented toward App Center apps rather than direct site-owner use, and new developer registrations have been frozen since Feb 2020.",
+      "source": "https://www.weebly.com/developer/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": null,
+      "source": "https://www.weebly.com/developer/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "'Add 3rd party embed code' is listed on every plan including Free in the official pricing table; header/footer code injection is available under Settings > SEO.",
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "No modern dev framework/stack; customization is limited to raw HTML/CSS/JS injection into a fixed theme structure via the Code Editor. Third-party app development uses Weebly's own (largely dormant) Platform API.",
+      "note": null,
+      "source": "https://www.weebly.com/websites/code-editor",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI or local dev tooling found in official developer documentation.",
+      "source": "https://www.weebly.com/developer/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Third-party App Center apps (e.g., Automate.io) connect Weebly to 100+ apps; native Zapier support not separately confirmed.",
+      "source": "https://www.weebly.com/app-center/automateio",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Deep integration with Square's own ecosystem (Square Payments, Square POS, Square Marketing/email, Square Loyalty, Square gift cards) given common ownership.",
+      "note": null,
+      "source": "https://www.weebly.com/blog/new-weebly-square-features",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "Official features page lists the complete feature set (builder, ecommerce, themes, SEO, blogging, hosting) with no AI site-generation tool; Weebly has not adopted AI-assisted setup the way Wix (ADI) or Squarespace has.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No AI writing assistant anywhere on the official features page; consistent with Weebly's maintenance-mode status and lack of recent feature investment.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No AI image generation/editing tools in the officially documented feature set.",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "SEO tooling is limited to manual title/description/alt-text fields and a static checklist guide; no AI-driven SEO suggestions found.",
+      "source": "https://www.weebly.com/seo/checklist",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "weak",
+      "note": "Editorial: schema.org structured data is manual-JSON-LD only with no automatic markup (seo.structured_data), canonical tag control and Open Graph/social meta control are both unconfirmed from official sources (seo.canonical_control, seo.social_meta_og both null), and there is no llms.txt support or dedicated AI crawler controls (see ai.llms_txt, ai.crawler_control below). Combined with a notably poor 46.0% Core Web Vitals pass rate (performance.cwv_pass_rate), a maintenance-mode product with thin, inconsistent documentation, and zero native AI-era SEO investment (ai.seo_assist is false), Weebly sites carry real structural and technical headwinds against being reliably parsed, extracted, and cited by AI answer engines relative to platforms with automatic schema and confirmed OG/canonical control.",
+      "source": null,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No mention of llms.txt generation or serving in official Weebly features, SEO, or developer documentation; consistent with the platform's broader lack of native AI investment (ai.site_generation, ai.copy_assistant, ai.image_tools, ai.seo_assist are all false).",
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "No dedicated per-bot AI crawler toggle (unlike Square's other builder, Squarespace, which added a Settings > Crawlers 'Artificial Intelligence Crawlers' switch); Weebly site owners can only manage AI bots the same way as any other crawler, by manually editing the auto-generated, editable robots.txt file (seo.robots_txt_editable), which is a real but blunt lever rather than a purpose-built AI control panel.",
+      "source": "https://www.weebly.com/app/help/us/en/topics/working-with-your-robots-txt-file",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "Square (Weebly's owner) publishes an official MCP server at developer.squareup.com, but it is scoped strictly to the Square commerce API platform (customers, orders, items, catalog, payments); it provides no access to Weebly site content, pages, or site management, and no Weebly-specific MCP server or AI-agent integration was found on official sources.",
+      "source": "https://developer.squareup.com/docs/mcp",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "None natively. The official features page documents no first-party AI capabilities; any AI functionality (chatbots, content suggestions) comes exclusively through third-party App Center apps; a notable gap versus Wix, Squarespace, and Shopify, which have all shipped native AI tooling since 2023.",
+      "note": null,
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "Free plan only allows inviting collaborators with full administrator access to the entire site; paid (Professional+) plans add page-level restriction, dashboard-only access, and disabling publish rights; still not a granular department/role system.",
+      "source": "https://www.weebly.com/blog/introducing-collaborative-website-editing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "A single Square/Weebly account can hold up to 10 separate site slots, but each site is its own independent build with its own separate subscription; premium features (custom domain, branding removal, stats, etc.) must be purchased per site rather than shared across sites under one plan. Scored 'single' because there is no multi-site management under one subscription the way some platforms bundle it.",
+      "source": "https://community.weebly.com/t5/Site-Editor/Can-I-build-and-manage-multiple-domains-with-the-same/td-p/4118",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Multiple users can edit simultaneously; the editor shows which pages others are actively editing to avoid conflicts.",
+      "source": "https://www.weebly.com/blog/introducing-collaborative-website-editing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native approval/review-before-publish workflow found; users have requested this in official comments without it shipping.",
+      "source": "https://www.weebly.com/blog/introducing-collaborative-website-editing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "A Preview button next to Publish shows the draft site before going live (some features like ecommerce don't render in preview); no dedicated staging environment exists; the officially suggested workaround is publishing behind a site password.",
+      "source": "https://community.squareup.com/t5/Weebly-Getting-Started/How-do-I-preview-my-website-before-publishing/m-p/417021",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "The official collaborative-editing announcement documents the full collaboration feature set (invites, roles, concurrent editing) with no in-editor commenting/annotation; commenters requested review features without them shipping.",
+      "source": "https://www.weebly.com/blog/introducing-collaborative-website-editing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "Could not verify an activity/audit log for team actions from official sources. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email/ticket, live chat, and phone (phone limited to Professional and Performance plans); community forum for all users.",
+      "note": null,
+      "source": "https://www.weebly.com/app/help/us/en/topics/contact-weebly-via-phone-live-chat-or-a-support-ticket",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "Support windows are business hours (commonly cited as 6am-6pm PT daily), not 24/7.",
+      "source": "https://www.weebly.com/app/help/us/en",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "thin",
+      "note": "Editorial: official help center content is inconsistent in depth, many pages are thin or redirect-heavy, and several help topics (robots.txt, payments) render as titles with little substantive body content; consistent with a product in maintenance mode with reduced documentation investment.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Community Forum is an official support channel on all plans (community.weebly.com, now folded into Square's Seller Community); no member-count or size figures are published.",
+      "note": null,
+      "source": "https://www.weebly.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2, SOC 1, and ISO 27001 (at the Square/Block, Inc. corporate level, which Weebly operates under); Square also manages PCI DSS compliance for merchants using its payment processing.",
+      "note": null,
+      "source": "https://squareup.com/gb/en/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "Only a manual, site-owner-initiated Archive/ZIP export (Settings > General); no automatic scheduled backup or one-click restore feature found.",
+      "source": "https://www.weebly.com/app/help/hc/en-us/articles/215827367-Back-Up-Your-Site-zip-",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No native accessibility auditing or remediation tooling in the officially documented feature set; ADA/WCAG compliance is handled entirely through third-party App Center widgets (e.g., accessiBe, UserWay, Accessibly).",
+      "note": null,
+      "source": "https://www.weebly.com/features",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "No native multi-language site builder; requires third-party App Center apps (Multilanguage, Weglot, Localizer, Linguise).",
+      "source": "https://www.weebly.com/app-center/multilanguage",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native translation management workflow; the official App Center listing shows multilingual support comes from third-party apps (Multilanguage, Weglot, Localizer) that run their own translation workflows outside Weebly.",
+      "source": "https://www.weebly.com/app-center/multilanguage",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "Multilingual sites exist only via third-party App Center apps per the official listing; no native per-locale URL structure or hreflang management; localized SEO depends entirely on the chosen app's own handling.",
+      "source": "https://www.weebly.com/app-center/multilanguage",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not verify native RTL language/layout support from official sources. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    }
+  }
+}

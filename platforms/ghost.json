@@ -1,0 +1,736 @@
+{
+  "slug": "ghost",
+  "name": "Ghost",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Ghost Foundation (non-profit)",
+      "note": "Ghost(Pro) is the official managed hosting service operated by the Ghost Foundation; the software itself is open source and can be self-hosted independent of the Foundation.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2013,
+      "note": "Ghost's first public release (v0.3.3) shipped via GitHub in October 2013, following a 2013 Kickstarter campaign; the Ghost Foundation nonprofit was established afterward to steward the project.",
+      "source": "https://en.wikipedia.org/wiki/Ghost_(blogging_platform)",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-cms",
+      "note": "Ghost(Pro) is managed hosted CMS software; Ghost is also fully open source and self-hostable (see hosting.self_host_option), so it straddles hosted-cms and self-hosted-cms depending on how a customer runs it.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "Core Ghost software is open source on GitHub (TryGhost/Ghost) under the MIT license; Ghost(Pro) is the paid managed-hosting product built on that open-source core.",
+      "source": "https://docs.ghost.org/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "MIT License",
+      "source": "https://docs.ghost.org/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Independent creators and bloggers running a paid newsletter/membership business",
+        "Publishers and journalists (independent media outlets)",
+        "Content-marketing teams wanting a fast, SEO-focused blog/newsletter engine",
+        "Developers who want a headless-capable, API-first content platform",
+        "Anyone wanting to own their audience and revenue via 0%-fee Stripe subscriptions instead of a third-party platform"
+      ],
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://ghost.org/pricing/",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No free Ghost(Pro) hosting tier exists; every managed plan is paid. Ghost the software itself is free to self-host (see hosting.self_host_option), which is a separate path from Ghost(Pro).",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable: Ghost(Pro) has no free plan. Self-hosting Ghost's open-source software is free of licensing cost but requires the customer to provide and manage their own server, which is a materially different offering than a hosted free tier.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "14-day free trial of Ghost(Pro), full dashboard access (publishing, newsletters, member management, paid tiers/paywall, analytics), no credit card required to start.",
+      "source": "https://ghost.org/help/free-trials/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 15,
+      "note": "Starter plan, billed yearly. Monthly billing (no annual commitment) is higher, around $18/mo for Starter per Ghost's own forum pricing announcement; the yearly-billed page did not surface an explicit monthly-billed figure in this pass.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 29,
+      "note": "Publisher plan, billed yearly: 3 staff users, custom themes, 1,000 members, 3 newsletters, 100MB file uploads. Monthly-billed rate is higher than the yearly-equivalent shown here.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Not applicable in the traditional sense: Ghost has no product-catalog ecommerce plan. Its monetization is membership/subscription-based (Stripe-billed recurring tiers), available starting on the Publisher plan ($29/mo yearly); there is no separate 'ecommerce plan' SKU to report.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "All Ghost(Pro) plans (Starter and up) are free of any 'Made with Ghost' badge or forced platform branding; there is no branding to remove because Ghost(Pro) never imposes it.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an introductory-vs-renewal price gap; the only pricing lever found is the standard annual-vs-monthly billing discount (annual billing is cheaper per month than paying monthly).",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 0,
+      "note": "Ghost's own subscription-management help page states plainly: we do not offer refunds. Canceling stops future billing but the current paid period runs out rather than being refunded.",
+      "source": "https://ghost.org/help/manage-your-subscription/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Ghost(Pro) plan cost is largely the whole bill: hosting, CDN, SSL, and email-newsletter sending are bundled, and Stripe membership payments carry 0% platform fee (only Stripe's own processing fees apply). Costs stack if you outgrow plan limits (staff seats, member count, newsletters, file-upload size) or need premium marketplace themes (themes range roughly $36-$149 one-time) or third-party apps for functionality Ghost doesn't natively cover (e.g., Gumroad/Shopify embeds for one-off digital product sales, since Ghost's native monetization is recurring subscriptions only). Self-hosting avoids the Ghost(Pro) subscription entirely but shifts cost to your own server, MySQL database, and ops time.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "The Ghost editor (Koenig) is a card/block-based rich editor (text, image, gallery, embed, HTML, product, callout cards, etc.) rather than a freeform visual canvas or rigid page-section builder.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Cards (images, galleries, embeds, files, etc.) can be reordered by drag-and-drop within the Koenig editor.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Koenig is a click-to-edit, what-you-see-is-what-you-publish editor for posts and pages.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Post History lets editors access and restore previous versions of a post.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "The Ghost editor autosaves drafts as you write.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native Ghost mobile app for writing/editing posts was found; Ghost recommends third-party editor integrations (e.g., iA Writer) for mobile drafting rather than shipping its own app.",
+      "source": "https://ghost.org/integrations/ia-writer/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": true,
+      "note": "Content (posts, pages, members) lives in Ghost's database independent of theme files, so switching themes does not rebuild or lose post content; only theme-level design settings can reset if the new theme uses a different name/package.",
+      "source": "https://ghost.org/help/installing-a-theme/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: Koenig's card-based writing interface is close to a distraction-free document editor and is quick to pick up for pure content publishing; the curve steepens only if you go into theme code, self-hosting, or custom routing, which are optional for the core writing/newsletter workflow.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 280,
+      "note": "Ghost's official theme marketplace lists roughly 280+ themes total: about 20 free official/community themes (including the default Casper) plus 260+ premium themes ($36-$149) from marketplace developers.",
+      "source": "https://ghost.org/themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Custom fonts can be added via theme code or Code Injection (site header) even where a theme doesn't expose a font picker in settings.",
+      "source": "https://ghost.org/tutorials/use-code-injection-in-ghost/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Ghost themes are responsive by default (Handlebars/CSS templates), but Ghost's admin UI does not expose visual breakpoint editing; fine responsive control requires editing theme CSS directly, which is a developer task rather than an in-admin setting.",
+      "source": "https://ghost.org/help/using-themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "Custom CSS is added via Code Injection (site header/footer) or by editing/uploading a custom theme. Installing a custom theme on Ghost(Pro) requires the Publisher plan or higher (not available on Starter).",
+      "source": "https://ghost.org/help/installing-a-theme/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Same mechanism and gating as custom CSS: Code Injection scripts and custom theme code require a Publisher-plan-or-higher Ghost(Pro) subscription to install a custom theme (Starter is locked to the default theme).",
+      "source": "https://ghost.org/help/installing-a-theme/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native, admin-configurable animation/interaction builder was found in Ghost's official docs; any motion/animation comes from a theme's own CSS/JS, not an in-product tool.",
+      "source": "https://ghost.org/help/using-themes/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Settings > Design exposes site-wide brand settings (accent color, logo, cover image, site icon) applied globally across the active theme; deeper design-token control lives in theme code.",
+      "source": "https://ghost.org/help/using-themes/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment: the admin-only design controls are limited (accent color, logo, a handful of theme-exposed settings), but full Handlebars/CSS theme code is fully open and editable, so flexibility ranges from template-bound (typical non-technical user) to unconstrained (developer editing theme files) depending on skill level.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Ghost(Pro) is Ghost's official managed hosting product, bundling hosting, CDN, SSL, backups, and updates into every plan.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Ghost(Pro), the vendor's flagship and dominant usage path, is fully managed: automatic weekly updates, backups, security patches, and uptime are handled by Ghost with no customer action required. Self-hosted Ghost is the documented alternative, where the operator is responsible for their own updates, backups, and security, matching the self-managed pattern of the other platforms in this comparison.",
+      "source": "https://docs.ghost.org/hosting",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Ghost is fully open source (MIT license) and can be self-hosted on your own server; official docs cover Node.js/MySQL requirements and recommended providers like DigitalOcean.",
+      "source": "https://docs.ghost.org/faq/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Ghost(Pro) includes CDN delivery as part of managed hosting on all plans.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.9% uptime SLA, but only on Ghost(Pro) Business and Ghost Enterprise plans; Starter and Publisher plans have no formal contractual SLA.",
+      "source": "https://ghost.org/sla/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited bandwidth and storage on all Ghost(Pro) plans, subject to a fair-use policy (not intended as general-purpose cloud file storage). Per-file upload size is capped by plan instead: Starter 5MB, Publisher 100MB, Business 250MB, Custom 1GB.",
+      "source": "https://ghost.org/fair-use/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Ghost has no official, first-party static-export feature. Static output is achievable only via third-party/community tools (e.g., ghost-static-site-generator) that crawl a running Ghost instance, and doing so breaks dynamic features like membership/paywalls and forms.",
+      "source": "https://ghost.org/help/exports/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 68.4,
+      "note": "May 2026 (2026-05-01), the latest month in the HTTP Archive CWV Technology Report for technology 'Ghost' (74 months of history available, back to Feb 2021). Desktop: 1,896 of 2,992 origins good (63.4%). Mobile: 2,280 of 3,115 origins good (73.2%). Combined pass rate = (1,896 + 2,280) / (2,992 + 3,115) x 100 = 68.4%.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Ghost&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Ghost automatically compresses and resizes uploaded content images, auto-generates responsive size variants (cached, regenerated on config change), and supports automatic WebP/AVIF format conversion via the format parameter and picture-tag pattern in themes; no manual step is required for base optimization.",
+      "source": "https://docs.ghost.org/themes/assets",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Ghost auto-generates srcset via the img_url theme helper on upload for content images, with sizes set in theme markup and format conversion (WebP/AVIF) supported via a picture-tag fallback pattern; no native LQIP/blur-up placeholder feature is documented.",
+      "source": "https://docs.ghost.org/themes/assets",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Ghost's default Casper theme and image rendering use native lazy loading for content images.",
+      "source": "https://ghost.org/help/using-themes/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No site-owner-configurable cache-control settings surfaced in Ghost(Pro) plan documentation; CDN/caching behavior on Ghost(Pro) is managed by Ghost, not exposed as an owner-tunable setting. Self-hosted installs can configure caching at the infrastructure layer, but that's outside the hosted product.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Ghost 6.0 (August 2025) shipped a first-party Web Analytics dashboard covering traffic, sources, top content, newsletter, and member growth/location metrics, built on Tinybird/ClickHouse. On Ghost(Pro) it is available on the Publisher plan and higher, not Starter; self-hosted installs can enable it via a Tinybird setup.",
+      "source": "https://ghost.org/help/native-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": true,
+      "note": "Ghost's native analytics is explicitly cookie-free with no persistent browser storage, counting unique visitors in 24-hour windows instead; no consent banner is required.",
+      "source": "https://ghost.org/help/native-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "Native analytics docs cover traffic, newsletter, growth, and location metrics only; no session-replay feature is mentioned in the Ghost 6.0 changelog or help documentation.",
+      "source": "https://ghost.org/help/native-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No native heatmap feature. The official Hotjar integration is generic global code injection (pasting a tracking script into the Site Header), not a first-party or marketplace app-tier heatmap product.",
+      "source": "https://ghost.org/integrations/hotjar/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Post Settings sidebar has dedicated Meta title and Meta description fields per post/page, falling back to post content if left blank.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Post URL/slug is directly editable in Post Settings.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Posts default to a permalink pattern (commonly /:slug/) set at the site level; pages and posts otherwise use editable slugs. Tag and author archive URL patterns are fixed by Ghost's routing conventions (theme routes.yaml can customize further for developers).",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native redirects supporting both 301 (permanent) and 302 (temporary) via Settings > Advanced > Labs, managed through an uploadable redirects.yaml (or JSON) file rather than a one-by-one UI form.",
+      "source": "https://ghost.org/help/redirects/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Post Settings includes a Canonical URL field to override the automatic canonical, useful for syndicated/guest content.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Not exposed as a settings-panel field; robots.txt is edited by placing a custom robots.txt file at the root of a theme and installing that theme, which on Ghost(Pro) requires the Publisher plan or higher (custom themes are gated below that).",
+      "source": "https://ghost.org/help/modifying-robots-txt/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "XML sitemaps are auto-generated and auto-updated by Ghost core; no manual configuration needed.",
+      "source": "https://ghost.org/help/seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Ghost automatically outputs structured data (schema.org JSON-LD) on posts and pages as part of core SEO handling, alongside auto-generated Open Graph and Twitter Card meta.",
+      "source": "https://ghost.org/help/seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Ghost has no native multi-locale content model (a site runs in one publication language at a time), so hreflang tags must be hand-added in theme templates for sites that build their own multilingual URL structure; there's no built-in generator.",
+      "source": "https://docs.ghost.org/faq/translation",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Post Settings includes dedicated Facebook (Open Graph) and X/Twitter Card fields (custom image/title/description), falling back to meta title/description if unset.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": false,
+      "note": "No native per-post/per-page noindex toggle exists in Ghost's Post Settings sidebar as of this research (confirmed absent from the official post-settings help doc); site-wide noindex is available only via Private Site Mode (password-protects and noindexes the entire site). Per-page noindex is a long-standing community feature request, typically worked around with Code Injection.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is editable per content image directly in the Koenig editor, plus a dedicated feature_image_alt field for the post's cover/feature image.",
+      "source": "https://ghost.org/changelog/image-alt-text-support/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Blogging/publishing (Posts) is Ghost's core, purpose-built content engine, not a bolted-on module.",
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "Ghost has exactly two first-class content types, Posts and Pages; there's no admin UI to define arbitrary custom content types/collections with their own fields. Workarounds exist (tag-based 'collections', private #-prefixed tags, custom theme templates) but these are conventions layered on Posts, not a native custom-content-type system.",
+      "source": "https://ghost.org/tutorials/content-collections/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Tags are native (with public and internal/private # tags); Ghost auto-generates a tag archive for each. There's no separate 'category' taxonomy beyond tags.",
+      "source": "https://ghost.org/tutorials/content-collections/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Posts have a Publish Date field in Post Settings that can be set in the future to schedule publication.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Post History provides per-post revision access and restore.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Five staff roles (Owner, Administrator, Editor, Author, Contributor) support multiple authors/collaborators per site, gated by plan-level staff-user seat counts on Ghost(Pro) (1 on Starter up to unlimited on Custom).",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Ghost auto-generates RSS feeds for every publication out of the box.",
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "The read-only Content API serves published content publicly (posts, pages, tags, authors, tiers, settings), while a separate Admin API (key-authenticated) supports full read-write content management (create/update/delete posts, members, etc.), so full programmatic read-write access exists across the two APIs.",
+      "source": "https://docs.ghost.org/content-api",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "no",
+      "note": "Ghost's native form capability is limited to member/newsletter signup forms (embeddable signup forms under Settings > Growth); no general-purpose contact/lead form builder exists natively. Ghost's own integrations pages for Tally, Typeform, Formspree, Wufoo, and Google Forms are all third-party embeds, confirming no native contact-form feature.",
+      "source": "https://ghost.org/help/embeddable-signup-forms/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Members, Tiers, and Stripe-based paid subscriptions/gated content are core, first-party Ghost features, not a plugin, and are the platform's flagship monetization capability.",
+      "source": "https://ghost.org/help/tiers/",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Ghost's native commerce model is membership/subscriptions (Members + Tiers + Stripe), not a physical-product storefront. One-off digital-product sales are not natively supported and require a third-party embed (e.g., Gumroad, Shopify) per Ghost's own help docs.",
+      "source": "https://ghost.org/help/selling-courses/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Member limits by Ghost(Pro) plan (not 'products' in the traditional sense, since Ghost sells access tiers, not physical products): Starter 1,000 members, Publisher 1,000 members, Business 10,000 members, Custom unlimited. Tier counts: Publisher up to 3 premium tiers, Business up to 10, Custom unlimited.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "0% Ghost platform fee on membership/subscription revenue; only Stripe's own processing fees apply (Ghost sites connect directly to the creator's own Stripe account).",
+      "source": "https://ghost.org/help/are-there-really-no-transaction-fees/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe only (native, direct integration). Additional payment methods available through Stripe itself (e.g., various region-specific methods) can be enabled via a Labs beta setting, but Ghost does not natively integrate PayPal, Square, or other processors outside Stripe.",
+      "source": "https://ghost.org/help/payment-methods/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "Ghost natively supports recurring subscription access to gated content (which can include courses/downloads distributed as content), but one-off digital product/download sales are explicitly not natively supported per Ghost's own help docs; publishers are directed to third-party tools like Gumroad or Shopify embeds for one-time digital purchases.",
+      "source": "https://ghost.org/help/selling-courses/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Recurring monthly/yearly paid membership tiers via Stripe are a core, native Ghost feature (available starting on the Publisher Ghost(Pro) plan).",
+      "source": "https://ghost.org/help/tiers/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "plan-gated",
+      "note": "Multiple currencies for member payments are available by enabling the 'Additional payment methods' beta Labs setting, which surfaces additional currencies/methods supported by the creator's own connected Stripe account; not a simple always-on default.",
+      "source": "https://ghost.org/help/payment-methods/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability; Ghost is an online publishing/membership platform, not a retail commerce system.",
+      "source": "https://ghost.org/help/tiers/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "Not applicable/not offered: Ghost has no shopping cart concept (subscriptions are Stripe checkout, not a cart), so there is no native or app-based abandoned-cart recovery feature.",
+      "source": "https://ghost.org/help/tiers/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Not applicable: Ghost sells access/subscriptions, not shipped physical goods, so there are no native shipping tools. Stripe Tax can be configured on the creator's own connected Stripe account for tax handling on subscription payments, but this is a Stripe capability, not a Ghost-native feature.",
+      "source": "https://ghost.org/help/tiers/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Settings > Advanced > Import/Export downloads all posts, pages, tags, staff users, and settings as a single JSON file; Members can be separately exported to CSV. Full site backup (including images/theme files) for self-hosted or migration purposes uses the Ghost CLI backup command or direct file/database backup rather than the admin export button.",
+      "source": "https://ghost.org/help/exports/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "JSON (content/settings export via Admin), CSV (members export), plus raw MySQL database and theme files for full self-hosted backups.",
+      "source": "https://ghost.org/help/exports/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Custom/installed themes can be downloaded as a zip directly from Settings > Design, since themes are just Handlebars/CSS/JS files you own; no proprietary lock on the design layer for paid Ghost(Pro) plans that support custom themes.",
+      "source": "https://ghost.org/help/installing-a-theme/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are the customer's own, connected via standard DNS; Ghost(Pro)'s bundled free .link domain (1-year promo) renews at standard third-party rates thereafter but is still a portable domain, not a Ghost-locked one.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Because Ghost is open-source software, a Ghost(Pro) site's content/theme can be exported and run on self-hosted infrastructure (or another Ghost(Pro)-like host) via the JSON content export plus theme download; this is a materially higher portability ceiling than closed-source hosted builders.",
+      "source": "https://docs.ghost.org/faq/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The Admin API provides authenticated, full read-write access to all content and site data; the Content API separately exposes public published content read-only.",
+      "source": "https://docs.ghost.org/content-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: open-source MIT-licensed core, full JSON content export, downloadable theme files, and a genuine self-hosting escape hatch make Ghost one of the least locked-in hosted platforms in this comparison; the main friction is migrating Stripe-based member/subscription state and any theme customizations, not the platform itself withholding your data or code.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "150+ official integrations listed in Ghost's integrations directory (Zapier, Google Analytics, Stripe, Shopify, Mailchimp, Slack, Discord, YouTube, and others), plus 1,000+ additional apps reachable indirectly through the Zapier integration itself.",
+      "source": "https://ghost.org/integrations/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Both a read-only Content API and a read-write Admin API are publicly documented and available on every plan (including self-hosted).",
+      "source": "https://docs.ghost.org/content-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Ghost supports webhooks (configurable via the Admin API/custom integrations) for events like post publish, member creation/subscription changes, etc.",
+      "source": "https://docs.ghost.org/content-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Code Injection (site-wide header/footer, plus per-post header/footer) is available for adding custom scripts/styles; not gated behind a specific Ghost(Pro) plan tier itself, though custom themes (a related but separate capability) are gated to Publisher+.",
+      "source": "https://ghost.org/tutorials/use-code-injection-in-ghost/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Node.js backend (Express-based) with a MySQL database; front-end theming uses Handlebars templates and plain CSS/JS. Headless usage is fully supported via the Content/Admin APIs for developers who want to build a custom front end (e.g., Next.js, Astro) against Ghost as a content backend.",
+      "source": "https://docs.ghost.org/faq/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Ghost-CLI is the official command-line tool for installing, updating, and backing up self-hosted Ghost instances (ghost install, ghost backup, etc.); GScan is an additional official CLI tool for theme compatibility checking.",
+      "source": "https://docs.ghost.org/faq/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Official Ghost + Zapier integration (triggers/actions for posts, members, etc.) is listed on Ghost's own integrations page. No official native Make/Integromat listing was confirmed; Make's own site offers a Ghost connector, but that's a Make-side integration rather than one listed as official by Ghost.",
+      "source": "https://ghost.org/integrations/zapier/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Notable official integrations: Stripe (native, core to membership billing), Zapier (1,000+ app reach), Google Analytics, Mailchimp, Slack, Discord, YouTube, iA Writer (mobile/desktop writing app), and Unsplash (built into the image picker). Ghost also ships a first-party MCP-adjacent developer ecosystem via its Admin API that third parties have used to build AI-agent integrations (e.g., community-built Ghost MCP servers for Claude), though these are not Ghost-authored features.",
+      "source": "https://ghost.org/integrations/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No native AI site-generation feature (prompt-to-site) was found in Ghost's official product pages; Ghost's differentiation is manual theme/publishing tooling, not AI-generated design.",
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No native in-editor AI writing assistant (e.g., AI-drafted copy, rewrite suggestions) is part of Ghost's core product as of this research pass; any AI writing workflow requires an external tool or third-party integration.",
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing tool found in Ghost's official feature set; the image picker integrates stock photography (Unsplash) but not AI generation.",
+      "source": "https://ghost.org/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No native AI-driven SEO audit/assistance feature found; Ghost's SEO strength comes from automatic technical SEO (sitemaps, structured data, meta fields) rather than an AI assistant layer.",
+      "source": "https://ghost.org/help/seo/",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Automatic JSON-LD structured data on all posts/pages, automatic XML sitemaps, canonical tags, fast server-rendered Node.js output, plus a native llms.txt/llms-full.txt toggle purpose-built for AI/LLM indexing add up to a stronger AEO posture than typical CMS defaults.",
+      "source": "https://ghost.org/help/seo/",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Ghost 6.43.0 added a site-level Settings toggle that serves /llms.txt (a concise index) and /llms-full.txt (full text) for AI/LLM crawlers; explicitly labeled experimental and does not serve on password-protected sites.",
+      "source": "https://docs.ghost.org/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "No dedicated AI-crawler UI toggle (no GPTBot-specific switch) exists. The only path to a custom robots.txt is installing a custom theme file, and custom themes on Ghost(Pro) require the Creator plan or higher, gating it behind a paid tier on hosted plans; self-hosted installs can edit the theme file directly.",
+      "source": "https://ghost.org/help/modifying-robots-txt/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No repository matching an MCP server exists under the official TryGhost GitHub organization; all Ghost MCP servers found are community/third-party projects using the public Admin API.",
+      "source": "https://github.com/orgs/TryGhost/repositories?q=mcp",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Ghost's core product ships no native AI features (no AI site builder, copywriter, image generator, or SEO assistant) as of this research pass. AI involvement with Ghost is entirely third-party: community-built MCP servers let AI assistants like Claude manage a Ghost site through the Admin API (posts, members, newsletters, webhooks), and various no-code automation platforms bridge Ghost to LLM tools. This is a notable gap versus AI-forward competitors, consistent with Ghost's positioning as a lean, fast, developer-transparent publishing tool rather than an all-in-one AI website builder.",
+      "source": "https://forum.ghost.org/t/i-built-a-ghost-mcp-server-so-that-you-can-control-ghost-from-claude/55236",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Five distinct staff roles (Owner, Administrator, Editor, Author, Contributor) with clearly escalating permissions (Contributors can only draft; Authors can publish their own; Editors can edit/publish everyone's and manage Authors/Contributors; Administrators control all settings/data).",
+      "source": "https://ghost.org/help/managing-staff-user-profiles/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "Official policy states Ghost(Pro) subscriptions include hosting for one Ghost publication; running multiple sites requires separate Ghost(Pro) accounts/subscriptions with distinct emails, with no multi-site or multi-publication management under one account at any tier.",
+      "source": "https://ghost.org/help/multiple-sites/",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No evidence of real-time simultaneous multi-user editing of the same post found in official docs; Ghost's collaboration model is role-based sequential editing/review (drafts, publish permissions) rather than Google-Docs-style co-editing.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "The Contributor/Author/Editor role hierarchy natively enforces a draft-then-approve-and-publish workflow: Contributors and Authors cannot publish others' drafts, only Editors and above can, functioning as a built-in editorial gate without needing a plugin.",
+      "source": "https://ghost.org/help/managing-staff-user-profiles/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Ghost supports draft preview links for reviewing unpublished posts before going live; no dedicated separate staging-site environment (distinct URL/infrastructure mirroring production) is offered on Ghost(Pro) plans in official docs checked.",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/annotation feature for staff collaboration on drafts was found in official docs (Ghost does have member-facing comments on published posts, which is a different, public-facing feature, not internal editorial commenting).",
+      "source": "https://ghost.org/help/post-settings/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No dedicated site activity/audit log feature was found described in Ghost's official Ghost(Pro) plan documentation.",
+      "source": "https://ghost.org/pricing/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email support (support@ghost.org) for Ghost(Pro) customers, extensive self-serve documentation (docs.ghost.org for developers, ghost.org/help for users), and an active community discussion Forum (forum.ghost.org). No live chat found in official channels.",
+      "source": "https://ghost.org/help/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No 24/7 live support commitment found; support is email-based (response-time targets not published in the sources checked) plus asynchronous community forum help.",
+      "source": "https://ghost.org/help/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Ghost maintains two well-organized, actively updated documentation sites (docs.ghost.org for developers/self-hosters, ghost.org/help for end users) plus a searchable community forum with responsive staff participation; unusually thorough and current for an open-source project of its size.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "No current official member/post count for the Ghost Forum (forum.ghost.org) was found in the sources checked during this research pass; GitHub repo star count (a rough popularity proxy) was not verified via an official source either.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": null,
+      "note": "No SOC 2, ISO 27001, or similar formal security certification was found referenced on Ghost's official Trust/Privacy/DPA pages during this research pass; Ghost publishes a GDPR Data Processing Agreement and Privacy Policy but that is not the same as a third-party security certification.",
+      "source": "https://ghost.org/dpa/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Ghost(Pro) advertises 'daily backups' as part of managed hosting in its own marketing/help content; self-hosted installs must run backups manually via Ghost-CLI's backup command.",
+      "source": "https://docs.ghost.org/faq/manual-backup/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No dedicated in-product accessibility checker/audit tool for site owners was confirmed via official Ghost docs. GScan (official CLI) checks theme code for Ghost-compatibility issues, which overlaps with some markup-quality checks, but is not a general WCAG accessibility auditor. Actual per-page accessibility depends heavily on the chosen theme's markup quality.",
+      "source": "https://ghost.org/help/using-themes/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "none",
+      "note": "Ghost runs a single publication language per site instance; there is no native multi-locale content model (no per-locale posts/pages management in admin). A site's UI strings/theme text can be translated to one target language via locale JSON files, and separate multilingual sites can be simulated with tags/routing conventions, but this is not native multi-language content management. Community/third-party tools (e.g., Weglot, Crowdin, ConveyThis) fill this gap.",
+      "source": "https://docs.ghost.org/faq/translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native translation workflow (e.g., linked translated post versions, in-admin translation management) exists; theme/UI string translation uses static locale JSON files edited by a developer, not an editorial translation workflow.",
+      "source": "https://docs.ghost.org/faq/translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "Because Ghost has no native multi-locale content structure, there's no native per-locale URL/hreflang system; hreflang must be hand-built into a custom theme for sites attempting their own multilingual structure.",
+      "source": "https://docs.ghost.org/faq/translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "RTL is achievable by setting the publication locale to an RTL language and having the theme respect the {{@site.locale}} / lang attribute; it's a theme-level implementation detail rather than an automatic platform-wide toggle, but is documented and supported.",
+      "source": "https://docs.ghost.org/faq/translation",
+      "verified": "2026-07-08"
+    }
+  }
+}

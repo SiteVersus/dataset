@@ -1,0 +1,756 @@
+{
+  "slug": "joomla",
+  "name": "Joomla",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Open Source Matters, Inc. (non-profit) / Joomla! Project",
+      "note": "Volunteer, community-governed open-source project; legal and financial support via Open Source Matters, Inc.",
+      "source": "https://www.joomla.org/about-joomla.html",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2005,
+      "note": "Joomla 1.0 released September 22, 2005, forked from Mambo.",
+      "source": "https://en.wikipedia.org/wiki/Joomla",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "self-hosted-cms",
+      "note": "Self-hosted PHP/MySQL CMS installed on a web server; no official managed-hosting arm.",
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "GNU General Public License v2.",
+      "source": "https://tm.joomla.org/gnu-general-public-license-v2.html",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "GNU General Public License v2 (GPL v2)",
+      "note": null,
+      "source": "https://tm.joomla.org/gnu-general-public-license-v2.html",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Multilingual sites out of the box",
+        "Membership/community sites with complex user permissions",
+        "Government and institutional sites needing granular ACL",
+        "Sites needing flexible custom content structures without a page builder"
+      ],
+      "note": "Based on Joomla's documented core strengths: native multilingual, granular ACL, workflow, custom fields.",
+      "source": "https://www.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://downloads.joomla.org/technical-requirements",
+      "note": "Joomla software itself is free; there is no vendor pricing page since Joomla does not sell hosting or plans.",
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Joomla core software is free and open source; cost is hosting only.",
+      "source": "https://www.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No feature limits in core software; user must supply their own hosting, domain, and SSL.",
+      "note": null,
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Not applicable; software is free and open source, not a trial-gated product.",
+      "note": null,
+      "source": "https://downloads.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 3,
+      "note": "Joomla itself is free; figure reflects market-typical entry-level shared hosting with a custom domain (e.g., Bluehost/SiteGround intro shared plans, ~$2-4/mo before renewal). Not a Joomla vendor price.",
+      "source": "https://www.bluehost.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 10,
+      "note": "Market-typical mid-tier shared/managed hosting suitable for a small Joomla business site. Not a Joomla vendor price; Joomla has no tiers.",
+      "source": "https://www.bluehost.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "No single official figure: ecommerce cost depends on which third-party extension (VirtueMart is free; HikaShop Essential is a one-time ~€50 license) plus hosting. Cannot state a defensible single number without guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable; Joomla core inserts no platform branding on the front end.",
+      "note": null,
+      "source": "https://tm.joomla.org/gnu-general-public-license-v2.html",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Joomla software has no renewal pricing since it is free; only third-party hosting/extensions may have renewal price increases, which is a hosting-market fact, not a Joomla one.",
+      "source": "https://downloads.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "Not applicable; Joomla software is free, not purchased, so there is no money-back window.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Real cost is hosting ($3-15/mo typical shared hosting) plus optional paid extensions/templates (many are free/GPL; premium ones commonly $30-100 one-time or /yr) and optional developer time for setup, since Joomla has a steeper learning curve than hosted builders.",
+      "note": null,
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Admin-panel content editor (TinyMCE-based) with modules/positions and template overrides; not a freeform visual canvas, not pure code-first.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": false,
+      "note": "Core Joomla editing is form/field-based (TinyMCE article editor, modules assigned to template positions); no native drag-and-drop page building. Third-party page-builder extensions (e.g., SP Page Builder) add this.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": false,
+      "note": "No native front-end click-to-edit; editing happens in the back-end administrator panel.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Native content versioning (Content History) since Joomla 3.2; view, compare, and restore prior article versions.",
+      "source": "https://docs.joomla.org/Using_Content_History_in_your_Component",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": false,
+      "note": "No confirmed native autosave for the article editor; Joomla instead relies on explicit Save/Save & Close plus version history. Could not verify a true autosave-while-typing feature in official docs.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official first-party Joomla mobile app for content editing. Admin panel is responsive/usable in a mobile browser; dedicated editing apps are third-party (e.g., JAM!).",
+      "source": "https://extensions.joomla.org/category/mobile/mobile-apps/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Switching templates in Joomla generally requires re-assigning module positions and can break layout since content is not stored in a template-agnostic block format; not a guaranteed safe switch.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: Joomla's ACL, workflow states, module/position system, and template structure require more up-front learning than hosted builders or WordPress' simpler post/page model.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "No single official count found; Joomla Extensions Directory templates category spans many pages without a stated total, and core installs ship with only one default front-end template (Cassiopeia). Declining to guess a number.",
+      "source": "https://extensions.joomla.org/category/design-a-visual/templates/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Custom fonts can be added via template CSS/customization; not restricted by core software.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Cassiopeia and custom templates are built on Bootstrap 5 with full CSS/HTML control over responsive breakpoints via template overrides.",
+      "source": "https://docs.joomla.org/J4.x:Cassiopeia_Template_Customisation",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS via template overrides/customization, no plan restrictions since it's self-hosted software.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript support via templates and custom HTML modules; no plan gating.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native visual animation/interaction builder in core; animation requires custom CSS/JS or third-party extensions.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Template-level style settings and Cassiopeia's customizer expose some global design tokens (colors, layout options), though not a full design-token system.",
+      "source": "https://docs.joomla.org/J4.x:Cassiopeia_Template_Customisation",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: as self-hosted, open-source software with full template/CSS/JS access, design is not constrained by the vendor, though it requires more developer effort to achieve than page-builder platforms.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Joomla is self-hosted software; no official managed hosting is bundled or sold by the Joomla project.",
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Self-hosted PHP/MySQL software; the site owner or host is responsible for core and extension updates, beyond Joomla's own optional automatic-update feature for minor core versions.",
+      "source": "https://docs.joomla.org/Portal:Joomla_5",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Self-hosting is the only deployment model; requires PHP 8.1+ and MySQL 8.0.13+/MariaDB 10.4+/PostgreSQL 12+ on a compatible web server.",
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "No CDN bundled with the software; CDN must be configured separately via hosting provider or a third-party service/extension.",
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Joomla core does not provide SSL; SSL depends entirely on the hosting provider (most modern hosts include free Let's Encrypt SSL, but this is a hosting-market fact, not a Joomla feature).",
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable; Joomla is self-hosted software with no vendor-provided hosting or SLA; uptime depends entirely on the chosen host.",
+      "note": null,
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable at the software level; bandwidth and storage limits are set entirely by the site owner's chosen hosting plan, not by Joomla.",
+      "note": null,
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Joomla is a dynamic PHP/database-driven CMS; no native static site export in core (third-party extensions exist for static caching/export but this is not a core feature).",
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 58.8,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 58.8% of 147,826 origins with good CWV (desktop 59.0%, mobile 58.7%). Report technology name: 'Joomla'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Joomla&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "no",
+      "note": "Core ships a Media Action - Resize system plugin, but it ships with blank width/height fields and does nothing until an admin manually configures dimensions, and even then only resizes rather than compressing or converting formats. AVIF is supported for manual upload in the Media Manager since Joomla 5.0, not auto-converted. No meaningful optimization is active out of the box; real optimization needs a third-party extension.",
+      "source": "https://magazine.joomla.org/issues/2023/july-2023/explore-the-core-resize-your-images-upon-upload",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "no",
+      "note": "Core does not auto-generate srcset/sizes attributes; a GitHub feature request for responsive image fields was declined by the core team, who pointed to third-party plugins (Econa, XT Adaptive Images) instead. No native LQIP/blur-up support.",
+      "source": "https://issues.joomla.org/tracker/joomla-cms/27813",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Native lazy-loading plugin (Content - Lazy Loading Images) sets loading=lazy on images automatically since Joomla 4.",
+      "source": "https://magazine.joomla.org/all-issues/january-2021/using-native-lazyloading-on-your-website",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Native page/conservative caching options and cache plugin controls are exposed to the site owner in Global Configuration.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "No native analytics dashboard in Joomla core; the extensions directory's analytics category is entirely third-party (Google Analytics Dashboard, JStats, JRealtime, ExtraWatch).",
+      "source": "https://extensions.joomla.org/category/site-management/analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Follows from analytics.builtin being none; no native analytics module exists to have a privacy-first design either way.",
+      "source": "https://extensions.joomla.org/category/site-management/analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No core or native session replay; only available via marketplace extensions (Hitsteps, JRealtime) or third-party SaaS integrations (Mouseflow), not built into Joomla.",
+      "source": "https://extensions.joomla.org/extension/hitsteps-visitor-manager/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "Same as session replay: heatmap functionality is available only via marketplace extensions (Hitsteps, JRealtime, ExtraWatch) or third-party SaaS, not native to core.",
+      "source": "https://extensions.joomla.org/extensions/extension/site-management/analytics/heatmap/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Every article/category/menu item has editable page title and meta description fields natively.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Article/category aliases (slugs) are editable per item.",
+      "source": "https://docs.joomla.org/Search_Engine_Friendly_URLs",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "SEF URLs follow menu-item-driven paths by default; achieving fully custom flat URL structures independent of menu hierarchy can require extensions or careful menu planning.",
+      "note": null,
+      "source": "https://docs.joomla.org/Search_Engine_Friendly_URLs",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native Redirect component (com_redirect) plus System - Redirect plugin creates 301 redirects and logs 404s for mapping.",
+      "source": "https://docs.joomla.org/Creating_301_redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Joomla natively outputs canonical tags and allows per-page canonical URL control.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt ships in the site root and is fully editable, but only via direct file edit (FTP/hosting file manager), not from within the Joomla admin UI.",
+      "source": "https://docs.joomla.org/Robots.txt_file",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "plugin",
+      "note": "No native XML sitemap generator in core; requires a third-party extension (most commonly OSMap).",
+      "source": "https://extensions.joomla.org/extension/osmap/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Since Joomla 5.0, core automatically generates JSON-LD schema.org markup (Article, BlogPosting, Book, Event, Organization, Person, Recipe, JobPosting) via a modular plugin architecture, no extension required for these types.",
+      "source": "https://docs.joomla.org/J5.x:Schema_org",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "The core Language Filter plugin has an 'Add alternate meta tags' option that automatically outputs hreflang alternate links for multilingual content; no extension required.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph and social meta tags can be set via template/meta fields; full control available though not always a single dedicated native UI field for every OG property without customization.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-menu-item / per-article robots meta (index/noindex, follow/nofollow) is a native field.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is editable natively in the Media Manager and image insert dialog.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Core com_content includes native article/blog functionality with category blog layouts.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Native custom fields (com_fields) attach structured custom data to articles, categories, contacts, and other core content objects; 16 field types, no extension required for basic custom content structuring.",
+      "source": "https://manual.joomla.org/docs/4.4/general-concepts/forms-fields/custom-fields-overview/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Native nested categories and tags (com_tags) for cross-cutting taxonomy.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native Start/Finish Publishing date fields on articles for scheduled publish and expiry.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native Content History versioning with view/compare/restore, enabled by default since Joomla 3.2.",
+      "source": "https://docs.joomla.org/Using_Content_History_in_your_Component",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Native multi-user accounts with author assignment per article and granular ACL by user group.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Native RSS/Atom syndication via com_syndicate and the Syndication Feeds module, supporting RSS 0.91/1.0/2.0, Atom, and OPML.",
+      "source": "https://docs.joomla.org/Help4.x:Site_Modules:_Syndication_Feeds",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Native Web Services / REST API (JSON:API-based) supports authenticated GET/POST/PATCH for core content objects like articles.",
+      "source": "https://docs.joomla.org/J4.x:Joomla_Core_APIs",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "The core Contact component (com_contact) ships with Joomla, no install required, and provides web-to-email contact forms out of the box; it is limited to a single contact-form type with no submission storage or conditional logic, so power users reach for extensions (RSForm, Convert Forms) for general-purpose form building, but a genuine native form capability exists.",
+      "source": "https://magazine.joomla.org/all-issues/march-2023/explore-the-core-contact-component-part-1",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "app",
+      "note": "No native membership/paywall component. Core Access Control List (user groups and access levels) supplies the underlying access-restriction primitives, but subscription/paywall behavior (recurring billing, auto-add/remove-on-expiry) requires a marketplace extension (e.g., Akeeba Subscriptions, Membership Pro) layered on top, so the membership logic itself is entirely extension-provided.",
+      "source": "https://magazine.joomla.org/all-issues/june-2021/explore-the-core-controlling-user-access",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "No ecommerce in core; requires a third-party component such as VirtueMart, HikaShop, or J2Store.",
+      "source": "https://virtuemart.net/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Not applicable to Joomla core (no native ecommerce). Limits depend entirely on the chosen third-party extension (e.g., VirtueMart is free/unlimited; HikaShop Starter is free with fewer features than paid tiers).",
+      "note": null,
+      "source": "https://extensions.joomla.org/extension/virtuemart/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None from Joomla itself; Joomla is not a party to transactions. Third-party ecommerce extensions (VirtueMart, HikaShop, J2Store) generally charge no platform transaction fee; only payment gateway fees apply.",
+      "note": null,
+      "source": "https://virtuemart.net/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Depends on the chosen ecommerce extension. VirtueMart and HikaShop support common gateways including PayPal, Stripe, and Authorize.Net via free or paid plugins; not a core Joomla capability.",
+      "note": null,
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "Not a Joomla core capability; depends on the third-party ecommerce extension chosen.",
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "Not native to Joomla core; recurring billing is a feature of specific ecommerce/membership extensions (e.g., paid HikaShop tiers), not core software.",
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Not native to Joomla core; multi-currency depends on the chosen ecommerce extension.",
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No native or common point-of-sale capability found for Joomla core or its leading ecommerce extensions in official sources.",
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "Not a core Joomla feature; depends entirely on the third-party ecommerce extension.",
+      "source": "https://extensions.joomla.org/category/e-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Not native to Joomla core. Third-party ecommerce extensions like VirtueMart and HikaShop provide their own shipping and tax configuration.",
+      "note": null,
+      "source": "https://extensions.joomla.org/extension/virtuemart/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Direct database access (MySQL/PostgreSQL export) plus native Web Services API give full access to all content; self-hosted software has no vendor lock on export.",
+      "source": "https://docs.joomla.org/J4.x:Joomla_Core_APIs",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Full SQL database export/dump; JSON via the core Web Services REST API; CSV for some data via extensions.",
+      "note": null,
+      "source": "https://docs.joomla.org/J4.x:Joomla_Core_APIs",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Templates are plain PHP/HTML/CSS files on the file system, fully portable to any compatible PHP/MySQL host.",
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domain is registered independently of Joomla; fully portable since Joomla has no domain lock-in.",
+      "source": "https://manual.joomla.org/docs/next/get-started/technical-requirements/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Self-hosted PHP/MySQL software; runs on any compliant host (Apache/Nginx/IIS), not tied to a single vendor's infrastructure.",
+      "source": "https://downloads.joomla.org/technical-requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Native Web Services REST API plus direct database access give full content access.",
+      "source": "https://docs.joomla.org/J4.x:Joomla_Core_APIs",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: self-hosted, GPL-licensed, portable across any compliant host with full database/file access; structurally low lock-in versus hosted, proprietary platforms.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Joomla Extensions Directory (JED) lists roughly 4,800-5,900 extensions depending on the count method (category page total observed at 4,826 as of July 2026).",
+      "note": "Figure varies by source and date; directory totals fluctuate as listings are added/removed.",
+      "source": "https://extensions.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native RESTful Web Services API since Joomla 4.",
+      "source": "https://docs.joomla.org/J4.x:Joomla_Core_APIs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native webhook system in Joomla core; webhook functionality requires third-party extensions (e.g., Content Sharing - Webhooks, form-plugin webhook integrations).",
+      "source": "https://extensions.joomla.org/extension/content-sharing-webhooks/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom HTML modules and template overrides allow arbitrary code embeds with no plan gating (self-hosted software).",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Joomla Framework (PHP, MVC architecture), extension system (components/modules/plugins/templates), Composer-based dependency management, Web Services (REST) API.",
+      "note": null,
+      "source": "https://manual.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Native Joomla Console (CLI application, joomla.phar) for command-line administration tasks since Joomla 4.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": false,
+      "note": "No official native Zapier or Make integration; connections happen via third-party extensions using webhooks or the core REST API.",
+      "source": "https://community.zapier.com/how-do-i-3/is-there-any-joomla-integration-for-zapier-5481",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Core integrations are limited to what ships in the CMS (RSS/Atom syndication, REST API, OpenSearch, MFA providers). Most third-party service integrations (payment gateways, marketing tools, Zapier) require extensions rather than native connectors.",
+      "note": null,
+      "source": "https://manual.joomla.org/docs/4.4/general-concepts/webservices/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No native AI site-generation feature in Joomla core as of 5.x/6.x. Joomla introduced a provider-agnostic AI Framework (2025) that lets extensions integrate OpenAI/Anthropic/Ollama, but this is developer infrastructure, not an end-user site generator.",
+      "source": "https://magazine.joomla.org/all-issues/september-2025/level-up-your-joomla-extensions-with-the-ai-framework",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No native AI writing assistant in core; AI content generation is provided only by third-party extensions (e.g., AI Content Assistant, JoomAI) built atop the new AI Framework.",
+      "source": "https://magazine.joomla.org/all-issues/june/ai-extensions-you-can-use-with-joomla",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing tools in core; requires third-party extensions.",
+      "source": "https://magazine.joomla.org/all-issues/june/ai-extensions-you-can-use-with-joomla",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No native AI-driven SEO assistance in core.",
+      "source": "https://magazine.joomla.org/all-issues/june/ai-extensions-you-can-use-with-joomla",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: self-hosted Joomla renders full server-side HTML with complete robots.txt control, plus Joomla 5 ships 7 schema.org JSON-LD plugins (Article, Book, Event, Organization, Person, Recipe, JobPosting) enabled by default with no extension or manual coding required, a genuine structural advantage for AI-crawler comprehension versus CMSs that need a plugin for structured data.",
+      "source": "https://magazine.joomla.org/all-issues/september/rich-snippets-in-joomla-5",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No core or official Joomla feature generates llms.txt; the only implementation found is a third-party paid extension (JSitemap Pro), not an official Joomla product.",
+      "source": "https://extensions.joomla.org/extension/jsitemap/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "robots.txt ships in the site root and is fully editable, but only via direct file edit (FTP/hosting file manager); no admin UI exists for structured or per-bot crawler rules.",
+      "source": "https://docs.joomla.org/Robots.txt_file",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No shipped official MCP server. A group of Joomla core contributors ran a January 2026 discovery sprint producing a working proof-of-concept (backend UI plus an MCP endpoint with one demo plugin), publicly documented in Joomla Community Magazine, targeting eventual core integration, but explicitly not production-ready.",
+      "source": "https://magazine.joomla.org/all-issues/february-2026/joomla-cms-mcp-server-opening-the-door-to-ai-powered-administration",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Joomla shipped a provider-agnostic AI Framework in its extension system (2025) so developers can write one integration and let site owners choose OpenAI, Anthropic, or local Ollama models; this is plumbing for extension authors, not a built-in end-user AI feature. Joomla also publishes a Generative AI policy governing use of AI in core development.",
+      "note": null,
+      "source": "https://developer.joomla.org/generative-ai-policy.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Native Access Control List (ACL) with customizable user groups, access levels, and per-component/category/article permission inheritance; one of Joomla's most granular core systems.",
+      "source": "https://manual.joomla.org/docs/4.4/general-concepts/acl/acl-permissions/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "No native one-account-multiple-sites feature akin to WordPress Multisite. Official docs describe only a workaround, one Joomla installation and database serving multiple domains via distinct Home menu items and templates, not separately managed sites; each true separate site requires its own install.",
+      "source": "https://docs.joomla.org/Multi-site_Design_Options",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Joomla uses item checkout/locking (an article is checked out to one editor at a time) rather than real-time concurrent co-editing.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Native Workflow feature (since Joomla 4.0) supports custom publishing states, transitions, and notifications for content approval; no extension required.",
+      "source": "https://magazine.joomla.org/all-issues/march-2021/joomla-4-the-new-publishing-workflow-feature",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "none",
+      "note": "No native staging environment in core; achieving staging/preview requires a third-party extension (e.g., StageIt) or a manually maintained separate install. Unpublished content status offers a limited form of pre-publish preview but not a full staging environment.",
+      "source": "https://extensions.joomla.org/extension/stageit/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/collaboration feature; front-end comment systems (for articles) require third-party extensions.",
+      "source": "https://extensions.joomla.org/category/communication/comments/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Native User Actions Log (com_actionlogs) records admin and content actions since Joomla 3.9.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Community-run official forum (forum.joomla.org), official documentation wikis (docs.joomla.org, manual.joomla.org, guide.joomla.org), Joomla Community Magazine, Stack Exchange, and paid third-party developer/agency support. No official paid vendor support desk since Joomla is a volunteer-run non-profit project.",
+      "note": null,
+      "source": "https://forum.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No official 24/7 support channel; community forum and documentation are volunteer-staffed with no guaranteed response time. Paid third-party agencies may offer SLA-backed support independently of the Joomla project.",
+      "source": "https://forum.joomla.org/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: official documentation is extensive (docs.joomla.org, manual.joomla.org, new guide.joomla.org) but fragmented across old wiki pages, a newer restructured guide, and version-specific pages, which can be confusing to navigate; solid depth, mixed organization.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "~2.2% CMS market share (roughly 730K-930K live sites) as of mid-2026 per W3Techs, making it the 5th-largest CMS by usage; official forum has 800,000+ threads.",
+      "note": "Market share has been in slow decline since a ~9% peak around 2012.",
+      "source": "https://w3techs.com/technologies/details/cm-joomla",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "None found. Joomla is a self-hosted open-source project, not a hosted service provider, so SOC 2/ISO certifications (which apply to hosted infrastructure) are not applicable at the software level; security instead relies on the project's own security strike team and CVE disclosure process.",
+      "note": null,
+      "source": "https://developer.joomla.org/security-centre.html",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "No native backup/restore in core; the de facto standard is the third-party (though widely bundled/recommended) Akeeba Backup extension.",
+      "source": "https://extensions.joomla.org/extension/akeeba-backup/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Default templates (Cassiopeia front end, Atum admin) are built to align with WCAG 2.1 AA; Joomla 6.x roadmap targets WCAG 2.2 AA. No built-in accessibility checker/auditor tool in core; compliance of the final site depends on the builder's implementation.",
+      "note": null,
+      "source": "https://www.joomla.org/accessibility-statement.html",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Joomla can run a fully multilingual site natively; content languages, per-language menus, and the Language Filter plugin; with no third-party extension required. This is a genuine, well-documented core strength.",
+      "source": "https://docs.joomla.org/J4.x:Setup_a_Multilingual_Site",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Native Multilingual Associations (com_associations) link translated versions of the same content item across languages for management and front-end language switching.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-language menus produce per-locale URLs natively, and the Language Filter plugin's 'Add alternate meta tags' option outputs hreflang automatically; both native, no extension required.",
+      "source": "https://docs.joomla.org",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Both default templates (Cassiopeia front end, Atum admin) fully support RTL languages via an automatically-loaded template-rtl.min.css variant.",
+      "source": "https://manual.joomla.org/docs/building-extensions/templates/rtl/",
+      "verified": "2026-07-08"
+    }
+  }
+}

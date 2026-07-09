@@ -1,0 +1,746 @@
+{
+  "slug": "showit",
+  "name": "Showit",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Showit, Inc.",
+      "source": "https://showit.com/about/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2008,
+      "note": "Official site footer reads \"copyright 2008- Showit, Inc.\" The About page says the company has built tools for creatives \"for over a decade\" without a precise founding date; some third-party sources cite 2006 for the founders' earlier photography-business work, but 2008 is the copyright-marked company start date on Showit's own site.",
+      "source": "https://showit.com/about/",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Hosted, freeform-canvas visual builder for the main site; on paid Blog tiers it bundles a managed WordPress install for the blog only. The core site product is not self-hosted or headless.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Showit's canvas/design app is proprietary. The bundled blog runs on WordPress (open source), but Showit's own platform is closed-source SaaS.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS (design/hosting platform); bundled blog uses open-source WordPress (GPL) on Showit-managed hosting",
+      "source": "https://showit.com/about/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Photographers and other visual creatives who want pixel-precise, freeform page design",
+        "Designers/agencies building fully custom-look sites without writing code",
+        "Portfolio- and brand-driven small businesses that also want a real WordPress blog for SEO",
+        "Users who want independent desktop and mobile layouts rather than automatic responsive design"
+      ],
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://showit.com/pricing",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No permanent free tier. Only a 14-day free trial; the trial cannot publish a live site, connect a custom domain, or access WordPress blog admin.",
+      "source": "https://learn.showit.com/en/articles/2694424-how-can-i-try-showit",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable, no free plan exists (see pricing.free_plan).",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "14 days, full editor access, no credit card required; trial site cannot be published live, cannot connect a custom domain, and cannot access WordPress blog admin until upgrading to a paid plan",
+      "source": "https://learn.showit.com/en/articles/2694424-how-can-i-try-showit",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 22,
+      "note": "Annual-billing monthly equivalent for the entry Showit plan (website only, no blog): $22/mo billed annually ($264/yr), or $27/mo billed monthly. Includes custom domain support.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 39,
+      "note": "Showit markets \"Showit & Advanced Blog\" as its most-popular tier: $39/mo billed annually ($468/yr), or $49/mo billed monthly. Includes unlimited WordPress users, custom plugin support, and blog migration.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 39,
+      "note": "Ecommerce (via WooCommerce on the bundled WordPress blog) officially requires an Advanced Blog subscription, so the cheapest ecommerce-capable tier is the same $39/mo (annual) Advanced Blog plan, not a dedicated ecommerce tier.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "All paid Showit plans (entry $22/mo tier and up)",
+      "note": "No Showit-branding watermark was found documented on any paid tier's limits; the entry plan already supports a custom domain, unlike many competitors' free/entry tiers.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Monthly billing runs noticeably higher than the annual-billing monthly-equivalent rate at every tier (e.g., entry plan $27/mo billed monthly vs $22/mo billed annually), effectively a discount for annual prepay rather than a teaser/renewal-hike structure.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No stated money-back guarantee found on official pricing, terms of service, or help center pages. Showit's own support content directs refund requests to a support email for case-by-case handling rather than publishing a formal refund window; the 14-day free trial (not a post-purchase refund window) is the closest published safety net.",
+      "source": "https://showit.com/terms-of-service/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Base site plan excludes blogging; a WordPress blog requires stepping up to a Basic Starter Blog ($27/mo annual) or Advanced Blog ($39/mo annual, needed for custom plugins and WooCommerce). High-traffic blog tiers scale to $63/mo (100K visits) and $119/mo (200K visits). Ecommerce via WooCommerce adds no Showit platform fee but requires a payment gateway (Stripe/PayPal-style processing fees apply) and is officially only available on Advanced Blog. Most polished designs are purchased separately from the Showit Design Market (third-party designer templates, priced per template, not included in the subscription).",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+
+    "editor.model": {
+      "value": "freeform-canvas",
+      "note": "Showit's defining feature: an unlimited, grid-free canvas where elements can overlap and be placed pixel-by-pixel, with separate desktop and mobile canvases edited side-by-side.",
+      "source": "https://showit.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "source": "https://showit.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text and elements are edited directly on the canvas.",
+      "source": "https://showit.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "Showit has an undo/redo button (Cmd/Ctrl+Z) that works only immediately after an edit and only until the browser is refreshed or the editor exited; there is no persistent, browsable version-history/rollback feature for the site canvas documented in the help center. (The WordPress blog side does get standard WP post revisions, which is a separate system.)",
+      "source": "https://learn.showit.com/en/articles/741606-undo-button",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Showit autosaves after every change made in the Design App.",
+      "source": "https://learn.showit.com/en/articles/741272-how-do-i-save-changes",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "Showit's editor (\"Design App\") is browser-based at app.showit.com; no native iOS/Android app for editing the site was found. \"Mobile design\" in Showit refers to designing the mobile version of the site from the desktop browser editor, not editing from a phone.",
+      "source": "https://app.showit.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Showit templates are full canvas designs; switching to a different template/design is not documented as a safe, content-preserving operation the way theme switches are on block-based platforms. Content typically needs to be rebuilt or manually migrated into a new design.",
+      "source": "https://learn.showit.com/en/articles/2323109-designer-starter-templates",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "No-code and drag-and-drop, so it is far more approachable than raw WordPress or a code-first tool, but the freeform canvas plus separate desktop/mobile design and WordPress-blog admin (a second, different interface) add real learning overhead versus a guided section-based builder like Squarespace.",
+      "verified": "2026-07-08"
+    },
+
+    "design.template_count": {
+      "value": null,
+      "note": "Showit does not publish an official total count of templates in its Design Market. The marketplace (store.showit.com) lists a large, continuously growing catalog from many independent third-party designers, but no authoritative figure is stated on official pages.",
+      "source": "https://store.showit.com/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Supports all free Google Fonts natively plus custom WOFF font uploads to the Media Library.",
+      "source": "https://learn.showit.com/en/articles/362253-add-a-custom-font",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Showit does not auto-generate responsive layouts from one design; instead it gives independently editable desktop and mobile canvases (two fixed breakpoints, side by side in the editor), which is closer to manual breakpoint control than full arbitrary-breakpoint control or true automatic reflow.",
+      "source": "https://learn.showit.com/en/articles/440180-mobile-vs-desktop-design",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom CSS can be added via a <style> tag inside an Embed Code box (canvas-specific) or in Site Settings > Custom Head HTML (site-wide). Available on all plans, not plan-gated.",
+      "source": "https://learn.showit.com/en/articles/10446770-how-to-add-css-code-advanced",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Supports both Inline JavaScript and Page Loaded JavaScript via the Embed Code widget and Custom Head HTML/Global Custom Code in Site Settings, on all plans.",
+      "source": "https://learn.showit.com/en/articles/3723305-javascript-options-in-showit",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": null,
+      "note": "Could not confirm a dedicated native animation/interaction panel (e.g., scroll-triggered or hover-state animation tools) from official documentation; some interactivity is achievable via custom code embeds rather than a built-in animation UI. Marking unverified rather than guessing.",
+      "source": "https://learn.showit.com/en/collections/3463804-third-party-embeds",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Design Settings includes a site-wide Fonts panel and other global design settings that apply across the site, functioning as basic global styles.",
+      "source": "https://learn.showit.com/en/articles/2190630-fonts",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "The freeform, grid-free canvas allows overlapping elements, off-grid placement, and pixel-level positioning that most section- or block-based builders do not permit, making Showit one of the most visually unconstrained hosted builders on the market.",
+      "verified": "2026-07-08"
+    },
+
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "The Showit site/canvas cannot be self-hosted; it only runs on Showit's own hosting. The bundled WordPress blog is likewise hosted by Showit on Advanced Blog plans, not self-hostable separately from the Showit account.",
+      "source": "https://learn.showit.com/en/articles/1987958-showit-wordpress",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Site assets/images are served through Showit's hosting infrastructure with automatic optimization for main-site pages.",
+      "source": "https://learn.showit.com/en/articles/1982410-optimizing-your-images-to-improve-loading-speed",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "HTTPS/SSL is included on all plans, listed as a standard feature on the entry Showit plan.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or percentage guarantee found on official pricing, terms of service, or help center pages.",
+      "source": "https://showit.com/terms-of-service/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Entry Showit plan: 20 GB media storage, no stated bandwidth cap. Basic Starter Blog: 20 GB blog storage, up to 10K monthly blog visits. Advanced Blog: 20 GB blog storage, up to 25K monthly blog visits. Advanced Blog 100K/200K tiers: 30 GB blog storage, up to 100K or 200K monthly blog visits respectively.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Showit designs/templates are explicitly stated as exclusive to Showit hosting and not exportable for use on a different web host; only limited WordPress XML export (posts/pages text, not a full site or media export) is available for the blog side.",
+      "source": "https://learn.showit.com/en/articles/4785318-export-wordpress",
+      "verified": "2026-07-08"
+    },
+
+    "performance.cwv_pass_rate": {
+      "value": 73.5,
+      "note": "HTTP Archive CWV Technology Report for technology=Showit, geo=ALL, rank=ALL, latest month 2026-05-01. Combined (desktop+mobile) origins passing all Core Web Vitals: 2,391 of 3,251 tested = 73.5%. Split: desktop 80.6% (1,258/1,561 origins), mobile 67.0% (1,133/1,690 origins).",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Showit&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Main site: Showit's servers automatically optimize and resize images used on website pages on upload, no special compression tools needed. Blog (WordPress, paid tier only): NOT automatic by default; Showit's own docs state the blog stores the original uploaded image size and instructs owners to manually batch-resize/compress before upload (target ~2400px, ~70% quality), or install the Smush plugin on the Advanced Blog tier for automatic compression. Reported as 'automatic' since it holds unconditionally for every site's primary pages regardless of plan and the blog is an optional paid add-on, but this is a real hybrid gap worth flagging.",
+      "source": "https://learn.showit.com/en/articles/1982410-optimizing-your-images-to-improve-loading-speed",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Main site canvas images are automatically optimized and resized by Showit's servers, which auto-generate viewer-device-appropriate versions on upload. No explicit confirmation of WebP/AVIF format conversion or LQIP/blur-up placeholders was found in official docs; this applies to the main site only, not blog images (see performance.image_optimization).",
+      "source": "https://learn.showit.com/en/articles/1982410-optimizing-your-images-to-improve-loading-speed",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Could not confirm from official Showit documentation whether lazy loading is automatic/native for site canvas images. Showit's own CWV data (see performance.cwv_pass_rate) shows a relatively low mobile pass rate, which is circumstantial but not a direct confirmation either way.",
+      "source": "https://learn.showit.com/en/articles/1982410-optimizing-your-images-to-improve-loading-speed",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No site-owner-facing cache control settings (e.g., cache purge, TTL configuration) found documented in the Showit help center; caching appears to be entirely platform-managed.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO Title and Description fields are natively editable in Showit; the blog additionally gets Yoast SEO pre-installed for meta control on WordPress.",
+      "source": "https://learn.showit.com/en/articles/825678-seo-tools",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Page slugs are editable; the URL redirect feature explicitly works off editable page slugs.",
+      "source": "https://learn.showit.com/en/articles/659353-url-redirects-in-showit",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Redirect destinations with nested paths require the full URL rather than a relative slug; a live page with the same name as a configured redirect will take precedence over the redirect. No documented constraint on nesting depth for regular pages.",
+      "source": "https://learn.showit.com/en/articles/659353-url-redirects-in-showit",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native, built-in 301 redirect tool in Site Settings on all plans, no plugin or add-on required for the main site. The WordPress blog separately supports the Redirection plugin.",
+      "source": "https://learn.showit.com/en/articles/659353-url-redirects-in-showit",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Canonical URLs are automatically generated, with a site-wide www/non-www enforcement setting in Site Settings.",
+      "source": "https://learn.showit.com/en/articles/659353-url-redirects-in-showit",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": null,
+      "note": "Showit automatically generates a robots.txt file for each site, but official documentation of site-owner editing controls for its contents was not found; treating editability as unverified rather than assuming.",
+      "source": "https://learn.showit.com/en/articles/6953593-indexing-help",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Showit automatically generates a sitemap for the main site (siteinfo.xml); the WordPress blog on Advanced/Basic Blog plans generates its own separate WordPress sitemap (sitemap_index.xml or wp-sitemap.xml), both needing separate submission to Search Console.",
+      "source": "https://learn.showit.com/en/articles/488906-optimize-with-a-sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": null,
+      "note": "No official Showit documentation found confirming automatic schema.org/JSON-LD structured data generation for the main site canvas. The WordPress blog can get structured data via Yoast SEO (pre-installed on blog plans), but that is manual/plugin-driven on the blog side, not a native main-site feature. Marking unverified rather than assuming none exists.",
+      "source": "https://learn.showit.com/en/articles/825678-seo-tools",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Showit supports setting an HTML language attribute (lang tag) site-wide or per-page in Advanced Settings, which is a manual, one-locale-at-a-time control rather than a native multi-locale hreflang system.",
+      "source": "https://learn.showit.com/en/articles/4157281-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Per-page \"Share Image\" (Open Graph image) plus SEO title/description are natively editable per page.",
+      "source": "https://learn.showit.com/en/articles/825678-seo-tools",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": null,
+      "note": "Could not confirm a native per-page noindex toggle on the main Showit site canvas from official documentation (the indexing help article addresses getting pages indexed, not excluding them). WordPress blog posts can be noindexed via Yoast. Marking unverified for the main site rather than assuming.",
+      "source": "https://learn.showit.com/en/articles/6953593-indexing-help",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Images support an SEO Title and Description that are used as the image's title and alt tags.",
+      "source": "https://learn.showit.com/en/articles/825678-seo-tools",
+      "verified": "2026-07-08"
+    },
+
+    "content.blog_native": {
+      "value": true,
+      "note": "Not native to the canvas itself: blogging is a bundled, separate managed WordPress install available only on Basic Starter Blog and Advanced Blog tiers (not on the base Showit plan). Once provisioned it is a full, real WordPress blog (not a stripped-down clone), so it inherits WordPress's native blogging feature set.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "plugin",
+      "note": "Custom post types are achievable on the Advanced Blog tier via WordPress plugins (custom plugin support is an Advanced Blog exclusive; Basic Starter Blog only allows pre-installed plugins). Not available at all without a blog subscription.",
+      "source": "https://kdesign.co/blog/wordpress-custom-post-types-with-showit/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Standard WordPress categories and tags are available on the bundled blog (Basic Starter Blog and up), including category templates and category-linking support.",
+      "source": "https://learn.showit.com/en/articles/675369-create-a-blog-category-template",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Standard WordPress post scheduling is available on the bundled blog (Blog tiers only); not applicable to the base Showit-only plan, which has no blog.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "WordPress's native post revision history applies to the bundled blog (Blog tiers only). The main site canvas itself has no equivalent revision/rollback system, only a same-session undo (see editor.undo_revision_history).",
+      "source": "https://learn.showit.com/en/articles/741606-undo-button",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Advanced Blog supports unlimited WordPress users with role-based access (Administrator, Editor, etc.) for blog contributors; Basic Starter Blog is limited to 1 WordPress user, so multi-author is effectively an Advanced-Blog-tier capability.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Standard WordPress RSS feed functionality applies to the bundled blog (Blog tiers only).",
+      "source": "https://learn.showit.com/en/articles/1987958-showit-wordpress",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "none",
+      "note": "No public content API for the Showit site canvas itself was found in official documentation. The bundled WordPress blog does carry WordPress's own native REST API by virtue of being real WordPress, but that is a WordPress capability riding along, not a Showit-provided API for the site as a whole.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+
+    "ecommerce.native": {
+      "value": "app-addon",
+      "note": "Not a native Showit ecommerce system. Selling is done via WooCommerce running on the bundled WordPress blog, officially supported but requiring an Advanced Blog subscription; Showit's own docs also note some ecommerce features (e.g., product reviews) need further third-party plugins.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No product-count limit documented; WooCommerce on Advanced Blog can sell unlimited products, gated only by the 20-30 GB blog storage allowance depending on tier.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None from Showit itself; standard third-party payment-gateway processing fees apply (e.g., Stripe/WooCommerce Payments-style rates), since ecommerce runs through WooCommerce rather than a Showit-native checkout.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Whatever gateways WooCommerce supports (e.g., Stripe, PayPal, WooCommerce Payments) since checkout runs on WooCommerce, not a Showit-native payment system.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Digital products are sellable through WooCommerce (which natively supports downloadable/virtual products) on the Advanced Blog tier.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring/subscription selling is possible via WooCommerce Subscriptions or similar plugins on Advanced Blog, not a native Showit or default WooCommerce feature.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "Multi-currency selling would require a WooCommerce currency plugin; not a native Showit or default WooCommerce capability.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No native point-of-sale system; Showit is a web builder, and any POS capability would have to come from a third-party WooCommerce POS plugin/integration, unverified as officially supported.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Abandoned cart recovery is a WooCommerce plugin capability, not native to Showit.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Handled entirely through WooCommerce's own shipping and tax settings/plugins on the Advanced Blog tier; Showit itself provides no native shipping or tax calculation tools.",
+      "source": "https://learn.showit.com/en/articles/488879-is-woocommerce-supported",
+      "verified": "2026-07-08"
+    },
+
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Main site canvas content/design is explicitly not exportable (Showit designs are exclusive to Showit hosting). Blog content can be partially exported via WordPress's default XML Export Tool (posts/pages text only, no media) on Basic Blog, or via third-party backup plugins (UpdraftPlus, BlogVault, etc.) for a fuller backup on Advanced Blog.",
+      "source": "https://learn.showit.com/en/articles/4785318-export-wordpress",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "WordPress XML export (blog posts/pages metadata only, no media) on Basic Blog; third-party plugin backups (UpdraftPlus, BlogVault, BackWPup, Duplicator) available on Advanced Blog; media can be requested from support as a ZIP. No export format exists for the main site canvas/design itself.",
+      "source": "https://learn.showit.com/en/articles/4785318-export-wordpress",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Showit's own help documentation states designs and templates \"are exclusive to Showit hosting and are not offered to be exported or used with a different web host.\" The site design cannot be taken elsewhere.",
+      "source": "https://learn.showit.com/en/articles/4785318-export-wordpress",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are connected via standard DNS pointing rather than sold/locked by Showit, so the domain itself remains portable to any registrar.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The site cannot run off-platform; hosting is exclusively Showit's (see hosting.self_host_option and hosting.static_export).",
+      "source": "https://learn.showit.com/en/articles/1987958-showit-wordpress",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "No public API providing full content access to the main site canvas was found. The bundled WordPress blog inherits WordPress's own REST API, but that covers blog content only, not the site as a whole, and is a WordPress feature rather than a Showit-provided guarantee.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "The core product, the visual site design itself, is explicitly non-exportable and tied permanently to Showit hosting per their own documentation. Migrating off Showit means rebuilding the site from scratch elsewhere; only the WordPress blog content has any real portability, and even that is a partial export (text without media on the cheaper tier).",
+      "verified": "2026-07-08"
+    },
+
+    "extensibility.app_marketplace_size": {
+      "value": "No native app marketplace/app store for the Showit site canvas itself. Instead, extensibility comes from custom code embeds (HTML/CSS/JS), third-party embeddable widgets (e.g., Powr.io for forms/chat), and, on Blog tiers, the full WordPress plugin ecosystem (tens of thousands of plugins) for the blog. Basic Starter Blog restricts blog plugins to a pre-installed set only; Advanced Blog allows any custom plugin.",
+      "source": "https://learn.showit.com/en/articles/4957788-powr-io-integrations-for-your-site",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": false,
+      "note": "No public developer API for the Showit site/canvas platform was found in official documentation. (The bundled WordPress blog carries WordPress's own REST API as a side effect of being real WordPress, not a Showit-provided developer API.)",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native Showit webhook system found in official documentation; any webhook-style automation would run through embedded third-party form tools (e.g., Powr.io) rather than a Showit-provided feature.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "HTML/CSS/JS embeds (Embed Code widget, Custom Head HTML, Global Custom Code) are available on all plans, not gated to higher tiers.",
+      "source": "https://learn.showit.com/en/articles/615194-how-to-embed-html-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": null,
+      "note": "Showit's own site-building engine/stack is not publicly documented (proprietary, closed-source). The bundled blog runs standard WordPress/PHP.",
+      "source": "https://showit.com/about/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI or developer tooling for the Showit platform found in official documentation.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Zapier connectivity is available indirectly, primarily through third-party embedded form tools like Powr.io rather than a native Showit-to-Zapier integration.",
+      "source": "https://learn.showit.com/en/articles/4957788-powr-io-integrations-for-your-site",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Native/first-party: WordPress (bundled managed blog on paid Blog tiers), Yoast SEO (pre-installed on the blog), WooCommerce (officially supported on Advanced Blog, though flagged as beta/limited support by Showit itself). Most other third-party tools (Mailchimp, chat widgets, schedulers, Zapier-connected forms) are added via code/HTML embeds or the Powr.io widget suite rather than deep native integrations.",
+      "source": "https://learn.showit.com/en/articles/2537668-mailchimp-showit",
+      "verified": "2026-07-08"
+    },
+
+    "ai.site_generation": {
+      "value": false,
+      "note": "No AI site-generation feature found in official Showit product or help documentation. Showit's \"AI\" content (blog posts, marketing pages) is educational material about using AI in a creative business, not a built-in product feature.",
+      "source": "https://showit.com/blogging-seo/how-to-use-ai-to-grow-your-blog/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No native AI writing assistant found in the Showit editor or WordPress blog admin per official documentation.",
+      "source": "https://showit.com/blogging-seo/how-to-use-ai-to-grow-your-blog/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing tools found in official Showit documentation.",
+      "source": "https://showit.com/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No native AI-powered SEO assistant found in official documentation. The Yoast SEO plugin pre-installed on the blog offers its own (non-AI, rules-based) SEO checklist, and Showit publishes extensive AI-SEO strategy content, but neither constitutes a built-in AI SEO assistant.",
+      "source": "https://learn.showit.com/en/articles/3082371-showit-blog-seo",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Showit has no built-in AI site-generation, copywriting, image, or SEO-assistant tooling as of this review. Showit's AI-related content is entirely educational (blog posts advising creatives on using general-purpose AI tools like ChatGPT for research/outlining, and on optimizing content for AI search/AEO), not a product capability.",
+      "source": "https://showit.com/website-tips/how-to-make-your-showit-site-searchable-for-ai-in-2026/",
+      "verified": "2026-07-08"
+    },
+
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "Site-level \"Contributor Access\" lets an owner invite a designer/collaborator to edit the site under their own separate Showit login, without sharing credentials or exposing billing/account info, but this is a single contributor role rather than granular permission levels. On the WordPress blog side (Blog tiers), standard WordPress roles (Administrator, Editor, etc.) apply, which is more granular but scoped only to the blog.",
+      "source": "https://learn.showit.com/en/articles/5899098-contributor-access",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No documentation found describing true simultaneous multi-user editing of the same site canvas in real time; collaboration is via sequential contributor access rather than concurrent (e.g., Figma-style) co-editing.",
+      "source": "https://learn.showit.com/en/articles/5899098-contributor-access",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native editorial approval/review workflow found for the site canvas. The WordPress blog inherits WordPress's own basic role-based publishing controls (e.g., an Editor role can control what a Contributor role publishes), but that is a WordPress capability on Blog tiers, not a dedicated Showit approval workflow.",
+      "source": "https://learn.showit.com/en/articles/5899098-contributor-access",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Showit's editor has a Preview mode to view unpublished changes before they go live, but no documented separate staging environment/URL distinct from preview.",
+      "source": "https://learn.showit.com/en/articles/422931-not-seeing-changes-in-preview-or-after-publishing-your-site",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature found in official Showit documentation.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No site-level audit log (who changed what, when) found in official Showit documentation.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+
+    "support.channels": {
+      "value": "Email support (help@showit.com) and an extensive self-serve help center (learn.showit.com); no live chat or phone support found documented on official pages.",
+      "source": "https://learn.showit.com/en/articles/615304-contact-the-showit-support-team",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No 24/7 support commitment found in official documentation; support is via email with standard business-hours-style handling implied, not an around-the-clock guarantee.",
+      "source": "https://learn.showit.com/en/articles/615304-contact-the-showit-support-team",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "The Showit Help Center (learn.showit.com) is unusually deep for a niche platform: hundreds of granular, well-organized articles covering the editor, mobile design, SEO, redirects, WordPress/WooCommerce integration, fonts, and troubleshooting, which is a meaningfully bigger and more specific documentation footprint than most page-builder competitors of similar size.",
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "No official member count published. Showit supports a large network of independent Showit web designers and template sellers (its Design Market/Design Partner ecosystem) plus an annual conference (Showit Spark/United), indicating an active but not officially quantified community.",
+      "source": "https://spark.showit.com/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": null,
+      "note": "No SOC 2, ISO 27001, or other security certification found published on Showit's official site, terms of service, or help center.",
+      "source": "https://showit.com/terms-of-service/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "Backup depth is tier-dependent and blog-only: Basic Starter Blog gets daily automated backups (30-day retention) but with no documented one-click restore; Advanced Blog gets more frequent design backups (every 10 minutes, 7-day retention) plus support for third-party WordPress backup plugins. The base (blog-less) Showit plan has no documented backup feature at all for the main site canvas.",
+      "source": "https://showit.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No native accessibility-checking or remediation tooling (e.g., automated alt-text audits, contrast checkers, ADA widgets) found documented as a built-in Showit feature.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "Showit lets you set a language tag (site-wide or per page) and relies on Google's browser-level auto-translate suggestion for visitors, plus a third-party \"Website Translator\" widget for actual multi-language content display. There is no native multi-locale content-management system (e.g., separate translated page trees) built into Showit itself.",
+      "source": "https://learn.showit.com/en/articles/4157281-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native translation management workflow (e.g., side-by-side translated content editing) found; multilingual setups rely on manually duplicating pages/content per language or a third-party translator widget.",
+      "source": "https://learn.showit.com/en/articles/4157281-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No native per-locale URL structure or hreflang generation found; the language tag setting is manual and per-page/site-wide rather than a structured multi-locale SEO system (see seo.hreflang).",
+      "source": "https://learn.showit.com/en/articles/4157281-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "No official documentation found confirming or denying native right-to-left language layout support.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "No dedicated analytics dashboard exists inside Showit itself; Site Settings > Integrations only offers connectors to third-party tools (Google Analytics, Google Tag Manager, Meta Pixel, BDOW). Users must set up an external Google Analytics account and paste in a Measurement ID; Showit displays no traffic data natively.",
+      "source": "https://learn.showit.com/en/articles/446201-set-up-google-analytics-on-your-site",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Showit has no built-in analytics of its own, so there is no first-party/cookieless tracking by default; any analytics requires connecting third-party, cookie-based tools like Google Analytics. Showit's EU Cookie Law help article confirms cookie consent is a site-owner responsibility, consistent with no default privacy-first tracking.",
+      "source": "https://learn.showit.com/en/articles/1235058-eu-cookie-law",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No native session replay found in official docs, and no dedicated integration guide for Hotjar or similar tools exists on learn.showit.com despite targeted searches. Third-party embedding is technically possible via custom code/head embed, but Showit does not document or endorse a specific session-replay integration.",
+      "source": "https://learn.showit.com/en/articles/615194-how-to-embed-html-code",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No official Showit documentation for heatmap tools, native or as a named integration, was found despite targeted searches of the help center.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Main site: automatic canonical URLs, auto-generated sitemap at /siteinfo.xml, automatic H1-H6 heading structure tied to font styles, and editable image alt/title tags are all solid on-page fundamentals. However, no confirmed native schema/structured data support (Showit's own AI-searchability guidance tells users to 'add structured data where it fits,' implying manual/custom-code implementation, not a built-in generator), and robots.txt editability is unconfirmed. Blog (paid tier only): real WordPress with free Yoast SEO available, genuinely strong for AEO, but opt-in and paid on top of the base plan. Weighing the whole platform: strong on-page fundamentals plus an optional strong upgrade path, but no native schema on the primary canvas nets to partial rather than strong.",
+      "source": "https://learn.showit.com/en/articles/825678-seo-tools",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "Showit does not natively support hosting or generating an llms.txt file; official guidance is to host the file externally (e.g., GitHub, Google Drive, Dropbox) and link/redirect to it from the Showit site, a workaround rather than native support. No dedicated learn.showit.com article on llms.txt was found via site-restricted search.",
+      "source": "https://learn.showit.com/en/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "A dedicated official article confirms Showit does not block GPTBot from scanning publicly available content on a live site, showing Showit has a documented default crawler-access posture, but the article does not mention robots.txt editability or address ClaudeBot/PerplexityBot/Google-Extended/CCBot individually, and no robots.txt-editing help article exists anywhere on learn.showit.com. More than no control (a documented default stance exists), but short of granular per-bot controls.",
+      "source": "https://learn.showit.com/en/articles/11772330-chatgpt-can-t-read-my-website",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No evidence of an official Showit MCP server for AI agents was found on showit.com or learn.showit.com.",
+      "source": "https://showit.com/",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "All Showit templates ship with a pre-made, built-in contact form on the main site canvas (two canvas views: input fields plus thank-you confirmation), supporting required-field validation, reply-to email, subject line customization, and SMS notification setup, available on all plans, not gated. Native forms are positioned for basic communications only (no dropdowns/checkboxes/file uploads); Showit itself recommends Powr.io, BDOW!, Google Forms, or JotForm embeds for advanced form needs.",
+      "source": "https://learn.showit.com/en/articles/358142-contact-form",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "app",
+      "note": "No native membership/gating exists on the main Showit canvas; password protection is explicitly NOT available for standard Showit pages (only for WordPress blog posts/pages). Showit's own docs point to MemberSpace, a named third-party paid service requiring its own Stripe connection and applied page-by-page, for real membership functionality on the main site.",
+      "source": "https://learn.showit.com/en/articles/6004260-creating-password-protected-pages-with-memberspace",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "hybrid",
+      "note": "Main site is fully managed SaaS with zero owner update burden (proprietary closed engine). Blog is a fully managed WordPress setup where Showit's team handles backend health, and Basic Blog plugin updates happen automatically; however, Advanced Blog explicitly allows custom plugin installation from the full WordPress directory, and no official documentation confirms Showit auto-updates owner-installed custom plugins/themes on that tier, a classic WordPress plugin-update burden Showit doesn't explicitly claim to cover.",
+      "source": "https://learn.showit.com/en/articles/1987958-showit-wordpress",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Within one account/subscription, unlimited '+Sites' (subdomains of the primary domain) are allowed, but running a separate full website on a separate domain requires a new account with its own separate subscription per site (a 50% first-year discount is available for a second account under matching conditions). True multi-domain operation requires paying for and managing multiple separate subscriptions rather than one bundled plan.",
+      "source": "https://learn.showit.com/en/articles/807841-create-multiple-sites",
+      "verified": "2026-07-09"
+    }
+  }
+}

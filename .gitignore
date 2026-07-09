@@ -1,0 +1,5 @@
+# Generated render artifacts live in the main site build, not here.
+generated/
+__pycache__/
+*.pyc
+.DS_Store

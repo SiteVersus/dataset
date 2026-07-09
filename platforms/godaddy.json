@@ -1,0 +1,724 @@
+{
+  "slug": "godaddy",
+  "name": "GoDaddy Website Builder",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "GoDaddy Inc.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2015,
+      "note": "Current product line traces to GoDaddy \"GoCentral\" (launched 2015), renamed Websites + Marketing in 2019 and now powered by GoDaddy Airo AI (2024-2026). GoDaddy itself was founded 1997; this date is for the current website-builder product, not the company.",
+      "source": "https://www.godaddy.com/help/godaddy-website-builder-faq-6541",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Small business getting online fast",
+        "DIY single-vendor online store",
+        "Service businesses needing online appointments",
+        "Simple portfolio or brochure sites",
+        "Non-technical users who want AI to generate a starter site"
+      ],
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.godaddy.com/websites/website-builder/plans-and-pricing",
+      "note": "Canonical pricing URL; verified via Wayback Machine snapshot (2026-07-05) since live page blocks automated fetching from this research environment.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Permanent free tier exists after the 7-day premium trial ends; site keeps a temporary godaddysites.com subdomain.",
+      "source": "https://www.godaddy.com/help/whats-included-in-my-free-websites-marketing-plan-41840",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No custom domain (uses a temporary www.yoursite.godaddysites.com address), GoDaddy banner ad shown, limited support, site may be deactivated after a year of inactivity, premium features locked.",
+      "source": "https://www.godaddy.com/help/whats-included-in-my-free-websites-marketing-plan-41840",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "7-day free trial of premium features (Basic/Premium/Commerce), no credit card required to start; downgrades to the free plan if not upgraded.",
+      "source": "https://www.godaddy.com/help/whats-included-in-my-free-websites-marketing-plan-41840",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 9.99,
+      "note": "Basic plan, \"As Low As\" annual-term price; site states 41-54% savings vs. paying monthly (sources disagree on exact %, both from GoDaddy's own pages same week). Monthly-billed price is higher; GoDaddy does not display it plainly on the tier cards, framed instead as \"/mo when you renew.\"",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 14.99,
+      "note": "Premium tier, marked \"Recommended\" on the pricing page, annual-term monthly equivalent.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 20.99,
+      "note": "Commerce plan, annual-term monthly equivalent; includes 0% platform transaction fee plus standard card processing.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Basic (cheapest paid plan, $9.99/mo annual)",
+      "note": "GoDaddy banner ad is removed on any paid tier; free plan always shows it.",
+      "source": "https://www.godaddy.com/help/whats-included-in-my-free-websites-marketing-plan-41840",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Tier cards are framed as \"As Low As $X.XX/mo\" with a separate, unstated \"/mo when you renew\" price; GoDaddy does not publish exact renewal figures on the plan cards.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "Could not verify an exact refund-window day count from an official GoDaddy Websites + Marketing page in this session; GoDaddy's general refund policy varies by product and is stated in its terms of service rather than the builder pricing page.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Core plans include hosting, SSL, and a free domain for year one bundled with an annual plan; Airo Plus AI upsell is a separate line item ($4.99/mo, or $59.88 first year / $95.88 renewal). Marketplace selling (Amazon/eBay/Etsy) and higher email-send volumes are plan-gated, pushing store owners toward Commerce. Standard card-processing fee (2.7% + 30 cents) applies on top of the 0% platform fee for Commerce.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Users add pre-built \"sections\" (hero, gallery, contact, etc.) to pages and choose from multiple layouts per section; not a freeform canvas.",
+      "source": "https://www.godaddy.com/help/edit-content-in-a-section-or-section-group-20103",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Sections can be dragged to reorder on the page; this is section-reordering, not freeform element placement.",
+      "source": "https://www.godaddy.com/help/change-section-layouts-20109",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text and content are edited directly within sections in the live preview panel.",
+      "source": "https://www.godaddy.com/help/edit-content-in-a-section-or-section-group-20103",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "\"Site History\" stores automatic backups on major changes (theme change, publish, section deletion) plus manual backups; any can be restored, overwriting later changes.",
+      "source": "https://www.godaddy.com/help/back-up-my-website-32228",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Changes save automatically to the working draft as you edit; publishing to the live site is a separate, manual step.",
+      "source": "https://www.godaddy.com/help/publish-my-website-20115",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Free GoDaddy app (iOS/Android, merged with GoDaddy Studio Feb 2026) edits text, images, and layouts and publishes changes live from a phone.",
+      "source": "https://www.godaddy.com/apps/godaddy-app",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": true,
+      "note": "\"Try a new look\" changes theme/template (layout, fonts, colors) while preserving existing page content.",
+      "source": "https://www.godaddy.com/help/change-my-websites-theme-or-template-32397",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: guided section-based editor plus AI (Airo) site generation targets non-technical DIY users; trade-off is limited layout freedom.",
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "GoDaddy's own marketing copy says \"100s of templates\" without an exact count; third-party estimates (200, 22 \"themes\") conflict and are not usable as a citable official figure.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": null,
+      "note": "Could not confirm custom font upload (vs. selecting from a preset font library) from an official GoDaddy source in this session.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Templates and sections are mobile-responsive by default; no evidence of manual breakpoint editing controls.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom CSS can be added via the HTML/custom-code widget; it is embedded per-section (inside an iframe), not as a global stylesheet, and no plan-gating was found in GoDaddy's documentation.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Same custom-code widget supports JavaScript, embedded per-section via iframe; no plan-gating documented.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": null,
+      "note": "Could not confirm native animation/interaction tooling (beyond section layout choices) from an official source in this session.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Themes apply site-wide color palettes and fonts; \"brand kit\"-style global styling is set at the theme level.",
+      "source": "https://www.godaddy.com/help/customize-my-websites-theme-42673",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial judgment: section/layout picker model constrains layout to GoDaddy-authored templates and section variants; no freeform canvas or element-level positioning.",
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Websites + Marketing is a closed hosted platform; no export-and-self-host path (see ownership.hosting_portable).",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": null,
+      "note": "GoDaddy does not document CDN inclusion for Website Builder in official help content; needs hands-on verification.",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA percentage found for Websites + Marketing specifically.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not sold as separate bandwidth/storage line items on Websites + Marketing plan cards; limits instead show up as feature caps (email sends/month, product counts, marketplace order counts) that scale by tier.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No static-export or take-the-site-elsewhere feature found; see ownership.content_export.",
+      "source": "https://www.godaddy.com/help/back-up-my-website-32228",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "GoDaddy's own CMS-update help article states plainly, for Websites + Marketing: \"We take care of updating this for you,\" contrasted against self-managed cPanel/WordPress hosting where the owner must apply updates. Consistent with a fully hosted, closed SaaS builder with no server or software access.",
+      "source": "https://www.godaddy.com/help/update-my-content-management-system-cms-40161",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 81.1,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 81.1% of 27,985 origins with good CWV (desktop 79.4%, mobile 81.7%). Report technology name: 'GoDaddy Website Builder'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=GoDaddy%20Website%20Builder&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Google web.dev case study produced with GoDaddy engineering describes platform-side image optimization on Website Builder (Websites + Marketing) sites: images are clamped and scaled per breakpoint, rescaled for pixel density, and further quality-scaled dynamically based on connection speed via GoDaddy's asset API. GoDaddy's own help docs do not document this directly.",
+      "source": "https://web.dev/godaddy/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Same web.dev/GoDaddy case study describes automatic breakpoint- and pixel-density-based image scaling plus network-aware quality adjustment served through GoDaddy's asset API, functioning like automatic responsive image delivery. The case study does not explicitly confirm srcset/sizes markup, WebP/AVIF format conversion, or LQIP blur-up placeholders by name, so the underlying markup mechanism is not fully documented; scored on the demonstrated automatic, per-device image adaptation.",
+      "source": "https://web.dev/godaddy/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Not explicitly confirmed as a documented, user-facing feature in official GoDaddy sources checked this session.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No site-owner-facing cache control settings found; caching/performance is platform-managed, consistent with a fully hosted builder.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Websites + Marketing dashboard shows a \"Here's how you're performing\" panel with site visitors, orders, sales, social views, and bookings over the past 30 days or 12 months, plus a cumulative Performance Score benchmarked against similar businesses. This is a native business-performance dashboard rather than a granular web-analytics tool (no documented breakdown by traffic source, landing page, or device in this panel); site owners can additionally connect Google Analytics for deeper reporting.",
+      "source": "https://www.godaddy.com/help/track-website-traffic-in-websites-marketing-41333",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "No GoDaddy documentation describes the built-in analytics as cookieless or consent-banner-free; official help content for this dashboard makes no privacy-first claims, and GoDaddy's own guidance directs users toward Google Analytics (cookie-based) for deeper tracking, suggesting the native dashboard is standard, not privacy-first, tracking.",
+      "source": "https://www.godaddy.com/help/track-website-traffic-in-websites-marketing-41333",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No native session recording/replay feature found in Websites + Marketing help documentation; GoDaddy's own blog content recommends third-party Hotjar for heatmaps and session recordings, implying no built-in equivalent. Consistent with the absence of a broader app marketplace (see extensibility.app_marketplace_size).",
+      "source": "https://www.godaddy.com/resources/skills/use-heat-maps-to-boost-your-websites-conversion-potential",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No native heatmap tool found; GoDaddy's own blog points site owners to third-party Hotjar rather than a built-in heatmap feature, consistent with the lack of a first-party app marketplace for this kind of add-on.",
+      "source": "https://www.godaddy.com/resources/skills/use-heat-maps-to-boost-your-websites-conversion-potential",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO Settings panel lets owners set page title and meta description.",
+      "source": "https://www.godaddy.com/help/improve-my-websites-seo-20110",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": false,
+      "note": "Evidence from GoDaddy's own SEO guidance and its community forum indicates page (and especially blog post) URLs are auto-generated from the title with no independent slug field; product-page URLs are the documented exception (explicit URL Slug field). Marked not-editable at the general page level with moderate confidence.",
+      "source": "https://www.godaddy.com/help/change-product-links-in-my-online-store-32082",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Page URLs derive from the page title and are not independently editable for standard pages; blog post URLs lock to the post's original title even if the title is later changed. Product URLs have a dedicated, editable URL Slug field.",
+      "source": "https://www.godaddy.com/help/change-product-links-in-my-online-store-32082",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "no",
+      "note": "No page-level 301 redirect tool found for Websites + Marketing; GoDaddy's 301-redirect help articles apply to cPanel hosting and WordPress, not this product.",
+      "source": "https://www.godaddy.com/help/using-301-page-redirects-234",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": null,
+      "note": "No official documentation found confirming manual canonical-tag control for Websites + Marketing pages.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "GoDaddy's Search Engine Visibility FAQ explains robots.txt conceptually but does not document a way for Websites + Marketing users to edit it directly; per-page noindex is handled via a page-level toggle instead.",
+      "source": "https://www.godaddy.com/help/search-engine-visibility-faq-6541",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Sitemap auto-generates at yourdomain.com/sitemap.xml after publishing; no manual configuration surface documented.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "none",
+      "note": "No built-in schema.org/JSON-LD markup tool found; GoDaddy's own resource content acknowledges there's no simple built-in way to add schema markup on Website Builder, leaving only the general custom-code widget as a manual workaround.",
+      "source": "https://www.godaddy.com/resources/news/structured-data-the-who-what-and-why-of-using-schema",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "no",
+      "note": "No multilingual/hreflang feature found for Websites + Marketing; see i18n.multilingual.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Per-page SEO/social settings include Open Graph-style preview image and description, part of the SEO Settings panel.",
+      "source": "https://www.godaddy.com/help/improve-my-websites-seo-20110",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "\"Hide from search engines\" per-page setting adds a noindex meta robots tag to that page only.",
+      "source": "https://www.godaddy.com/help/search-engine-visibility-faq-6541",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Image alt text fields are standard in the section media editor across GoDaddy website builder documentation.",
+      "source": "https://www.godaddy.com/help/improve-my-websites-seo-20110",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native blog section with posts, categories, and multiple blogs on one site via category filtering.",
+      "source": "https://www.godaddy.com/help/add-a-blog-to-my-website-27368",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "Content model is fixed (Pages, Blog posts, Products, Appointments/Events); no custom content type or collection builder found.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog categories and product categories both exist as documented features.",
+      "source": "https://www.godaddy.com/help/create-or-change-blog-categories-28004",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Social media posts can be scheduled in advance via the GoDaddy app/Studio; blog post scheduling is part of the standard blog workflow.",
+      "source": "https://www.godaddy.com/apps/godaddy-app",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Site History provides backup/restore, which functions as a whole-site rollback rather than granular per-content revision history.",
+      "source": "https://www.godaddy.com/help/back-up-my-website-32228",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Team members can be invited with Employee/Manager/Admin or custom roles that include content-editing and publishing permissions.",
+      "source": "https://www.godaddy.com/help/create-new-team-member-roles-for-my-websites-marketing-or-conversations-account-42653",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Built-in Contact Us section lets owners drag-reorder fields, add custom fields with a chosen input type, accept file attachments (10 MB per file, 15 MB total), add an email opt-in checkbox, and route submissions to a designated inbox address or GoDaddy Conversations. It is a standard section type in the editor; no plan-gating (free vs. paid tier) is documented in GoDaddy's official help content.",
+      "source": "https://www.godaddy.com/help/customize-my-contact-us-section-20113",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "\"Private web pages\" plus a Member Accounts system let owners restrict specific pages to invited or self-registered members, who create an account via an emailed activation link. This is native gated content, closer to selective private-page access than a full membership platform (no tiers, no paid membership billing, no content-drip documented).",
+      "source": "https://www.godaddy.com/help/manage-private-website-pages-27847",
+      "verified": "2026-07-09"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "The blog feature can display posts pulled in from an external blog's RSS feed, but no native outbound RSS feed for the site's own blog was found in official documentation.",
+      "source": "https://www.godaddy.com/help/add-a-blog-to-my-website-27368",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "none",
+      "note": "GoDaddy's official developer portal lists only these APIs: abuse, aftermarket, agreements, ans, auctions, certificates, countries, domains, orders, Node.js hosting, parking, shoppers, subscriptions; no Websites + Marketing content/page API exists.",
+      "source": "https://developer.godaddy.com/doc",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Online Store / Commerce plan is a built-in part of the same product, not a bolt-on app.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Commerce plan: sell unlimited products/services per GoDaddy's product page copy; up to 3 product options and 100 variants per product per GoDaddy help documentation. Marketplace order volume (Amazon/eBay/Etsy) is plan-gated.",
+      "source": "https://www.godaddy.com/help/working-with-option-and-choice-limits-20147",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "0% GoDaddy platform transaction fee on the Commerce plan; standard payment-processing fee of 2.7% + 30 cents per card transaction still applies.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "GoDaddy Payments (native), PayPal, Stripe, and Square are documented as supported ways to accept payments on a GoDaddy website.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": null,
+      "note": "Could not confirm digital/downloadable product sales as a documented Websites + Marketing Online Store feature in this session (distinct from \"free digital content creator\" marketing tool, which is unrelated).",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Recurring/subscription billing is supported for products, with daily-through-annual billing cycles; requires connecting Stripe as the payment method.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Store currency is set once (tied to country/region in Settings); this is single-currency selling, not simultaneous multi-currency checkout. (A separate \"multi-currency pricing\" toggle exists only for GoDaddy's unrelated domain-Reseller storefront product.)",
+      "source": "https://www.godaddy.com/help/change-my-premium-online-store-currency-32172",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "GoDaddy POS hardware/software integrates with the Online Store via GoDaddy Payments, syncing inventory across in-person and online sales in a shared Commerce Hub.",
+      "source": "https://www.godaddy.com/payments/point-of-sale",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Abandoned cart recovery emails can be enabled with a configurable delay; no plan restriction documented.",
+      "source": "https://www.godaddy.com/help/enable-abandoned-cart-recovery-for-my-online-store-32100",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Automatic sales tax calculation (US only per GoDaddy's own product copy), custom shipping and tax rate configuration, discount codes, and buy-online-pickup-in-store support are documented Commerce-tier features.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "The \"backup\" download is a .zip of site sections/text/settings only; it explicitly excludes blogs, marketing emails, products, appointments, and images, so it is not a full content export.",
+      "source": "https://www.godaddy.com/help/view-and-download-my-website-backup-40585",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Compressed .zip containing database tables and files from the backup; not portable HTML/CSS of the live rendered site.",
+      "source": "https://www.godaddy.com/help/view-and-download-my-website-backup-40585",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "No feature found to export the built site's design/theme for use outside GoDaddy's platform.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Standard domain registration; domains can be transferred away per ICANN rules like any registrar, independent of the website builder product.",
+      "source": "https://www.godaddy.com/help/connect-my-websites-marketing-site-to-a-new-domain-40613",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "No self-host or take-the-site-elsewhere path exists; the site only runs on GoDaddy's hosted Websites + Marketing platform.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "No page/content API exists in GoDaddy's official developer API list (abuse, aftermarket, agreements, ans, auctions, certificates, countries, domains, orders, nodejsHosting, parking, shoppers, subscriptions).",
+      "source": "https://developer.godaddy.com/doc",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: partial-only backup (excludes blogs/products/images), no site/design export, no content API, and no self-hosting path together make migrating off GoDaddy Website Builder largely a manual rebuild.",
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": null,
+      "note": "Websites + Marketing does not have a public third-party app marketplace comparable to Wix/Shopify's app stores; GoDaddy's own ecosystem (Payments, POS, Studio, Airo) is first-party, and integrations otherwise rely on embedded third-party widget code. No official marketplace listing/count found.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": false,
+      "note": "GoDaddy's developer API portal covers domains, commerce/orders, subscriptions, certificates, etc., but has no endpoint for Websites + Marketing site/page content.",
+      "source": "https://developer.godaddy.com/doc",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No webhook system found for Websites + Marketing site events in official documentation.",
+      "source": "https://developer.godaddy.com/doc",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "HTML/CSS/JS can be embedded per section via a custom-code widget; no plan-gating documented.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "None; closed, proprietary section/theme system with no exposed developer framework or local dev tooling for building custom templates.",
+      "source": "https://www.godaddy.com/help/add-html-or-custom-code-to-my-site-27252",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": false,
+      "note": "GoDaddy has a Zapier app for \"GoDaddy CRM\" (a separate contacts/conversations product), but no official Zapier or Make integration was found for Websites + Marketing site content itself.",
+      "source": "https://zapier.com/apps/godaddy-crm/integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "First-party GoDaddy ecosystem only: GoDaddy Payments, GoDaddy POS/Commerce Hub, GoDaddy Studio/App (social + design), GoDaddy Conversations (unified inbox), Google Analytics and Search Console connections for reporting. No broad third-party app ecosystem.",
+      "source": "https://web.archive.org/web/20260705145144/https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "GoDaddy Airo generates a full starter site (layout, content, business name/logo suggestions) from a short business description.",
+      "source": "https://www.godaddy.com/resources/news/what-is-godaddy-airo",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI-generated site copy and product descriptions are part of core Airo; deeper AI marketing copy assistance sits behind Airo Plus's Marketing Consultant.",
+      "source": "https://www.godaddy.com/resources/news/godaddy-airo-vs-godaddy-airo-plus",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI image generation (custom stock photos, backgrounds, designs) is an Airo Plus feature, not included in the free core Airo tier.",
+      "source": "https://www.godaddy.com/help/whats-included-with-godaddy-airo-plus-42617",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "Core Website Builder includes an \"SEO Wizard\" with keyword/description suggestions; deeper AI-driven SEO recommendations and site-health scoring (Airo Plus Site Optimizer) require the paid Airo Plus add-on.",
+      "source": "https://www.godaddy.com/help/airo-plus-site-optimizer-best-practices-42466",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Core Airo (free with Website Builder): domain/business name suggestions, basic logo generation, a coming-soon page, and social post drafting. Airo Plus (paid add-on, $4.99/mo or $59.88 first year / $95.88 renewal): AI image generation, enhanced/3D logo design, an AI Site Optimizer for SEO/accessibility/content, an AI Marketing Consultant, and AI-drafted privacy-policy compliance content.",
+      "source": "https://www.godaddy.com/resources/news/godaddy-airo-vs-godaddy-airo-plus",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "weak",
+      "note": "Editorial judgment based on this file's own SEO cells: no built-in structured data/schema.org markup (seo.structured_data = none, and GoDaddy's own resource content admits there's no simple built-in way to add it), no documented robots.txt access or crawler-level control (seo.robots_txt_editable = false), and canonical-tag control is unconfirmed (seo.canonical_control = null). These are the exact signals AI answer engines lean on for clean extraction and citation. Partial offsets: decent Core Web Vitals (performance.cwv_pass_rate = 81.1% good), automatic XML sitemaps, and editable title/meta/OG tags. Net: pages are crawlable and reasonably fast, but the lack of structured data and any crawler-control surface caps AI-citation potential without manual code-widget workarounds.",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No evidence GoDaddy generates or lets Websites + Marketing users serve an llms.txt file. GoDaddy's public content about LLMs (its 50-model internal AI stack, its CMS content-authoring AI features) covers using LLMs internally to help build sites, not exposing an llms.txt standard for outbound AI-crawler consumption; no major LLM provider currently supports llms.txt as a standard either.",
+      "source": "https://www.godaddy.com/resources/news/from-text-to-transformers-how-llms-are-enhancing-godaddys-cms-experience",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "No documented way for Websites + Marketing owners to edit robots.txt or otherwise allow/block specific AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot) by name; the only crawler-facing control is the per-page \"Hide from search engines\" noindex toggle (see seo.robots_txt_editable = false), which is binary and page-scoped, not crawler-specific.",
+      "source": "https://www.godaddy.com/help/search-engine-visibility-faq-6541",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "GoDaddy does publish an official MCP server (developer.godaddy.com/mcp), but it is scoped entirely to domain search and availability checking; it exposes no tools for Websites + Marketing site content, page editing, or AI-agent access to the website builder itself. Scored false for the website-builder product this file profiles.",
+      "source": "https://developer.godaddy.com/mcp",
+      "verified": "2026-07-09"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Employee, Manager, and Admin presets plus custom roles with individually selectable permissions (e.g., \"design and edit content\" vs. \"publish changes\").",
+      "source": "https://www.godaddy.com/help/create-new-team-member-roles-for-my-websites-marketing-or-conversations-account-42653",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "No documentation found confirming or ruling out simultaneous multi-user editing of the same site in real time.",
+      "source": "https://www.godaddy.com/help/add-team-members-to-my-websites-marketing-or-conversations-account-42654",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "Roles gate who CAN publish (Employee cannot; Manager/Admin can), but no formal review/approval queue or content-approval workflow was found.",
+      "source": "https://www.godaddy.com/help/create-new-team-member-roles-for-my-websites-marketing-or-conversations-account-42653",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Edits autosave to a draft and can be previewed before a manual Publish step; this is draft/preview state, not a separate staging environment with its own URL.",
+      "source": "https://www.godaddy.com/help/publish-my-website-20115",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature found.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "Site History logs backups/restores, but no evidence of a broader per-user audit/activity log was found.",
+      "source": "https://www.godaddy.com/help/back-up-my-website-32228",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "GoDaddy's own plan-upgrade instructions direct users to \"expand Websites + Marketing and select Edit Plan next to your website\" (singular), consistent with each site carrying its own individual plan/subscription. A GoDaddy account can hold multiple Websites + Marketing sites, but no official documentation found describing one subscription covering multiple sites; each additional site appears to need its own separate plan and billing.",
+      "source": "https://www.godaddy.com/help/upgrade-my-websites-marketing-plan-24082",
+      "verified": "2026-07-09"
+    },
+    "support.channels": {
+      "value": "24/7 phone and live chat (\"GoDaddy Guides\"), plus a searchable help center with how-to articles and videos, and a community forum.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: help center is extensive and well-organized with per-topic articles, but many key product mechanics (URL slug rules, exact plan-by-plan feature gating, template count) are not clearly spelled out and required cross-referencing multiple articles or the live product page to confirm.",
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "GoDaddy operates an official community forum (community.godaddy.com) with active Websites + Marketing sub-boards; no official member-count figure found.",
+      "source": "https://community.godaddy.com",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "GoDaddy's own help center states it is NOT currently audited for SOC or SSAE 18 compliance. It does state WebTrust-certified SSL products, PCI-certified payment products, and HIPAA-compliant products. GoDaddy's separate Trust Center compliance page additionally claims ISO 27001:2013 (for domain registrar/registry services), GDPR, FedRAMP, and CSA STAR Level 1 compliance at the company level; these are not confirmed as specific to the Websites + Marketing product.",
+      "source": "https://www.godaddy.com/help/godaddy-soc-or-ssae-18-compliance-6097",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Automatic backups on major changes (theme switch, publish, section deletion) plus optional manual backups, all restorable from Site History.",
+      "source": "https://www.godaddy.com/help/back-up-my-website-32228",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Airo Plus Site Optimizer scans for accessibility issues alongside SEO/content/metadata as part of its paid site-health scoring; no free-tier native accessibility checker found.",
+      "source": "https://www.godaddy.com/help/airo-plus-site-optimizer-best-practices-42466",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "none",
+      "note": "No feature found for building a single site with multiple language versions; GoDaddy's own training content is English-only, and no multilingual site tooling is documented for Websites + Marketing.",
+      "source": "https://www.godaddy.com/help/building-a-websites-marketing-multi-page-site-free-training-tutorial-41628",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "source": "https://www.godaddy.com/help/building-a-websites-marketing-multi-page-site-free-training-tutorial-41628",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No hreflang or per-locale URL support found; consistent with the absence of native multilingual site building.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not confirm RTL language rendering support for Websites + Marketing from official sources in this session.",
+      "source": "https://www.godaddy.com/websites/website-builder",
+      "verified": "2026-07-08"
+    }
+  }
+}

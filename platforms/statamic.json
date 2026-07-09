@@ -1,0 +1,757 @@
+{
+  "slug": "statamic",
+  "name": "Statamic",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Statamic, LLC",
+      "note": "US-based company (founded by Jack McDade and Jason Varga) that develops and sells Statamic; the CMS itself is a Laravel package.",
+      "source": "https://statamic.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2012,
+      "note": "Statamic 1.0 launched in 2012 as a flat-file CMS; the current architecture (Statamic 3+, rebuilt on Laravel) dates to 2020.",
+      "source": "https://en.wikipedia.org/wiki/Statamic",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "self-hosted-cms",
+      "note": "Statamic is a PHP/Laravel package you install on your own server or hosting; Statamic, LLC does not sell managed hosting for it.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Statamic markets Core as \"free and open source,\" but the license agreement is a custom, source-available license, not an OSI-approved open-source license: it prohibits redistributing, selling, or sublicensing the software, and Pro requires a paid per-site license. Marked false to reflect the license terms rather than the marketing language; this is a documented point of community disagreement (see GitHub statamic/cms discussion #10706).",
+      "source": "https://statamic.com/license",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Custom proprietary/source-available license (Statamic License Agreement); Core is free to use, Pro requires a paid per-site license",
+      "note": "No OSI-recognized license name (e.g., MIT, GPL) is used; source is visible on GitHub but redistribution, resale, and sublicensing are contractually prohibited.",
+      "source": "https://statamic.com/license",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "developer-led marketing and content sites",
+        "Laravel shops wanting a CMS in their existing stack",
+        "agencies building bespoke client sites",
+        "flat-file/version-controlled content workflows",
+        "multi-site or multilingual brand sites (Pro)"
+      ],
+      "note": "Reflects Statamic's own positioning as a developer-friendly, Laravel-native CMS rather than a no-code builder; requires PHP/Laravel comfort to get real value.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://statamic.com/pricing",
+      "note": null,
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Statamic Core is free and usable in production indefinitely, not just a trial.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Core is capped at one (super) admin user account and one content form; no cap on collections, taxonomies, entries, or fieldtypes. No multi-site, no revisions/drafts, no REST/GraphQL API, no white-label.",
+      "note": "The single-user cap makes Core impractical for any team-managed site; that's the main lever pushing sites to Pro.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Pro features are free to use during local development; no time-limited trial is needed since a license is only required when deploying to a live production domain.",
+      "note": "This \"free while building\" model is standard across Statamic add-ons (e.g., SEO Pro, Cargo) as well as core Pro.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 8,
+      "note": "Statamic itself has no monthly fee (Pro is a one-time $349 purchase, see typical_total_cost_notes); this figure is a market-typical budget shared/VPS hosting cost sufficient to run a small Laravel/Statamic site with a custom domain, not a vendor price.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 349,
+      "note": "Not a recurring monthly fee: the Pro license is a one-time $349 USD per-site purchase, which is the tier most real (team-managed, multi-site-capable) Statamic sites need. Represented here as the one-time cost since Statamic has no monthly SaaS tier; ongoing updates after year one are $99/yr.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "No monthly ecommerce plan exists. Cargo, the current first-party-listed ecommerce addon, is a one-time $199 license (then $85/yr for updates) plus whatever hosting/Statamic Pro costs already apply; no vendor-set recurring fee to report as a monthly figure.",
+      "source": "https://statamic.com/addons/duncanmcclean/cargo",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable at any tier: Statamic never adds \"Powered by Statamic\" branding to the public-facing site.",
+      "note": "White-label customization of the admin Control Panel itself (e.g., replacing the Statamic name/logo in the CP) is a Pro-tier feature, distinct from front-end branding.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Pro is $349 for the license plus one year of updates; continuing to receive updates after year one costs $99/yr. The initial purchase and the renewal are different amounts/mechanisms, though the site keeps working without renewing (you just stop getting updates).",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 14,
+      "note": "14-day money-back guarantee on Pro license purchases.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Software: Core is free; Pro is $349 one-time per site plus $99/yr to keep receiving updates (not required to keep the site running). Common paid add-ons layer on top: SEO Pro is $75 per site, Cargo (ecommerce) is $199 then $85/yr. Real costs beyond that are hosting ($8-40+/mo for shared/VPS, more for managed Laravel hosts like Forge/fortrabbit/Laravel Cloud) and developer/agency time to build and maintain, since Statamic is code-first.",
+      "note": "Total cost of ownership is dominated by hosting and developer time, not license fees, similar to other self-hosted code-first CMSs.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "The primary long-form content editor, Bard, is a block-based rich-text editor (built on TipTap/ProseMirror) supporting inline \"sets\" of arbitrary fieldtypes; page-level layout is otherwise driven by Blueprints (structured fields) and developer-built Antlers/Blade templates rather than a freeform visual canvas.",
+      "source": "https://statamic.dev/fieldtypes/bard",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Drag-and-drop applies to navigation building, asset organization, and reordering Bard/Replicator blocks and fields in the Control Panel; it is not a drag-and-drop freeform page builder for visual layout.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Live Preview lets editors see content changes reflected on the actual front-end template as they type, without a separate publish/refresh step.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Revisions (Pro feature) provide full content history with review and rollback to prior versions; must be enabled per-site and per-collection.",
+      "source": "https://statamic.dev/revisions",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": null,
+      "note": "Could not verify a specific continuous-autosave claim in official docs; the Control Panel emphasizes explicit save/publish actions plus Revisions for history, and field-level locking during Multi-User Collaboration, but no confirmed autosave-while-typing behavior.",
+      "source": "https://statamic.dev/control-panel/multi-user-collaboration",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No native iOS/Android app; the Control Panel is a responsive web interface usable on phones/tablets via a mobile browser.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Content (entries, fields, Bard blocks) is stored independently of any single template, but Antlers/Blade templates and front-end markup are hand-coded per theme; swapping templates typically requires developer rework to render existing structured content correctly, not a one-click safe switch.",
+      "source": "https://statamic.dev/tags/glide",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: for content editors alone, the Control Panel is well regarded and approachable once a site is built; but getting a site running at all requires PHP/Laravel/Composer server setup, and any template or field-structure work requires developer skill in Antlers or Blade. Rated steep overall because most real usage requires that developer layer, unlike no-code builders.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Statamic does not ship official pre-built visual \"themes\" the way hosted builders do; instead it offers Starter Kits (project scaffolds with example collections/templates, contributed by Statamic and the community) on the Marketplace. Because Starter Kit count fluctuates and mixes official/community entries without a clear official total, left null rather than guessed.",
+      "source": "https://statamic.com/starter-kits",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Fonts are handled in front-end template/CSS code, which the site owner/developer fully controls; no platform restriction on font sources.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Responsive behavior is implemented entirely in hand-written front-end CSS/templates (Antlers or Blade), giving full control rather than a constrained breakpoint editor UI, since Statamic ships no visual layout/breakpoint tool of its own.",
+      "source": "https://statamic.dev/tags/glide",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS via templates/build pipeline; no plan gating.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript via templates/front-end build; no plan gating.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native no-code animation/interaction authoring tool; any animation is implemented by the developer in custom CSS/JS within templates.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Globals (a native Statamic content type for site-wide values) plus theme-level CSS variables/design tokens defined by the developer provide global style control, though this is a code-driven mechanism rather than a visual design-token UI.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: as code-first, self-hosted software with full template/CSS/JS access, Statamic places no ceiling on design; the tradeoff is that this flexibility is only accessible to someone who can write Antlers/Blade templates and CSS, not a non-technical end user.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Statamic, LLC does not sell hosting; you bring your own server or a Laravel-friendly host (e.g., Forge, fortrabbit, Laravel Cloud, generic shared/VPS hosting).",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Statamic LLC sells no hosting; self-hosted PHP/Laravel installs make updates, patches, and server maintenance entirely the operator's responsibility.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Self-hosting is the only mode Statamic runs in; there is no hosted SaaS alternative.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "No CDN ships with Statamic itself; CDN delivery depends entirely on the chosen host or a third-party integration (e.g., the community Statamic Cloudflare addon).",
+      "source": "https://statamic.dev/advanced-topics/caching",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Not provided by Statamic itself; SSL/TLS is a hosting-layer concern (most modern hosts, e.g. via Let's Encrypt, provide it, but that is independent of the CMS).",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable to the software; any SLA comes from the chosen hosting provider, not from Statamic, LLC.",
+      "note": "No platform-wide SLA exists since Statamic is not a hosted service.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable to the software; entirely dependent on the chosen hosting plan/server resources.",
+      "note": "No built-in bandwidth or storage cap in Statamic itself.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "The official Static Site Generator (statamic/ssg) package crawls the site and exports fully static HTML (plus statically-rendered Glide images) suitable for deployment to static hosts like Netlify.",
+      "source": "https://github.com/statamic/ssg",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 72.6,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API (technology 'Statamic'): combined 72.6% (desktop 1,351/1,794 = 75.3%, mobile 1,460/2,077 = 70.3%, 3,871 origin-device samples). Small sample vs mainstream builders; read as directional.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Statamic&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "Glide (bundled) handles on-the-fly resize, crop, and format conversion (WebP/AVIF supported), and configured presets can pre-generate on asset upload, but invoking or outputting any of it, including the preset parameter, requires explicit Antlers/Blade template code via the glide tag; no zero-config default optimization is applied without developer template work.",
+      "source": "https://statamic.dev/image-manipulation",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "manual",
+      "note": "The Glide tag supports presets, format conversion, and dpr parameters, and asset presets can auto-generate on upload via config, but outputting srcset/sizes HTML always requires explicit template code; no zero-config automatic responsive markup. No native LQIP/blur-up placeholders (only an artistic blur effect parameter exists).",
+      "source": "https://statamic.dev/tags/glide",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": false,
+      "note": "Could not verify that Statamic adds lazy-loading attributes to images by default; this appears to be left to the developer's template markup (e.g., manually adding loading=\"lazy\") rather than an automatic platform behavior.",
+      "source": "https://statamic.dev/image-manipulation",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Native Static Caching with two strategies (Laravel application cache \"half measure\" or full static .html file generation), plus cache warming and configurable invalidation on content changes; substantial owner-facing cache control.",
+      "source": "https://statamic.dev/static-caching",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "No built-in analytics dashboard ships in Core; even the control-panel-embedded analytics widgets come from third-party marketplace addons (e.g., Enhanced Analytics).",
+      "source": "https://statamic.com/addons/mohamedshuaau/enhanced-analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Not applicable to core, which has no built-in analytics to be privacy-first or not.",
+      "source": "https://statamic.com/addons/mohamedshuaau/enhanced-analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No official or first-party session replay. The marketplace has only consent/tracking-script managers (e.g., Consent Manager) that facilitate embedding third-party scripts, not a native or first-party session-replay product.",
+      "source": "https://statamic.com/addons/kiwikiwi/consent-manager/docs",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No dedicated first-party heatmap addon exists in the official marketplace; only tracking-script/consent-management addons that can load third-party heatmap scripts.",
+      "source": "https://statamic.com/addons/tags/analytics",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Title is a core entry field; meta description and full on-page SEO field control is standard practice via the official first-party SEO Pro addon (paid, $75/site), which maps existing fields to meta tags with cascading defaults.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "URL slugs are natively editable per-entry in the Control Panel.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by core beyond a collection's configured URL pattern (e.g., /blog/{slug}), which is developer-configurable per collection; no fixed platform-wide URL scheme.",
+      "note": "Flexibility is high but requires configuration by whoever builds the site.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "Not in core; the official SEO Pro addon ($75/site) includes a redirect manager (301/302, wildcard support, auto-redirects on slug change, 404 tracking with one-click redirect creation).",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Canonical URL control is included in the SEO Pro addon's meta tag mapping.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt is a standard editable file at the site's public root in any self-hosted Statamic install.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "plugin",
+      "note": "Not in core; XML sitemap generation (with a spreadsheet-style CP view) is provided by the official SEO Pro addon.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "SEO Pro provides JSON-LD structured data support for common types (Organization, Person, Breadcrumbs) plus custom schema types, but it requires configuration/mapping rather than being fully automatic across arbitrary content, and is a paid add-on rather than core.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "hreflang for multi-site/localized entries is provided by the official SEO Pro addon (which fixes/sanitizes multisite hreflang URLs in the sitemap); native multi-site itself (Pro-tier core) has no built-in hreflang output without SEO Pro.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "SEO Pro automates Open Graph tags (og:type, og:title, og:description, og:url, og:image) and X/Twitter Card tags, with live social preview in the entry's SEO tab.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "SEO Pro provides per-page robots directives (noindex, nofollow, max-snippet, etc.).",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is a default field on every asset in Statamic's native Asset Manager, editable in the asset's metadata modal, with no addon required.",
+      "source": "https://statamic.dev/assets",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Blogging is achieved via a standard Collection (e.g., a \"Blog\" collection with an Article blueprint), a core, zero-addon capability; Statamic's own starter kits/marketing use this pattern.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Collections (content types) with fully custom Blueprints/fieldsets are a foundational, native core capability.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Taxonomies are defined at the collection level, native to core, with categories/tags accessible via template variables.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Entries can be given future publish dates and are automatically treated as unpublished/private until that date; a queue-based scheduler is needed for cache invalidation to reflect the change at the right time, but the scheduling mechanism itself is native.",
+      "source": "https://statamic.dev/collections",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native Revisions (Pro) feature: publishing workflow with working copies, revision history, review, and rollback, enabled per site/collection.",
+      "source": "https://statamic.dev/revisions",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Multi-author is a Pro feature: Core is capped at one admin user, and Pro removes the cap for unlimited user accounts and roles.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No native RSS/Atom feed generator ships with core; RSS feeds require a community addon (e.g., Feedamic) or custom template work, unlike platforms with a built-in feed.",
+      "source": "https://statamic.com/addons/mity-digital/feedamic",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-only",
+      "note": "The native Content REST API is explicitly read-only (GET only, no POST/PUT/PATCH/DELETE) for delivering entries, navigation, taxonomy terms, globals, forms, users, and assets to front-ends; it is disabled by default and must be opted into per-resource. GraphQL (Pro) is likewise a read-oriented query API. Writing content back requires the Control Panel or custom code, not the public API.",
+      "source": "https://statamic.dev/rest-api",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Forms are a core, built-in feature, not a plugin: created via the Control Panel at /cp/forms or YAML in resources/forms, with blueprint-based fields, validation, email notifications, and CSV/JSON export documented as core functionality.",
+      "source": "https://statamic.dev/forms",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "No native full membership/paywall system, but the official Protect feature (config/statamic/protect.php, per-entry/per-collection protection with a built-in logged_in driver) provides native content gating on top of Statamic's own user system. A full membership area (registration flows, account pages) requires a marketplace addon (e.g., Entrance Gate, Guest Entries) installed into the self-hosted codebase.",
+      "source": "https://statamic.dev/protecting-content",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Ecommerce is not in core; Cargo (successor to the older Simple Commerce) is the current official-marketplace-listed ecommerce addon, sold separately.",
+      "source": "https://statamic.com/addons/duncanmcclean/cargo",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "None imposed by the software: products are regular Statamic entries in a collection, so there is no vendor-set product-count cap; limits would come only from hosting/database capacity.",
+      "note": "Unlike SaaS ecommerce platforms, no plan-tiered product ceiling exists.",
+      "source": "https://github.com/duncanmcclean/statamic-cargo",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None charged by Cargo/Statamic itself; fees are set solely by the connected payment gateway (Stripe, Mollie, etc.).",
+      "note": "No platform cut, consistent with other self-hosted/code-first ecommerce addons.",
+      "source": "https://builtwithcargo.dev/docs/payment-gateways",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Cargo ships Stripe and Mollie support out of the box, with a Dummy gateway for testing and support for adding custom gateways. The legacy Simple Commerce addon supported Stripe, PayPal, and Mollie.",
+      "note": "Gateway set differs slightly between the current (Cargo) and legacy (Simple Commerce) ecommerce addons.",
+      "source": "https://builtwithcargo.dev/docs/payment-gateways",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Digital/downloadable product sales with file delivery were a confirmed Simple Commerce capability; Cargo, as its comprehensive successor covering the same core ecommerce feature set, is understood to continue this, though not independently re-verified against Cargo's own docs page-by-page.",
+      "source": "https://github.com/duncanmcclean/simple-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": null,
+      "note": "Could not verify subscription/recurring-billing support in official Cargo documentation; not confirmed present or absent from the pages checked.",
+      "source": "https://builtwithcargo.dev/docs/payment-gateways",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Cargo supports selling in multiple currencies by leveraging Statamic's native multi-site feature (each site can represent a different market/currency).",
+      "source": "https://github.com/duncanmcclean/statamic-cargo",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability found in official Cargo or Simple Commerce documentation; both are online-checkout focused.",
+      "source": "https://github.com/duncanmcclean/statamic-cargo",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Cart Abandonment / abandoned cart recovery is documented as a native order-management feature of Simple Commerce; treated as continuing in Cargo as its direct successor covering the same feature set.",
+      "source": "https://simple-commerce.duncanmcclean.com/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Both Cargo and its predecessor Simple Commerce document native Shipping and Tax concepts (configurable shipping methods/rates by customer address, tax calculation); Cargo costs $199 one-time then $85/yr for updates.",
+      "note": "Modular, code-configurable rather than a single bundled checkout wizard.",
+      "source": "https://simple-commerce.duncanmcclean.com/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Content is stored as flat files (Markdown/YAML) by default or in a database; either way, you control the server and can export everything directly (filesystem copy, DB dump, or the read-only REST/GraphQL APIs).",
+      "source": "https://statamic.dev/rest-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Flat-file Markdown/YAML (the default storage format) or full SQL database export/dump if using database mode, JSON via the REST/GraphQL APIs, and direct filesystem access to all asset files.",
+      "note": "Because Statamic's default \"Stache\" storage is plain flat files under version control, raw content is human-readable and portable without any export step.",
+      "source": "https://statamic.dev/rest-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Templates (Antlers or Blade files) and all front-end CSS/JS are plain code fully owned by the site operator, portable to any Statamic instance or, with rework, another platform.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains are managed independently via standard DNS/registrar, as with any self-hosted software; Statamic imposes no domain lock-in.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Core design principle: Statamic runs on any PHP/Laravel-compatible server meeting requirements, and moving hosts is a standard code+content migration.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "The native REST API is read-only; there is no native API for writing content back. Full read-write access requires building custom code against Statamic's PHP APIs directly on the server, not an external API a third-party app could use out of the box.",
+      "source": "https://statamic.dev/rest-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: flat-file, version-controllable content storage and full code/server ownership give Statamic structurally low platform lock-in for content and design; the caveats are the paid Pro license (needed for any real team site) and the developer skill required to actually execute a migration or rebuild templates elsewhere.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "464 addons listed on the official Statamic Marketplace (July 2026), contributed by a community described by Statamic as 2,500+ developers and designers.",
+      "note": "Marketplace listing includes both free and paid community/first-party addons; not all are actively maintained.",
+      "source": "https://statamic.com/addons",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native Content REST API (read-only, opt-in per resource) and GraphQL API (Pro) ship with core.",
+      "source": "https://statamic.dev/rest-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native outbound webhook system in core; webhooks require third-party addons (e.g., a Webhook addon for entries, Form Webhooks for form submissions, or a Zapier addon).",
+      "source": "https://statamic.com/addons/michaelmannucci/webhook",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Full custom code (PHP addons, Antlers/Blade templates, JS, CSS) with no plan restriction, since Statamic is self-hosted software you control.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "PHP built as a Laravel package; Antlers (Statamic's own templating language) or Laravel Blade for templates; Composer for dependency management; supports MySQL/PostgreSQL/SQLite or flat-file (default) storage.",
+      "note": "Being a Laravel package (not a fork) means it uses the standard Laravel ecosystem (Eloquent, queues, Artisan, etc.) directly.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Ships Artisan (Laravel's CLI) commands for Statamic-specific tasks, plus a Command Palette in the Control Panel UI for quick actions.",
+      "source": "https://statamic.com/features",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Achieved via a community Statamic Zapier addon (form integrations, multiple webhooks per form) and generic Make/Zapier webhook patterns using other webhook addons; not a first-party official Zapier app.",
+      "source": "https://statamic.com/addons/gert-timmerman/statamic-zapier",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "No bundled first-party SaaS integrations ship in core (no built-in CRM, email marketing, or analytics connectors). Git Automation (Pro) is a notable native integration: auto-commit/push content changes to a Git repo, or commit from the Control Panel without needing to know Git. Everything else (payment gateways for Cargo, Cloudflare, Zapier, AI providers) is via addons.",
+      "note": "Reflects Statamic's build-your-own-stack, Laravel-ecosystem philosophy.",
+      "source": "https://statamic.dev/control-panel/git-automation",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No native AI site-generation feature confirmed; all AI site/content tooling found (AI Assistant, AI Entries Assistant, alt-text generators) are third-party marketplace addons requiring the site owner's own AI provider API key, not a first-party bundled feature.",
+      "source": "https://statamic.com/addons/tags/ai",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No native, first-party AI writing assistant ships in core or Pro. AI text generation/refactoring inside Bard fields exists only via third-party addons (e.g., Statamic AI Assistant, Bold Statamic AI Assistant), each requiring a bring-your-own API key.",
+      "source": "https://statamic.com/addons/stopa-development/statamic-ai-assistant",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing. AI-assisted alt-text generation (accessibility-focused, not image creation) exists only via third-party addons (A.I.D.A, AI Alt Text, Auto Alt Text).",
+      "source": "https://statamic.com/addons/21st-digital/aida",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No native AI-driven SEO assistance found in official SEO Pro documentation; SEO Pro's features (live previews, grading, meta mapping) are rule-based tooling, not AI-generated suggestions.",
+      "source": "https://statamic.com/addons/statamic/seo-pro",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: self-hosted, developer-controlled Antlers/Blade templates render full genuine server-side HTML with no JS-hydration gap, giving complete control over every byte of markup, though SEO automation itself requires the paid SEO Pro addon rather than being built in.",
+      "source": null,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No first-party llms.txt generation feature; only third-party marketplace addons exist (LLMS.txt Generator, llms.txt for Statamic). The official Statamic 6 release announcement does not mention llms.txt.",
+      "source": "https://statamic.com/addons/ravenna/llmstxt-generator",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "robots.txt is a standard editable file at the self-hosted site's public root (standard Laravel/Statamic file structure); no granular in-Control-Panel UI exists for per-bot crawler rules.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "The Statamic MCP Server (100+ tools) is built and published by Cbox, a marketplace addon partner, not by Statamic LLC; it is a third-party addon using the Control Panel/API, not an official first-party product.",
+      "source": "https://statamic.com/addons/cboxdk/statamic-mcp",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Statamic ships no first-party AI features in core or Pro as of mid-2026. All AI capability (writing assistants, RAG-based content Q&A, AI alt-text generation, AI chatbots) comes from third-party marketplace addons, each requiring the site owner to supply and pay for their own AI provider API key (OpenAI, Anthropic, etc.). There is also a community-built Statamic MCP Server exposing 100+ tools for AI coding assistants to manage Statamic content programmatically, which is a developer tool rather than an end-user CMS feature.",
+      "note": "Entirely bring-your-own-AI via addons; no bundled/metered vendor AI feature.",
+      "source": "https://statamic.com/addons/tags/ai",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Roles (reusable permission sets) and User Groups are natively configurable in Pro, covering fine-grained abilities (create/edit/delete per content type, settings access, etc.); Core is capped at a single admin so this is effectively a Pro-tier capability.",
+      "source": "https://statamic.dev/extending/permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Multi-Site (Pro feature) documentation and the pricing page describe no numeric cap on sites per install; the pricing page instead references volume discounts for many-site setups (per-site Pro licensing cost scales, but no hard site-count limit exists in the software itself).",
+      "source": "https://statamic.dev/control-panel/multi-site",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Core Multi-User Collaboration provides field-level locking (a field locks when one user starts editing it, unlocks when idle/leaving) to prevent conflicts, which is not the same as true simultaneous multi-cursor real-time editing; real-time co-editing with presence indicators requires the separate Collaboration addon (Pro).",
+      "source": "https://statamic.dev/control-panel/multi-user-collaboration",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Revisions (Pro) provides a publishing workflow with working copies, review, and rollback; combined with Roles/Permissions this supports editorial approval patterns natively, without requiring a separate addon.",
+      "source": "https://statamic.dev/revisions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Live Preview (real-time template preview while editing) and shareable Review links for unpublished content/revisions (no login required for reviewers) are native; this is page/content-level preview rather than a full parallel staging environment of the whole site.",
+      "source": "https://statamic.dev/revisions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor internal commenting/annotation feature for editorial staff found in official Control Panel documentation.",
+      "source": "https://statamic.dev/control-panel/overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "Audit Logging is explicitly listed as an Enterprise-tier-only feature, not available in Core or Pro.",
+      "source": "https://statamic.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Discord (community, volunteer-staffed), GitHub Issues for bug reports, official Pro support via the Account/Sites support portal, and email/direct contact for Enterprise and pre-sales questions. No public community forum currently promoted as primary (GitHub Discussions has been evaluated as a forum replacement); no phone or live chat.",
+      "note": null,
+      "source": "https://statamic.com/support",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No standard 24/7 support; Discord community helpers are explicitly described as volunteers. Enterprise tier offers negotiated \"Priority SLA\" support, but terms are custom/contact-based rather than a published 24/7 guarantee.",
+      "source": "https://statamic.com/support",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Statamic's documentation (statamic.dev) is consistently cited by developers as one of the platform's strongest assets, comprehensive and well-organized for a code-first CMS audience, even though it assumes PHP/Laravel familiarity.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Discord community of roughly 5,400+ members; Marketplace ecosystem contributed to by 2,500+ developers/designers producing 464 addons.",
+      "note": "Small relative to WordPress/Drupal-scale communities, consistent with Statamic's niche as a developer-focused Laravel CMS.",
+      "source": "https://discord.com/invite/j4aQmZv",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "Not applicable to Statamic the software itself (no vendor-run hosting to certify); any compliance certification would come from whichever hosting provider the site owner chooses.",
+      "note": "No SOC 2/ISO claim found for Statamic, LLC in official docs.",
+      "source": "https://statamic.dev/requirements",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "Not built into core; backup/restore is handled via community addons (e.g., Statamic Content Backup, Backup by Itiden with scheduling and external storage support) or at the hosting-platform level.",
+      "source": "https://statamic.com/addons/itiden/backup",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No native accessibility auditing/remediation tooling in core. Third-party addons exist (SkynetAccessibility Scanner for WCAG 2.0-2.2/ADA/Section 508 scanning, All in One Accessibility overlay at $319/yr). The Control Panel itself has a public GitHub repo (statamic/a11y) tracking accessibility improvement work, and Statamic was on the W3C's 2020 shortlist for its own site redesign, though that audit reportedly raised concerns.",
+      "note": "Accessibility tooling is addon-dependent, not a documented first-party WCAG conformance commitment like some competing CMSs.",
+      "source": "https://github.com/statamic/a11y",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Multi-Site (Pro feature) natively supports localized content across different domains, subdomains, or subdirectories, each with its own locale; requires a Pro license (not available in Core).",
+      "source": "https://statamic.dev/multi-site",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Fields can be individually marked \"Localizable\" so editors manage translated values per site/locale within the same entry structure; combined with Revisions this supports a translation review workflow.",
+      "source": "https://statamic.dev/multi-site",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-site/per-locale URLs (domain, subdomain, or subdirectory patterns) are native to Multi-Site; hreflang tag output for those localized URLs requires the paid SEO Pro addon (see seo.hreflang) rather than being automatic in core Multi-Site alone.",
+      "source": "https://statamic.dev/multi-site",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not find explicit official documentation confirming or denying built-in RTL (right-to-left) language rendering support for the Control Panel or front-end templates.",
+      "source": null,
+      "verified": "2026-07-08"
+    }
+  }
+}

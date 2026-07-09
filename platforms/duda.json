@@ -1,0 +1,737 @@
+{
+  "slug": "duda",
+  "name": "Duda",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Duda, Inc.",
+      "source": "https://www.duda.co/about",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2009,
+      "note": "Founded 2009 by Itai Sadan and Amir Glatt (originally as DudaMobile, a mobile-website builder); repositioned in 2014 as a platform for web professionals/agencies. Headquartered in Palo Alto, California.",
+      "source": "https://www.duda.co/about",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Hosted, visual website builder with an editor, native CMS/blog/ecommerce, and client-management layer; not self-hosted or headless-only (though it exposes a JSON REST API usable in a more headless fashion).",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS",
+      "source": "https://www.duda.co/about",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Digital agencies and freelancers building and managing many client sites from one dashboard",
+        "SaaS companies, hosting providers, and domain registrars white-labeling a website builder into their own product",
+        "Web professionals who need client billing, permissions, and site-comment workflows built in, not bolted on",
+        "Teams that want to build sites at scale with reusable templates, dynamic pages, and an API rather than hand-crafting each one",
+        "Small-to-midsize business and agency ecommerce"
+      ],
+      "note": "Duda is explicitly built for web professionals (agencies, freelancers, SaaS platforms) rather than DIY end consumers; white-label branding, per-client permissions, and multi-site management are core to its positioning, not add-ons.",
+      "source": "https://www.duda.co/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.duda.co/pricing",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No permanent free plan; Duda offers a 14-day free trial instead (see pricing.free_trial).",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable, no free plan exists (only a time-limited trial).",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "14-day free trial, no credit card required ('commitment free').",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 19,
+      "note": "Basic plan, billed yearly ($19/mo effective; $25/mo if billed monthly). Includes 1 site with a connected custom domain. A limited-time promotional price of $9.50/mo was also shown on the pricing page at time of research; $19/mo is the standard annual-billing rate used here.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 52,
+      "note": "Agency plan (marked 'Best Value!' on the pricing page), billed yearly ($52/mo effective; $69/mo if billed monthly). Includes 4 sites, priority support, and the Custom Widget Builder.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Duda's ecommerce (native store) is a separate subscription layered on top of a site plan, priced on its own pricing page rather than as a single flat per-month figure disclosed on the main pricing page; exact entry ecommerce price was not confirmed from official sources reachable during this research pass.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "No 'Made with Duda' style watermark was identified on any tier in official pricing materials; White Label plan ($149/mo billed yearly) is required specifically to remove Duda's own company name/branding from the editor and client-facing communications (emails, invoices, etc.), which is a different kind of branding removal than a site footer badge.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an intro-price-then-higher-renewal pattern; the main pricing lever is annual vs. monthly billing (annual plans are billed at a lower effective monthly rate) plus temporary promotional coupon pricing shown on the pricing page.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "note": "30-day money-back guarantee stated on the official pricing page.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Additional sites beyond the plan's included count cost extra ($19/mo or $171/yr each on Basic/Team; $17/mo or $168/yr each on Agency/White Label). eCommerce and Bookings are separate add-on subscriptions on top of a site plan. The App Store's Connectors (Zapier-like integrations) are largely usage/transaction-priced rather than flat-fee. Custom/Enterprise plans require contacting sales for tiered volume pricing.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "DudaFlex Sections (built on CSS Grid/Flexbox) are the core building block, with a 'Dev Mode' offering direct HTML/CSS access for advanced users layered on top; not a fully freeform pixel-canvas like Webflow.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Duda describes its editor as 'easy-to-use and intuitive drag-and-drop.'",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Client permission levels include an option that lets clients edit existing widget content directly in place without adding/removing widgets ('DIY Simple Editor' / restricted client editing mode).",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Duda recommends backing up a site before adding custom code, and provides site-level backup/restore; standard in-editor undo is also present.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519250445079-Custom-Code",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Standard behavior across Duda's editor for content/widget edits, consistent with its product documentation on editing and publishing workflow.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "'Edit On the Go' lets users and clients build, edit, and republish sites from any mobile or tablet browser (touch-optimized dashboard), covering text, image, photo gallery, image slider, and click-to-action widgets; adding new pages is not supported from mobile. Separately, the eCommerce Store has a dedicated iOS/Android mobile app for store management.",
+      "source": "https://www.duda.co/features/edit-on-the-go",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": true,
+      "note": "Duda supports a partial template reset that swaps the template/design while leaving the site's content library, blog, and media library intact, rather than forcing a full content rebuild.",
+      "source": "https://www.duda.co/website-builder/templates",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial judgment: the core drag-and-drop/section editor is approachable for non-developers (and Duda offers a further-simplified 'DIY Simple Editor' client mode), but Dev Mode, dynamic pages/collections, and the Custom Widget Builder expose real HTML/CSS/JS complexity for agency power users - placing it between simple DIY builders and fully code-first tools.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Duda's official templates page ('Duda's Website Templates') does not publish a specific total count; it only references a 'rich selection' that grows over time. Third-party marketplaces cite inconsistent figures (54-120+) that are not official Duda numbers, so this is left unverified rather than reporting an unofficial estimate.",
+      "source": "https://www.duda.co/website-builder/templates",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Duda's feature pages reference 100+ built-in font styles plus the ability to work with a site's own typography via Site Theme; custom font upload is standard functionality on the platform's design/features pages.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "DudaFlex allows customizing elements individually per device (desktop/tablet/mobile) built on CSS Grid/Flexbox, going beyond pure automatic reflow, but this is device-preset-based editing rather than Webflow-style fully custom arbitrary breakpoints.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Dev Mode gives direct access to edit a site's CSS; available to users with Dev Mode access rather than restricted to a specific paid plan tier in the sources checked.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519250445079-Custom-Code",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Custom JavaScript can be added via Site Wide HTML/header code and the Editor JavaScript API; PHP and other server-side languages are not supported (no server-side execution or filesystem access). Some support documentation notes HTML customization is being phased out on newer Editor 2.0 in favor of CSS-only Dev Mode edits, so JS support depth can vary by editor version.",
+      "source": "https://developer.duda.co/docs/javascript",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Native animation/interaction features include a 'shrinking header' on scroll, hover effects on photo galleries, image/background sliders, and color-overlay/opacity controls on images and video.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "'Site Theme' defines consistent site-wide settings for text, buttons, images, backgrounds, and colors, functioning as a global design-token system.",
+      "source": "https://www.duda.co/features",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment: DudaFlex sections plus Dev Mode CSS/JS access give more control than a rigid template-bound builder like GoDaddy or Weebly, but the section/widget model and editor-version constraints on HTML customization keep it short of Webflow's fully unconstrained box-model canvas.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Duda sites run on Duda's own AWS-based infrastructure while live on the platform; the only path off-platform is a static site export you host yourself, not pointing Duda's editor/CMS at self-managed servers.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Hosting is on Amazon AWS with automated DDoS mitigation included at no additional cost for all published sites.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "SSL certificates are automatically provided and renewed for every published site at no extra charge.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.5% uptime SLA for hosted sites, monitored and reported live at status.duda.co.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited storage and unlimited bandwidth stated across Basic, Team, Agency, and White Label plans on the official pricing page.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Account owners/staff can export a .zip of the published site's HTML/JS/CSS/images/media. Limitations: exported files cannot be edited back in Duda's visual builder, the Store does not export into the HTML (though products export to CSV), the Blog exports as an .rss file rather than HTML, and an exported site cannot be re-imported into another Duda account.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 86.0,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API, technology 'Duda': combined = (desktop good 14,842 + mobile good 38,183) / (desktop tested 17,142 + mobile tested 44,494) x 100 = 86.0%. Split: desktop 86.6% (14,842/17,142 origins), mobile 85.8% (38,183/44,494 origins).",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Duda&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Duda auto-converts images to WebP, auto-compresses (lossy, up to 80% size reduction), and auto-resizes per requesting device via server-side detection (ImageMagick) and Amazon CloudFront CDN delivery, with zero developer effort required by default (can be manually disabled per-widget if desired).",
+      "source": "https://support.duda.co/hc/en-us/articles/26519965842583-Built-in-Site-Optimization",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Duda automatically detects the requesting device and serves a smaller, device-appropriate image format server-side (via ImageMagick), converts images to WebP automatically, and lazy-loads below-the-fold content and heavy widgets as part of built-in site optimization, all with no developer effort. Explicit confirmation of HTML srcset/sizes markup or LQIP/blur-up placeholders specifically was not found; this reflects the functional outcome (device-appropriate sizing plus modern format) rather than a confirmed srcset implementation.",
+      "source": "https://blog.duda.co/3-ways-duda-optimizes-image-delivery-increase-page-speed",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Server-side rendering and image/asset optimization are part of Duda's stated technical SEO/performance approach; lazy loading of images is standard platform behavior consistent with its performance claims.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No site-owner-configurable cache-control settings were found in official documentation checked; caching/CDN behavior is managed by Duda's infrastructure rather than exposed as an owner-tunable setting.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page and site-wide meta title/description editing, with an AI Assistant able to generate metadata for all pages at once.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Page-level SEO/AEO settings include editable URL slugs as part of standard SEO configuration.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519956078103-Site-SEO-AEO-Settings",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Multi-language sites automatically create a language subdirectory in the URL for each added language (e.g., /es/); dynamic pages generated from Collections follow the collection's configured URL pattern. Otherwise standard pages allow custom slugs.",
+      "source": "https://developer.duda.co/docs/multi-language-dynamic-pages",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "301 and 302 redirects are supported out-of-the-box, including bulk upload via CSV, with alerts when a site change may warrant a redirect.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": false,
+      "note": "Canonical tags are generated automatically by Duda; per its own SEO FAQ, 'there are some tags (like the canonical) that we do not currently allow you to alter.'",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "A default robots.txt is auto-generated per site and cannot be directly edited in place, but site owners can override it by uploading a custom robots.txt file through Site Configuration Files.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519937500055-Site-Configuration-Files",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Sitemap is automatically generated per site, instantly updated on publish, and shared with search platforms via IndexNow protocol integration; pages marked noindex are excluded from it.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Duda automatically generates schema.org markup for Video, Blog, Article, Product, LocalBusiness, FAQ, and other page/widget types depending on site structure, with custom schema implementation also possible for advanced users.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "Hreflang tag implementation is included as part of Duda's native multi-language feature (language subdirectories plus hreflang tags), though several third-party sources note limitations in coverage compared to dedicated translation apps like Weglot or Linguise, which some agencies use for more complete hreflang/sitemap handling.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph tag support for social media sharing optimization is listed as a native SEO feature.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page noindex is set in a page's SEO settings; noindexed pages are automatically excluded from the sitemap.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519956078103-Site-SEO-AEO-Settings",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Manual alt text editing is standard, and Duda's AI Stack adds bulk/automatic alt text generation across a whole site.",
+      "source": "https://www.duda.co/seo",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native blog engine (not a third-party plugin), with its own settings, widgets, and management tools.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519232275351-Blog",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Dynamic Pages/Collections (Internal Collections, Google Sheets, Airtable, or External Collections on Custom plans) function as configurable custom content types used to generate multiple pages from structured data.",
+      "source": "https://developer.duda.co/docs/dynamic-pages",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog posts support tags, with autofill tagging and the ability to filter post-listing widgets by multiple tags.",
+      "source": "https://www.duda.co/features/blog",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Unpublished blog posts can be scheduled to publish at a specific future date and time.",
+      "source": "https://www.duda.co/product-updates/schedule-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Site-level backups exist (recommended before custom code changes) and site restore is documented; this is a whole-site rollback capability rather than confirmed granular per-blog-post revision history.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519250445079-Custom-Code",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Team members (organized into permission groups) and clients (granted per-site access) can collaborate on a site, including content/blog editing, consistent with Duda's team- and client-permissions system.",
+      "source": "https://developer.duda.co/docs/access-permissions",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "ATOM and RSS feeds are automatically generated and updated for every new blog post; the feed URL is available in blog settings. Duda also supports importing up to 300 posts from an external RSS feed when migrating a blog onto the platform.",
+      "source": "https://www.duda.co/product-updates/import-rss",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "The Collections JS API and REST API support both reading collection data (pagination, filtering, sorting) and writing/modifying collections (creating new collections, updating existing ones), alongside a broader Duda REST API for site/content management.",
+      "source": "https://developer.duda.co/docs/collections-api",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Native store functionality (product catalog, checkout, payments) is built into the platform as a separate add-on subscription on top of a site plan; third-party/'Composable eCommerce' integrations are also supported.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "Official ecommerce pages describe supported product types (physical, digital, services/tickets/events, donations, variants) but do not state numeric per-plan product limits in the sources reachable during this research pass.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": null,
+      "note": "No Duda-imposed transaction fee was mentioned on the ecommerce overview page, but a definitive statement ('0% platform fee' or similar) was not located in the official sources reached during this research pass; standard payment processor fees (Stripe, Square, PayPal, etc.) apply regardless.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe, Square, PayPal, Mollie, Authorize.net, and the ability to build a custom payment gateway integration.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Digital downloads are listed as a supported product type alongside physical goods, services/tickets/events, and donations.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "'Generate recurring revenue with fully automatic subscription payments' is listed as a native ecommerce capability.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": null,
+      "note": "The ecommerce overview page mentions multi-language SEO/AEO readiness for international sales but does not explicitly confirm native multi-currency display/conversion in the sources checked.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": null,
+      "note": "Point-of-sale integration details were not explicitly confirmed in official ecommerce documentation reached during this research pass, despite Duda's broader positioning as usable by 'point-of-sale systems' embedding its website capability.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Abandoned cart management is listed under the store's operations dashboard on the official ecommerce page.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Shipping rate integrations with USPS, UPS, FedEx, and EasyShip for automated rate calculation; tax calculation powered by Avalara for automatic regional tax rates.",
+      "source": "https://www.duda.co/ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Static HTML/CSS/JS/images/media export fully; Store products export only as CSV (not into site HTML), and the Blog exports as an .rss file rather than as HTML pages.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "ZIP archive containing HTML, JavaScript, CSS, images, and media files; blog content as .rss; store products as CSV.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "Exported files can be hosted on any server but cannot be re-edited in Duda's visual builder (manual HTML/CSS editing only going forward), and cannot be re-imported into another Duda account - a one-way, partial snapshot rather than a fully portable live copy of the CMS-backed site.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are connected via DNS from the customer's own registrar (e.g., GoDaddy, Namecheap); Duda is not the registrar of record for a domain a user brings to the platform.",
+      "source": "https://support.duda.co/hc/en-us/articles/26520085849239-Purchase-Site-Domain-Custom-Plans",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Only in the limited sense of the static export described above (ownership.design_export) - the live CMS/editor-backed site cannot itself run off Duda's infrastructure; only the exported static shell can be rehosted elsewhere.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519246857495-Site-Export",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "REST API and Collections JS API expose site content, dynamic pages/collections, and store/blog data programmatically.",
+      "source": "https://developer.duda.co/docs/collections-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment: static export exists (unlike Wix/Squarespace/GoDaddy, which offer none), giving Duda more exit flexibility than fully closed builders, but the export is a one-way static snapshot that breaks the Store and converts the Blog to RSS-only, and the site cannot be re-imported into Duda or run live off-platform - meaningfully more lock-in than a portable, standards-based CMS.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "75+ apps from 50+ vendors across 25+ categories in the official Duda App Store, described as hand-selected by Duda; separately, Duda integrates with roughly 9,000 apps via its native Zapier app.",
+      "source": "https://apps.duda.co/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "REST-based JSON API covering site management, content injection, domain management, dynamic pages, collections, ecommerce, and user/team management, authenticated via API credentials under Business Tools > API Access.",
+      "source": "https://developer.duda.co/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Webhooks are supported for site lifecycle/content changes, collections/data modifications, native ecommerce and booking events, membership, and blog updates.",
+      "source": "https://developer.duda.co/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "HTML widgets and Site Wide HTML/header code allow embedding custom code; available to users with Dev Mode access rather than gated to a single specific paid tier per the documentation checked.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519250445079-Custom-Code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Proprietary section-based DudaFlex editor (CSS Grid/Flexbox) with a Dev Mode exposing HTML/CSS; Custom Widget Builder uses Handlebars/HTML plus JavaScript for building reusable components; Editor and Live Site JavaScript APIs enable programmatic access to editor events, site data, and collections. No server-side code execution (e.g., PHP) is supported.",
+      "source": "https://developer.duda.co/docs/javascript",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": null,
+      "note": "No official standalone CLI tool was identified in the developer documentation reached during this research pass; development is centered on in-browser Dev Mode and JS/REST APIs rather than a command-line toolchain.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Native Duda app on Zapier connecting to roughly 9,000 other apps (triggers include new form response, publish blog post, new comment; actions include creating sites at scale). No official native Make/Integromat app was confirmed in the sources checked.",
+      "source": "https://www.duda.co/product-updates/create-sites-at-scale-with-zapier",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "App Store 'Connectors' provide native 1:1 integrations (initial connectors included HubSpot and Mailchimp, with more added over time); other featured App Store categories include compliance/privacy (Termly, Usercentrics), CRM/marketing (ActiveCampaign, Salesforce, Pipedrive), booking/scheduling, and reviews/social proof widgets.",
+      "source": "https://apps.duda.co/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "AI Sections tool auto-generates new site sections (design, layout, copy, images) from a short prompt; AI Copilot conversational assistant can also help create new sites from the dashboard.",
+      "source": "https://www.duda.co/ai-stack",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI content creation tool generates contextual web copy, can adjust length/tone, translate, and fix grammar/spelling directly in the platform; powered via an OpenAI partnership, supporting 50+ languages with strongest performance in English.",
+      "source": "https://www.duda.co/features/ai-assistant-features",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": null,
+      "note": "Official AI feature pages emphasize copy generation, SEO metadata, alt text, and section generation; a dedicated native AI image-generation/editing tool (as distinct from stock image libraries like Unsplash/Shutterstock) was not clearly confirmed in the sources checked during this pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "AI SEO Assistant generates SEO metadata (titles/descriptions) for all site pages at once, plus AI-generated bulk image alt text and an 'AI Visibility' scoring feature for AEO/AI-search readiness.",
+      "source": "https://www.duda.co/product-updates/revolutionize-your-seo-optimization-with-the-new-ai-seo-assistant-plus-more-ai-updates",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Duda's 'AI Stack' spans AI Assistant (copy generation/editing/translation), AI Sections (prompt-to-section generation), AI SEO Assistant (bulk metadata and alt text), AI Visibility scoring for AI/answer-engine search, an AI-powered Custom Widget Builder, and AI Copilot (conversational dashboard assistant for site creation, permissions, and content-library management). Most generative features are OpenAI-powered and marketed specifically toward agencies operating at scale across many client sites.",
+      "source": "https://www.duda.co/ai-stack",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Two-tier system: Team members are organized into permission groups (predefined or custom) with dependency-aware permission toggles (e.g., SEO access requires Editor access); Client accounts are granted access per-site with granular permission levels ranging from full editing to restricted widget-content-only editing to HTML/CSS access.",
+      "source": "https://developer.duda.co/docs/access-permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "No explicit statement of real-time simultaneous multi-user editing (as opposed to sequential access and commenting) was found in the official documentation reached during this research pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Clients can be granted access to review sites before publishing, and can leave in-line comments directly in the editor for feedback, with email or Zapier notifications on new comments - a built-in review/approval loop between agency and client.",
+      "source": "https://www.duda.co/product-updates/add-clients-before-publishing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Clients can be given pre-publish access to review and comment on a live-editable preview of their site; this is presented as client review access to the unpublished site rather than a separately named, isolated staging environment distinct from production.",
+      "source": "https://www.duda.co/product-updates/add-clients-before-publishing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "Site Comments let clients and team members leave in-line feedback directly within the editor, with notifications via email or custom Zapier routines.",
+      "source": "https://www.duda.co/client-management",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "No dedicated site-activity/audit-log feature (recording who changed what and when, with API access) was confirmed in the official documentation reached during this research pass, unlike some competitors that explicitly advertise this at higher tiers.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email support on Basic/Team; priority support on Agency/White Label; 24/7 support and a dedicated account manager on Custom/Enterprise plans. Also: Duda Academy (courses/videos), a Help Center/knowledge base, and a network of vetted 'Duda Experts' for hire.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "24/7 support is listed specifically as a Custom/Enterprise-plan feature, not included on the self-serve Basic, Team, Agency, or White Label plans per the official pricing page.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: Duda maintains a structured support Help Center, a separate developer documentation site (developer.duda.co) with API references, and Duda Academy training content - solid and agency-oriented, though less unified/exhaustive than Webflow University's single-destination course library.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "No current official member/post count for a Duda community forum was found in the sources checked during this research pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "ISO 27001:2022 certified; GDPR-ready with EU-only hosting available in Frankfurt; no SOC 2 certification was found referenced on Duda's official security materials.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Site and customer data are physically dispersed across multiple cloud-computing zones and automatically backed up, per Duda's official security page.",
+      "source": "https://www.duda.co/website-builder/security",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No dedicated built-in accessibility checker/audit tool was found described on the official pages reached during this research pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native multi-language site creation with automatic Google Translate-based translation; adding a language creates a duplicate, editable translated version of the site under a language subdirectory.",
+      "source": "https://www.duda.co/features/multi-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Automatic machine translation (Google Translate) generates the initial translated copy, which is then manually editable per language; third-party apps (Weglot, Linguise) offer deeper translation-management workflows via integration.",
+      "source": "https://www.duda.co/features/multi-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Automatic language subdirectories (e.g., /es/) for geo-targeted URLs plus hreflang tag implementation are native; several third-party sources note the native hreflang implementation has limitations compared to dedicated translation-SEO apps, which is reflected as a caveat under seo.hreflang.",
+      "source": "https://www.duda.co/features/multi-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Right-to-left language layout support was not explicitly confirmed in the official multi-language documentation reached during this research pass (unlike Webflow, which explicitly documents automatic RTL support).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Duda's native Site Stats dashboard covers page visits, traffic sources, device/browser/OS breakdown, geolocation, and engagement (form/popup/Call-Us triggers) plus detailed form-submission conversion data, a full first-party analytics product built into the platform, distinct from a Google Analytics embed.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519232642583-Site-Dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Duda's own Privacy Settings documentation states that disabling tracking cookies stops native Site Stats collection, meaning the native analytics product is cookie-dependent, not cookieless by default; the article also discusses needing a cookie notification banner for EU visitors.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519925521431-Privacy-Settings",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "Session recording is available only via third-party App Store integrations (e.g., Squeaky, described by Duda's own blog as 'the first analytics tool available in Duda's app store' for this purpose), not as a native dashboard feature.",
+      "source": "https://blog.duda.co/privacy-friendly-analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "Heatmaps are delivered via App Store apps (e.g., Squeaky) rather than a native feature in the core editor/dashboard; no official Duda page describes a native heatmap tool.",
+      "source": "https://apps.duda.co/",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Editorial judgment: Duda gets real credit for automatic llms.txt on every published site, a dedicated AI Visibility Score/AEO dashboard tracking LLM mentions and AI-crawler visits, and automatic local-business schema synced to Google Business Profile, genuinely ahead of most builders on AI-search-specific tooling. However, canonical tags are locked and non-editable by site owners (Duda states it does not allow altering them, setting them automatically instead), and native structured data appears scoped mainly to LocalBusiness schema rather than comprehensive site-wide JSON-LD (Article, Product, FAQPage, etc.). No official claim of server-rendered, non-JS-wall architecture was found to justify 'strong'; the combination of strong AI-search tooling with a real canonical-control gap nets to 'partial'.",
+      "source": "https://www.duda.co/aeo",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Duda automatically generates and updates an llms.txt file for every published site at /llms.txt with no manual action required (Markdown format, lists pages with descriptions/URLs, excludes drafts and no-index pages); announced June 27, 2025.",
+      "source": "https://www.duda.co/product-updates/duda-is-prepping-your-sites-for-the-future-of-ai-search",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "Site owners can upload a custom file (including robots.txt) at the domain root via SEO/AEO Additional Settings, Duda's own documentation explicitly cites 'ChatGPT indexing rules' as a use case, meaning an owner could hand-write rules blocking GPTBot/ClaudeBot/PerplexityBot/Google-Extended/CCBot by user-agent. There is no dedicated UI with named per-bot toggles, so this is manual file-override control ('basic'), not a built-in granular per-crawler settings panel.",
+      "source": "https://support.duda.co/hc/en-us/articles/26519937500055-Site-Configuration-Files",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Duda officially offers a first-party MCP server (beta), built on Duda's Partner API, enabling AI tools like Claude to manage websites, content, blog posts, store data, analytics, and user accounts; documentation warns it can make permanent changes to live sites.",
+      "source": "https://developer.duda.co/docs/dudas-mcp",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Native Contact Form widget is built into the editor, and Duda's pricing page lists 'Form Submissions: Unlimited' across all plan tiers (Basic through Custom), with no plan gating on the core forms feature itself.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Duda has a built-in Membership feature (Simple Membership and a paid-tier Custom Access Membership) for gating standard pages/sections behind login with email/Google sign-up, positioned as a core platform feature rather than a pure third-party app. It is plan-gated to Agency/White Label/Custom tiers (not Basic/Team) and only works on standard pages/sections, not dynamic pages, store pages, or blog posts.",
+      "source": "https://www.duda.co/membership",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully hosted SaaS platform; all software, security patches, and infrastructure are managed by Duda with no plugin-style self-management burden on the site owner, consistent with the platform's repeated 'no additional effort required' framing for automatic optimization and AI-search rollouts.",
+      "source": "https://www.duda.co/product-updates/duda-is-prepping-your-sites-for-the-future-of-ai-search",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "No stated maximum number of sites per account. Basic and Team plans include 1 site; Agency and White Label include 4 sites bundled; additional sites cost $19/mo on Basic or $17/mo on Team/Agency/White Label with no hard cap, the standard pay-per-site agency model rather than a capped tier.",
+      "source": "https://www.duda.co/pricing",
+      "verified": "2026-07-09"
+    }
+  }
+}

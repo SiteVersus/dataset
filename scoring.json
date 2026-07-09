@@ -1,0 +1,411 @@
+{
+  "version": "0.1",
+  "updated": "2026-07-08",
+  "notes": "Point mappings referenced by the methodology page. Editorial attributes carry half weight within their category (cap per rubric). Null cells are excluded and the category weight renormalizes.",
+  "boolean_default": {
+    "true": 5,
+    "false": 0
+  },
+  "boolean_inverted": [
+    "pricing.renewal_pricing_differs"
+  ],
+  "unscored_attributes": [
+    "ai.notable",
+    "ecommerce.payment_gateways",
+    "ecommerce.platform_transaction_fee",
+    "ecommerce.product_limits",
+    "ecommerce.shipping_tax_tools",
+    "editor.model",
+    "extensibility.app_marketplace_size",
+    "extensibility.dev_framework",
+    "extensibility.native_integrations_notes",
+    "hosting.bandwidth_storage_limits",
+    "hosting.uptime_sla",
+    "overview.best_for",
+    "overview.launched",
+    "overview.license",
+    "overview.open_source",
+    "overview.pricing_url",
+    "overview.type",
+    "overview.vendor",
+    "ownership.export_formats",
+    "pricing.free_plan_limits",
+    "pricing.free_trial",
+    "pricing.remove_branding_tier",
+    "pricing.typical_total_cost_notes",
+    "seo.url_structure_constraints",
+    "support.accessibility_tooling",
+    "support.certifications",
+    "support.channels",
+    "support.community_size"
+  ],
+  "enum_scores": {
+    "design.responsive_control": {
+      "automatic": 2.5,
+      "breakpoint-editing": 4,
+      "full-control": 5
+    },
+    "design.custom_css": {
+      "yes": 5,
+      "plan-gated": 2.5,
+      "no": 0
+    },
+    "design.custom_js": {
+      "yes": 5,
+      "plan-gated": 2.5,
+      "no": 0
+    },
+    "editor.learning_curve": {
+      "low": 5,
+      "moderate": 2.5,
+      "steep": 0
+    },
+    "design.design_flexibility": {
+      "template-bound": 0,
+      "moderate": 2.5,
+      "unconstrained": 5
+    },
+    "seo.redirects_301": {
+      "yes": 5,
+      "plan-gated": 3,
+      "plugin": 2.5,
+      "no": 0
+    },
+    "seo.xml_sitemap": {
+      "automatic": 5,
+      "configurable": 4.5,
+      "plugin": 2.5,
+      "none": 0
+    },
+    "seo.structured_data": {
+      "automatic": 5,
+      "manual-json-ld": 3,
+      "plugin": 2.5,
+      "none": 0
+    },
+    "seo.hreflang": {
+      "native": 5,
+      "manual": 2.5,
+      "plugin": 2.5,
+      "no": 0
+    },
+    "content.custom_content_types": {
+      "native": 5,
+      "plugin": 2.5,
+      "no": 0
+    },
+    "content.content_api": {
+      "read-write": 5,
+      "read-only": 3,
+      "plugin": 2.5,
+      "none": 0
+    },
+    "ecommerce.native": {
+      "native": 5,
+      "plugin": 3,
+      "app-addon": 2.5,
+      "none": 0
+    },
+    "ecommerce.subscriptions_recurring": {
+      "yes": 5,
+      "plan-gated": 3,
+      "app": 2,
+      "no": 0
+    },
+    "ecommerce.multi_currency": {
+      "yes": 5,
+      "plan-gated": 3,
+      "app": 2,
+      "no": 0
+    },
+    "ecommerce.abandoned_cart": {
+      "yes": 5,
+      "plan-gated": 3,
+      "app": 2,
+      "no": 0
+    },
+    "ownership.content_export": {
+      "full": 5,
+      "partial": 2.5,
+      "none": 0
+    },
+    "ownership.design_export": {
+      "full": 5,
+      "partial": 2.5,
+      "none": 0
+    },
+    "ownership.lock_in_risk": {
+      "low": 5,
+      "moderate": 2.5,
+      "high": 0
+    },
+    "extensibility.custom_code_embed": {
+      "yes": 5,
+      "plan-gated": 2.5,
+      "no": 0
+    },
+    "collaboration.roles_permissions": {
+      "granular": 5,
+      "basic": 2.5,
+      "single-user": 0
+    },
+    "collaboration.approval_workflow": {
+      "native": 5,
+      "plugin": 2.5,
+      "no": 0
+    },
+    "collaboration.staging_preview": {
+      "staging-env": 5,
+      "preview-only": 2.5,
+      "none": 0
+    },
+    "support.docs_quality": {
+      "excellent": 5,
+      "good": 3,
+      "thin": 0
+    },
+    "support.backups_restore": {
+      "automatic": 5,
+      "manual": 2.5,
+      "plugin": 2.5,
+      "none": 0
+    },
+    "i18n.multilingual": {
+      "native": 5,
+      "app-plugin": 2.5,
+      "none": 0
+    },
+    "performance.image_optimization": {
+      "automatic": 5,
+      "manual": 2.5,
+      "no": 0
+    },
+    "performance.responsive_images": {
+      "automatic": 5,
+      "manual": 2.5,
+      "no": 0
+    },
+    "analytics.builtin": {
+      "native": 5,
+      "basic": 3,
+      "none": 0
+    },
+    "analytics.session_replay": {
+      "native": 5,
+      "app": 2,
+      "no": 0
+    },
+    "analytics.heatmaps": {
+      "native": 5,
+      "app": 2,
+      "no": 0
+    },
+    "content.forms": {
+      "native": 5,
+      "plan-gated": 3,
+      "app": 2,
+      "no": 0
+    },
+    "content.membership": {
+      "native": 5,
+      "plugin": 2.5,
+      "app": 2,
+      "no": 0
+    },
+    "ai.aeo_ready": {
+      "strong": 5,
+      "partial": 2.5,
+      "weak": 0
+    },
+    "ai.crawler_control": {
+      "granular": 5,
+      "basic": 2.5,
+      "no": 0
+    },
+    "hosting.update_burden": {
+      "managed": 5,
+      "hybrid": 2.5,
+      "self-managed": 0
+    },
+    "collaboration.multisite": {
+      "unlimited": 5,
+      "limited": 3,
+      "single": 0
+    }
+  },
+  "number_thresholds": {
+    "pricing.entry_monthly_usd": [
+      [
+        0,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        60,
+        1
+      ]
+    ],
+    "pricing.popular_monthly_usd": [
+      [
+        15,
+        5
+      ],
+      [
+        25,
+        4
+      ],
+      [
+        40,
+        3
+      ],
+      [
+        60,
+        2
+      ],
+      [
+        100,
+        1
+      ]
+    ],
+    "pricing.ecommerce_entry_monthly_usd": [
+      [
+        20,
+        5
+      ],
+      [
+        30,
+        4
+      ],
+      [
+        45,
+        3
+      ],
+      [
+        70,
+        2
+      ],
+      [
+        120,
+        1
+      ]
+    ],
+    "design.template_count": "0->0, <=24->1, <=99->2, <=499->3, <=1999->4, else 5",
+    "pricing.money_back_days": "0->0, <=6->1, <=13->2, <=29->3.5, else 5",
+    "performance.cwv_pass_rate": "value / 20 (0-100% maps to 0-5)"
+  },
+  "weights": {
+    "small-business": {
+      "pricing": 14,
+      "editor": 17,
+      "design": 11,
+      "hosting": 6,
+      "performance": 6,
+      "analytics": 4,
+      "seo": 11,
+      "content": 6,
+      "ecommerce": 6,
+      "ownership": 6,
+      "extensibility": 4,
+      "ai": 3,
+      "collaboration": 2,
+      "support": 3,
+      "i18n": 1
+    },
+    "blog-content": {
+      "pricing": 11,
+      "editor": 11,
+      "design": 8,
+      "hosting": 6,
+      "performance": 8,
+      "analytics": 4,
+      "seo": 17,
+      "content": 17,
+      "ecommerce": 2,
+      "ownership": 6,
+      "extensibility": 4,
+      "ai": 3,
+      "collaboration": 2,
+      "support": 1,
+      "i18n": 0
+    },
+    "portfolio": {
+      "pricing": 15,
+      "editor": 16,
+      "design": 20,
+      "hosting": 7,
+      "performance": 7,
+      "analytics": 3,
+      "seo": 6,
+      "content": 4,
+      "ecommerce": 2,
+      "ownership": 6,
+      "extensibility": 3,
+      "ai": 4,
+      "collaboration": 2,
+      "support": 5,
+      "i18n": 0
+    },
+    "online-store": {
+      "pricing": 8,
+      "editor": 10,
+      "design": 8,
+      "hosting": 6,
+      "performance": 7,
+      "analytics": 5,
+      "seo": 9,
+      "content": 3,
+      "ecommerce": 28,
+      "ownership": 5,
+      "extensibility": 6,
+      "ai": 2,
+      "collaboration": 2,
+      "support": 1,
+      "i18n": 0
+    },
+    "startup-marketing": {
+      "pricing": 6,
+      "editor": 8,
+      "design": 11,
+      "hosting": 8,
+      "performance": 9,
+      "analytics": 7,
+      "seo": 13,
+      "content": 7,
+      "ecommerce": 2,
+      "ownership": 6,
+      "extensibility": 9,
+      "ai": 5,
+      "collaboration": 5,
+      "support": 3,
+      "i18n": 1
+    },
+    "developer-headless": {
+      "pricing": 6,
+      "editor": 2,
+      "design": 2,
+      "hosting": 10,
+      "performance": 9,
+      "analytics": 3,
+      "seo": 8,
+      "content": 11,
+      "ecommerce": 2,
+      "ownership": 10,
+      "extensibility": 23,
+      "ai": 4,
+      "collaboration": 6,
+      "support": 2,
+      "i18n": 2
+    }
+  }
+}

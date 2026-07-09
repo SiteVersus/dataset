@@ -1,0 +1,721 @@
+{
+  "slug": "wix",
+  "name": "Wix",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Wix.com Ltd. (publicly traded, NASDAQ: WIX)",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2006,
+      "note": "Founded 2006 in Tel Aviv/Wilmington; site builder platform launched publicly 2006.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Core Wix Editor is a hosted, fully managed drag-and-drop site builder; Wix Studio is a separate, more advanced hosted-builder tier for agencies.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary SaaS; no source license (site not portable off Wix infrastructure).",
+      "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Small businesses and freelancers wanting an all-in-one hosted site with no server management",
+        "Service businesses needing built-in bookings/scheduling",
+        "Small-to-mid online stores via Wix Stores",
+        "Non-technical users who want AI-assisted site generation (Wix Harmony/Aria)",
+        "Agencies/freelancers building client sites (via Wix Studio)"
+      ],
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.wix.com/plans",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free forever plan, no credit card required.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "500 MB storage, 1 GB bandwidth, Wix-branded subdomain (no custom domain), Wix ads displayed on site, no ecommerce/payment acceptance.",
+      "source": "https://support.wix.com/en/article/about-storage-and-bandwidth",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No time-limited trial of paid plans; instead a permanent Free plan plus a 14-day money-back guarantee on new Premium/Studio plan purchases.",
+      "source": "https://support.wix.com/en/article/requesting-a-refund-for-a-premium-plan",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 17,
+      "note": "Light plan, annual billing monthly-equivalent. Site claimed a temporary 50% storewide promo at time of research (Core/Business/Elite discounted, Light unaffected); used standard listed price. Month-to-month billing runs higher (~$24/mo per Wix's own blog and independent trackers); Wix's own monthly-billing help article does not state the exact figure.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 39,
+      "note": "Business plan, marked \"RECOMMENDED\" on Wix's own pricing page; annual billing monthly-equivalent.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 29,
+      "note": "Core is the cheapest plan with \"Accept payments\" + \"Basic eCommerce\" per Wix's own plan comparison; Light cannot sell online.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Light (cheapest paid plan, $17/mo annual); all paid plans remove Wix ads/branding; only the Free plan shows Wix branding.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": null,
+      "note": "Could not verify from official sources whether renewal price differs from initial-term price; Wix's billing help article discusses billing mechanics but does not state a renewal price increase. A storewide 50% intro promo was active on Core/Business/Elite at time of research, which; if it does not apply at renewal; would mean renewal is higher than the promotional first-term price. Flagging for manual verification rather than guessing.",
+      "source": "https://support.wix.com/en/article/wix-billing-for-premium-plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 14,
+      "note": "14-day money-back guarantee on new Premium/Studio plan purchases (not renewals/upgrades); refund processing up to 45 business days.",
+      "source": "https://support.wix.com/en/article/requesting-a-refund-for-a-premium-plan",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Base plan often understates real cost: Wix Payments processing fees (2.9%+$0.30 US cards, 3.7%+$0.30 Amex, 3.49%+$0.49 PayPal) apply on top of the plan; domain renewal after the included first-year voucher; many premium App Market apps (email marketing tiers, advanced booking/POS add-ons) carry their own subscription fees; custom code/JS requires a paid plan with a connected domain.",
+      "source": "https://support.wix.com/en/article/wix-payments-service-fees",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "freeform-canvas",
+      "note": "Absolute-positioning drag-and-drop within a page/section structure; Wix itself describes it as not 100% freeform (elements can be pinned/stacked in sections), sitting between true freeform and strict section-based builders like Squarespace. Wix Studio uses a distinct CSS Grid/Flexbox responsive model.",
+      "source": "https://support.wix.com/en/article/wix-studio-about-the-studio-editor",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "source": "https://support.wix.com/en/article/wix-editor-editing-your-site-on-your-mobile-device",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Site History records every save/publish with timestamp and editor's email; restore is available but incomplete (see support.backups_restore).",
+      "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Editor autosaves drafts; explicit Save/Publish actions also create Site History checkpoints.",
+      "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Wix Owner app (iOS/Android) and mobile browser editing exist, but only for static pages/elements; dynamic content requires desktop, and sites built in Wix Studio's Studio Editor cannot be edited via the mobile app.",
+      "source": "https://support.wix.com/en/article/wix-editor-editing-your-site-on-your-mobile-device",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Official Wix position: \"It is not currently possible to change your site's template, even if you haven't added any content.\" Workaround is building a new site and manually copy/pasting elements across browser tabs; Wix Stores data and premium apps do not carry over automatically. This is a known, confirmed limitation.",
+      "source": "https://support.wix.com/en/article/switching-your-site-template",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: drag-and-drop plus AI site generation (Wix Harmony/Aria) make first-site setup fast for non-technical users; the freeform canvas can get fiddly for pixel-precise layout, and Velo (custom code) adds real complexity for advanced use, but the median small-business user is productive within an hour.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 900,
+      "note": "Wix's own live marketing nav states \"900+ website templates\" (checked directly, July 2026), but a separate official Help Center article states \"2000+ website templates\"; an unresolved discrepancy in Wix's own materials. Reporting the figure from the current live pricing/nav page; flag for periodic re-check.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Upload TTF/OTF/WOFF/WOFF2, recommended under 4MB for performance.",
+      "source": "https://support.wix.com/en/article/wix-editor-uploading-and-using-your-own-fonts",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Standard Wix Editor gives a simpler desktop/mobile toggle (mobile edited separately, cascades less granularly). True multi-breakpoint editing (3 default + up to 3 custom breakpoints, cascading rules) is a Wix Studio feature, not standard Wix Editor.",
+      "source": "https://support.wix.com/en/article/studio-editor-designing-across-breakpoints",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "No global stylesheet editor; custom CSS is only reachable indirectly via sandboxed HTML iframe/Custom Code embeds, which require a paid plan with a connected custom domain.",
+      "source": "https://support.wix.com/en/article/wix-editor-embedding-custom-code-on-your-site",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Custom JavaScript embeds require a paid Premium plan with a connected domain and no Wix ads; code runs sandboxed in an iframe with no direct DOM access to the rest of the page.",
+      "source": "https://support.wix.com/en/article/wix-editor-embedding-custom-code-on-your-site",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Standard Wix Editor has built-in element animations/effects; Wix Studio adds a fuller custom click/hover interaction builder.",
+      "source": "https://support.wix.com/en/article/studio-editor-creating-a-custom-click-or-hover-interaction",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Site-wide theme/color palette and font-pairing controls exist in the Wix Editor; Wix Studio adds a more formal design-token system.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment: freeform positioning inside sections gives more visual control than strict block/section builders, but the platform still constrains developers relative to code-first tools, and true fine-grained responsive control is reserved for the separate Wix Studio product.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Wix sites are tightly bound to Wix's proprietary infrastructure; official support confirms it is not possible to export or host a Wix Editor site elsewhere.",
+      "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Wix describes \"multi-cloud hosting\" across AWS, Google Cloud, Fastly, and Wix's own data centers with 200+ CDN nodes globally.",
+      "source": "https://support.wix.com/en/article/about-the-wix-servers",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.99% stated server up-time (described as an operating target, not a contractual SLA with credits).",
+      "source": "https://support.wix.com/en/article/about-the-wix-servers",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Free: 500MB storage / 1GB bandwidth. Light: 2GB storage. Core: 50GB storage. Business: 100GB storage. Business Elite: unlimited storage. All paid (Premium) plans include unlimited bandwidth.",
+      "source": "https://support.wix.com/en/article/about-storage-and-bandwidth",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No static HTML/asset export of the built site; only structured data (products, contacts, blog posts, CMS collections) can be exported as CSV.",
+      "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Wix is a fully hosted SaaS platform; there is no underlying server, plugin, or core software for the site owner to patch or update. Wix's own hosting page states site owners \"don't need to worry about the complexities of web hosting; we handle it all for you.\"",
+      "source": "https://support.wix.com/en/article/wix-site-hosting",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 82.7,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 82.7% of 279,543 origins with good CWV (desktop 87.2%, mobile 80.7%). Report technology name: 'Wix'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Wix&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Wix Media Manager auto-optimizes uploads: images are automatically converted to AVIF on the live site (roughly 50% smaller than WebP) with no owner action needed; compression is automatic on upload.",
+      "source": "https://support.wix.com/en/article/site-performance-optimizing-your-media",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Wix auto-converts images to AVIF on the live site for smaller file sizes and serves them through its image CDN sized to the display container (bounding-box based sizing in the Studio Editor). No explicit official documentation of a full srcset/sizes attribute set or LQIP/blur-up placeholder technique was found, so this is scored automatic based on confirmed automatic format conversion and CDN-driven delivery rather than a fully itemized responsive-images spec.",
+      "source": "https://support.wix.com/en/article/site-performance-optimizing-your-media",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "source": "https://www.wix.com/performance/guide-cwv",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No official documentation found giving site owners direct cache-control configuration; caching is handled automatically by Wix's platform/CDN with no owner-facing controls identified.",
+      "source": "https://support.wix.com/en/article/about-the-wix-servers",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Wix Analytics is a full first-party dashboard in the site's Analytics section covering Traffic, Sales, and Behavior overviews, real-time visitors, and campaign/traffic-source tracking; not a third-party bolt-on.",
+      "source": "https://support.wix.com/en/article/about-wix-analytics-reports",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Wix Analytics relies on Analytics cookies that require visitor consent via a cookie banner; Wix's own docs state traffic from visitors who have not accepted cookies (or who use certain ad blockers) will not appear in reports, so it is cookie-based and consent-gated, not cookieless by default.",
+      "source": "https://support.wix.com/en/article/wix-analytics-about-your-traffic-reports",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session-replay/recording feature found in Wix's own Analytics docs; available only via third-party App Market apps (e.g. Microsoft Clarity, TWIPLA, Mouseflow).",
+      "source": "https://www.wix.com/app-market/web-solution/microsoft-clarity",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmap feature found in Wix's own Analytics docs; heatmaps are only available via third-party App Market apps (e.g. Microsoft Clarity, TWIPLA), same pattern as session replay.",
+      "source": "https://www.wix.com/app-market/web-solution/microsoft-clarity",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "source": "https://support.wix.com/en/article/customizing-your-seo-settings-1420929",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "source": "https://support.wix.com/en/article/customizing-your-seo-settings-1420929",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Blog posts, store products, and dynamic-page items are forced under fixed path prefixes (e.g., /post/, /product-page/) set by the app; these prefixes are not freely removable on the standard Wix Editor, a commonly cited SEO sore spot versus fully custom URL structures.",
+      "source": "https://www.wix.com/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Built-in 301 Redirect Manager; single or bulk (import up to 500 URLs at once, export CSV of existing redirects).",
+      "source": "https://www.wix.com/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Editable per-page and per-post canonical tags in the Advanced SEO tab; Wix sets a default canonical automatically.",
+      "source": "https://support.wix.com/en/article/changing-the-canonical-tags-for-your-sites-pages",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Auto-generated, editable robots.txt with a dedicated Robots.txt Editor for custom directives; Wix Customer Care won't support custom edits, and mistakes can hurt indexing.",
+      "source": "https://support.wix.com/en/article/editing-your-sites-robotstxt-file",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "source": "https://support.wix.com/en/article/choosing-a-premium-plan",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Auto-generates JSON-LD for common types (products, events, LocalBusiness from Business Info, blog posts via optional AI-generated schema); also supports manual/custom JSON-LD overrides; effectively both automatic and manual.",
+      "source": "https://support.wix.com/en/article/adding-structured-data-markup-to-your-sites-pages-2546962",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "Wix Multilingual automatically adds hreflang and x-default tags to multilingual site pages.",
+      "source": "https://support.wix.com/en/article/wix-multilingual-optimizing-seo-settings-for-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "source": "https://support.wix.com/en/article/customizing-your-seo-settings-1420929",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page robots meta tag (index/noindex) editable; Wix auto-applies noindex to certain low-value pages like blog archive/tag pages.",
+      "source": "https://support.wix.com/en/article/using-the-robots-meta-tag",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "source": "https://www.wix.com/seo",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Wix Blog app: categories, tags, author profiles, comments, scheduling, member subscriptions.",
+      "source": "https://support.wix.com/en/managing-your-posts",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Wix CMS (formerly Content Manager) lets you build custom collections (Content, Catalog, Category types) with custom field types, indexes, and CSV import/export; no plugin needed.",
+      "source": "https://support.wix.com/en/article/cms-content-management-system-an-overview",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog supports categories and tags; CMS collections support category-collection relationships.",
+      "source": "https://support.wix.com/en/managing-your-posts",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Wix Blog scheduling lets you set posts to auto-publish at a future date/time.",
+      "source": "https://support.wix.com/en/article/wix-blog-scheduling-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Site History covers pages/design; restore is incomplete for orders/blog comments/CMS data (see support.backups_restore).",
+      "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Blog app supports author profiles and roles including blog editor, blog writer, and guest writer.",
+      "source": "https://support.wix.com/en/managing-roles-permissions",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Every Wix site includes an RSS feed; blog RSS feed caps at the 20 most recent posts.",
+      "source": "https://support.wix.com/en/article/wix-blog-request-displaying-more-than-20-blog-posts-in-an-rss-feed",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Wix Data API (via Velo/SDK) gives full read-write programmatic access to CMS collections, plus External Database Connections to bridge to non-Wix databases.",
+      "source": "https://dev.wix.com/docs/velo/apis/wix-data-v2/introduction",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Wix Forms is a built-in, no-app-install form builder (templates or build-your-own, conditional logic, multi-page forms, spam filtering, real-time submissions in the dashboard); the Free plan caps form creation at 4 forms, paid plans remove the cap, so it is native but plan-limited in volume rather than plan-gated in availability.",
+      "source": "https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-form-on-your-site",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Wix Members Area is a built-in feature (not a third-party plugin) for gated, login-only pages and content, free to add on any plan; connecting a Pricing Plans paywall to charge for membership access requires a Business or higher plan, but the gating mechanism itself is native.",
+      "source": "https://support.wix.com/en/article/site-members-about-the-members-area",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Wix Stores is a built-in ecommerce module, not a bolt-on plugin; requires Core plan or above to accept payments.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No official plan-tiered product cap found; platform-wide limit is up to 50,000 products (manual or CSV upload), up to 1,000 variants per product, up to 6 product options per product, up to 100 choices per option.",
+      "source": "https://support.wix.com/en/article/wix-stores-limits-recommended-guidelines",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Wix does not charge its own platform cut on sales; standard Wix Payments processing fees apply instead (see pricing.typical_total_cost_notes and ecommerce.payment_gateways).",
+      "source": "https://support.wix.com/en/article/wix-payments-service-fees",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Wix Payments (native) plus 80+ third-party gateways (PayPal, Stripe, etc.) via the App Market. Wix Payments US fees: cards (excl. Amex) 2.9%+$0.30; Amex 3.7%+$0.30; PayPal 3.49%+$0.49; cross-border +1.5%; currency conversion +1%.",
+      "source": "https://support.wix.com/en/article/wix-payments-service-fees",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Digital product sales supported (downloads), but note: product subscriptions cannot be created for digital products, only physical ones.",
+      "source": "https://support.wix.com/en/article/wix-stores-request-creating-subscriptions-for-digital-products",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Native recurring payments via Wix Stores subscriptions (physical products only) and the Pricing Plans app (services/memberships, any recurring cadence); requires a payment method that supports recurring billing.",
+      "source": "https://support.wix.com/en/article/accepting-recurring-payments",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Native multi-currency selling supported as part of Wix's global-selling toolset.",
+      "source": "https://www.wix.com/blog/what-is-wix-ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Wix POS via Mobile POS app, Desktop POS, and Wix POS Go card reader hardware, managed from the same dashboard as the online store.",
+      "source": "https://support.wix.com/en/using-pos-solutions",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Native automated abandoned-cart recovery emails built into Wix Stores.",
+      "source": "https://support.wix.com/en/article/wix-stores-setting-up-and-managing-abandoned-carts",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Native shipping rate rules (flat rate, weight/price-based, real-time carrier rates on higher plans) and automatic tax calculation by region; deeper compliance (e.g., Avalara-grade tax) available via App Market apps.",
+      "source": "https://www.wix.com/plans",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Structured content (products, contacts, blog posts, CMS collections) exportable as CSV; no export of full page/site design, layout, or code.",
+      "source": "https://support.wix.com/en/article/cms-formerly-content-manager-exporting-content-from-your-collection",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "CSV only (UTF-8 encoding); contacts additionally support Regular/Google/Outlook CSV variants. No HTML, XML, or site-package export format.",
+      "source": "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Confirmed no mechanism to export the built site (design, layout, code) to run elsewhere.",
+      "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains registered/transferred via Wix (or connected external domains) can generally be transferred out subject to standard registrar rules; the free 1-year domain voucher only applies to a new registration through Wix.",
+      "source": "https://support.wix.com/en/article/purchasing-a-yearly-premium-plan",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "Site cannot run off Wix's infrastructure; this is a defining architectural constraint of the platform.",
+      "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Wix Data API / SDK gives full programmatic read-write access to CMS collections and much of the business data (products, bookings, etc.) via REST and Velo; but this accesses structured data, not the visual/design layer.",
+      "source": "https://dev.wix.com/docs/velo/apis/wix-data-v2/introduction",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: no self-hosting, no design/site export, forced app-based URL prefixes, and no safe template migration path (confirmed above) combine to make Wix one of the higher lock-in hosted builders; comparable to Squarespace, higher than platforms offering full data/theme export (e.g., Shopify's data exports, WordPress).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Wix App Market: commonly cited as 500+ to 800+ apps across current sources; no single current official count found stated as of this research (Wix's own App Market landing copy does not state an exact number).",
+      "source": "https://www.wix.com/app-market",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Wix REST APIs and the Wix JavaScript SDK (successor to many Velo APIs) expose business management, CMS/Data, ecommerce, bookings, and more.",
+      "source": "https://dev.wix.com/docs/build-apps/develop-your-app/api-integrations/about-wix-apis",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Wix Automations support a \"Webhook Received\" trigger (inbound) and can trigger outbound webhooks/events for apps; native Zapier integration is trigger-only from the no-code side (Wix → Zapier), with bidirectional flows requiring Velo code or the Automations webhook trigger.",
+      "source": "https://dev.wix.com/docs/build-apps/develop-your-app/api-integrations/events-and-webhooks/about-webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "source": "https://support.wix.com/en/article/wix-editor-embedding-custom-code-on-your-site",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Velo by Wix (proprietary JavaScript-based dev environment: frontend code, backend serverless functions, Wix Data API) plus a newer Wix JavaScript SDK intended to gradually replace many Velo APIs; not a standard open framework (not React/Vue/etc. natively).",
+      "source": "https://dev.wix.com/docs/velo",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": null,
+      "note": "Could not confirm an official standalone CLI for the core Wix Editor from official docs in this research pass; Wix Studio/dev tooling has local development support, but a clear CLI equivalent for the standard consumer Editor was not verified. Flagging null rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Official Zapier app exists (Wix triggers + Webhooks by Zapier for bidirectional flows); Make.com integration also exists via Wix's App Market/webhooks, though not independently verified to the same depth in this pass.",
+      "source": "https://zapier.com/apps/wix/integrations/webhook",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Deep native integrations for Google (Analytics, Search Console, Business Profile), Meta/Instagram/Facebook, Mailchimp (blog RSS-to-email), PayPal/Stripe payment gateways, and dozens of shipping/tax/marketing apps via the App Market.",
+      "source": "https://www.wix.com/app-market",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Wix Harmony (2026 flagship AI builder) with Aria AI agent: generates full sites from a natural-language prompt, can restructure layouts and configure business tools conversationally (\"vibe coding\" blended with drag-and-drop).",
+      "source": "https://www.wix.com/blog/what-is-the-wix-ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI Text Creator generates titles, blog posts, About pages, and AI product-description tool writes SEO copy from product name + attributes.",
+      "source": "https://www.wix.com/blog/what-is-the-wix-ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI image creator (text-to-image), background removal, object erasing, resolution/upscaling.",
+      "source": "https://www.wix.com/blog/what-is-the-wix-ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "AI-generated structured data (JSON-LD) for blog posts is an explicit official feature; broader AI SEO pattern/meta-tag assistance is part of the SEO toolset.",
+      "source": "https://support.wix.com/en/article/using-ai-generated-structured-data-for-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Wix Harmony/Aria is the most conversational full-site AI generation among mainstream hosted builders as of mid-2026; can restructure layout and site settings via chat, not just generate initial copy/images. Caveat: AI-generated output (design, copy, schema) still requires human review; Wix does not publish independent accuracy/quality benchmarks for these tools.",
+      "source": "https://www.wix.com/blog/what-is-the-wix-ai-website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Editorial judgment. In favor: Wix has used server-side rendering for the initial page load since 2020 (confirmed in Wix's own SEO docs), so AI/answer-engine crawlers receive fully rendered HTML rather than a JS shell; automatic JSON-LD structured data on products, events, and blog posts; editable canonical tags and robots directives; Wix has also shipped an automatic llms.txt file and its own AEO/GEO tooling (SEO & GEO dashboard). Against: llms.txt is only rolling out to a subset of sites (confirmed still gradually expanding, not universal) and requires a paid plan with a connected custom domain; forced app-based URL prefixes (/post/, /product-page/) and historically JS-heavy architecture leave some rendering and crawl-budget risk versus static-HTML-first platforms. Net: solidly ahead of where Wix was pre-2020, but not yet a best-in-class, fully-automatic AEO story for every site.",
+      "source": "https://www.wix.com/seo/learn/wix-seo-guide",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Wix automatically generates and maintains an llms.txt file, editable in the SEO & GEO dashboard; however availability is still rolling out gradually and requires the site to be upgraded with a connected custom domain and search indexing enabled, so it is not yet universal across all sites/plans.",
+      "source": "https://support.wix.com/en/article/understanding-your-sites-llmstxt-file",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "No dedicated per-bot UI toggle for AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot); control is via the same editable Robots.txt Editor used for search engine crawlers, where owners manually add allow/disallow directives per user-agent. Wix's own guidance also notes some AI crawlers ignore robots.txt entirely and that blocking them can break Wix's own NLWeb/AI-agent functionality.",
+      "source": "https://support.wix.com/en/article/blocking-ai-crawlers-from-your-site",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Wix officially ships and maintains a Model Context Protocol server (open-sourced on GitHub) that connects AI coding assistants like Claude, Cursor, and Windsurf to Wix's developer platform and business APIs (CMS, inventory, bookings, checkout, etc.); free to use for development, with a Premium plan needed for live business operations like accepting payments.",
+      "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+      "verified": "2026-07-09"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Manage Roles page with an owner role, general management roles, app-specific roles (e.g., blog editor/writer/guest writer), and fully custom roles built from a permissions list.",
+      "source": "https://support.wix.com/en/managing-roles-permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "Could not confirm true simultaneous multi-user concurrent editing (two people editing the same page at once) for the standard Wix Editor from official docs; collaborator roles/invitations are confirmed, but real-time co-editing was not verified either way in this pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native formal editorial approval/publish-workflow step was found in official docs for the standard Editor (roles control who CAN edit/publish, not a review-and-approve gate before publishing).",
+      "source": "https://support.wix.com/en/managing-roles-permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Standard Editor has Preview mode before Publish, plus Site History for rollback; this is preview/draft-vs-live, not a separate persistent staging environment/URL. (BrightSite-style dedicated staging sites are not a confirmed core Wix Editor feature.)",
+      "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": null,
+      "note": "Could not confirm in-editor commenting/annotation on the standard Wix Editor from official docs in this pass (distinct from Wix Studio's Feedback/comments tooling, which may differ). Flagging null pending direct verification.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Site History functions as an audit trail: every save/publish is timestamped and attributed to the collaborator's email.",
+      "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "A single Wix account can hold unlimited sites, and there is no limit on the number of Premium/Studio plans purchased under one account, but each individual site requires its own separate paid plan; Wix's own docs state \"a site plan cannot be used for multiple sites\" and each site to be upgraded needs its own Premium or Studio plan. One subscription does not cover multiple separate sites.",
+      "source": "https://support.wix.com/en/article/number-of-sites-associated-with-a-premium-plan",
+      "verified": "2026-07-09"
+    },
+    "support.channels": {
+      "value": "Chat, callback-based phone support, and email; no direct-dial public phone number; you request a callback from the account dashboard.",
+      "source": "https://support.wix.com/en/article/contacting-wix-customer-care-for-support",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "note": "24/7 English-language chat and callback phone support; other languages have more limited hours.",
+      "source": "https://support.wix.com/en/article/contacting-wix-customer-care-for-support",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: extensive, well-organized Help Center and separate Velo/dev docs, but this research surfaced at least one internal inconsistency (template count stated as both \"900+\" and \"2000+\" in different official pages), which caps it below \"excellent.\"",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Large: official Wix Studio/Partners community forums, an extensive Help Center, active third-party ecosystem (agencies, YouTube tutorials, App Market developers); no official single membership figure found.",
+      "source": "https://forum.wixstudio.com",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2 Type 2, PCI DSS Level 1, ISO 27001, ISO 27017, ISO 27018, ISO 27701; also states GDPR, CCPA, and LGPD compliance.",
+      "source": "https://www.wix.com/trust-center/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "Site History lets you view/restore prior saved or published versions, but restoring erases changes made after that version, some components don't revert, and it does NOT recover form submissions, blog comments, or store orders placed after that version; so it's a manual, partial restore rather than a full automatic backup system.",
+      "source": "https://support.wix.com/en/article/restoring-a-saved-version-of-your-site",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Built-in Accessibility Wizard (Wix Editor and Studio Editor): scans for issues (missing alt text, color contrast, heading structure), guides fixes against WCAG 2.2, free of charge; plus a separate Accessibility Monitor for ongoing checks.",
+      "source": "https://support.wix.com/en/article/accessibility-about-the-accessibility-wizard-5119725",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Wix Multilingual is a built-in feature (not a third-party app) for managing multiple language versions of a site.",
+      "source": "https://support.wix.com/en/article/wix-multilingual-an-overview",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Wix Multilingual includes tools to manage and track translation status per language; AI-assisted translation options exist within the feature.",
+      "source": "https://support.wix.com/en/article/wix-multilingual-an-overview",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-language SEO settings plus automatic hreflang/x-default tags on multilingual pages.",
+      "source": "https://support.wix.com/en/article/wix-multilingual-optimizing-seo-settings-for-multilingual-sites",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Wix supports RTL languages (e.g., Hebrew, Arabic) including RTL-specific editor and site behavior, consistent with Wix's own Israeli-market roots.",
+      "source": "https://support.wix.com/en/article/wix-multilingual-an-overview",
+      "verified": "2026-07-08"
+    }
+  }
+}

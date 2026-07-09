@@ -1,0 +1,746 @@
+{
+  "slug": "carrd",
+  "name": "Carrd",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Carrd (AJ, sole developer/operator)",
+      "note": "Independently run by its creator AJ (handle ajlkn); a small two-person team per the maker's own public interviews, no separate corporate entity name published in official docs/terms.",
+      "source": "https://carrd.co/docs/general/terms",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2016,
+      "note": "Built starting 2015, publicly launched 2016 per the maker's own retrospective site.",
+      "source": "https://themakingof.carrd.co/",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Fully hosted, proprietary one-page (and simple multi-page) site builder; not a CMS in the blogging/collections sense.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://carrd.co/docs/general/terms",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS",
+      "note": "Terms of Use: technology/software are Carrd's property; users may not copy, modify, reverse engineer, or access source code. Users get a limited license to use the service, not the software itself.",
+      "source": "https://carrd.co/docs/general/terms",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Single-page landing pages and link-in-bio pages",
+        "Personal profile/portfolio sites",
+        "Pre-launch/coming-soon and waitlist pages",
+        "Simple lead-capture or signup pages",
+        "Lightweight product/event pages needing a Stripe/Gumroad/PayPal buy button, not a full store"
+      ],
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://carrd.co/pro",
+      "source": "https://carrd.co/pro",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free 'Basic' tier: build and publish up to 3 sites on a .carrd.co subdomain, with 'Made with Carrd' branding and reduced media/element limits.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Up to 3 sites, published only to a .carrd.co subdomain (no custom domain), forced 'Made with Carrd' badge, no forms, no widgets, no analytics, no custom meta tags, standard (not premium) image/video quality, and a lower per-site element cap than paid tiers.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "7-day free trial of a subset of Pro features (custom domain + SSL, forms with Mailchimp/Kit/ActiveCampaign, Zapier/Make/n8n/Airtable forms, Stripe/PayPal/Gumroad/Typeform widgets, branding removal, premium templates, up to 150 elements/site, analytics, custom meta tags). No credit card required.",
+      "source": "https://carrd.co/docs/pro/trial",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 1.58,
+      "note": "Pro Standard is the cheapest tier with a custom domain, at $19/year billed annually (Carrd bills yearly only, no monthly plan) = ~$1.58/mo equivalent. Pro Lite ($9/yr, ~$0.75/mo) is cheaper but has NO custom domain support, so it doesn't qualify for this schema field.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 1.58,
+      "note": "Pro Standard ($19/year = ~$1.58/mo) is the tier most Carrd users need and is explicitly marketed as the 'Most Popular' plan: custom domain, forms (Mailchimp/Sendy etc.), widgets (Stripe/PayPal/Gumroad/Typeform/Facebook), analytics, meta tags, locally-served fonts. All Carrd billing is annual only.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Carrd has no native ecommerce/cart/checkout plan tier. Selling requires embedding a third-party widget (Stripe Checkout, Gumroad, PayPal, Lemon Squeezy) on Pro Standard ($19/yr) or higher; there is no Carrd-billed 'ecommerce plan' price to report.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Pro Lite ($9/year, billed annually, ~$0.75/mo equivalent); the cheapest paid tier removes the 'Made with Carrd' badge, though it still lacks custom domain and forms.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an introductory-vs-renewal price gap; Carrd's published Pro Lite/Standard/Plus prices ($9/$19/$49 per year) are flat annual subscription prices, not promotional first-term pricing.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No official refund/money-back policy window found on Carrd's pricing, plans, or terms-of-use docs; not stated either way in the Terms of Use page reviewed.",
+      "source": "https://carrd.co/docs/general/terms",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Carrd itself is unusually cheap ($9-$49/year, no monthly option), but real total cost depends on what you connect: Stripe/PayPal/Gumroad take their own transaction fees on any sales since Carrd has no native checkout; Zapier/Make/n8n/Airtable (Pro Plus form feature) are separately priced services; a custom domain must be bought from a registrar (Carrd doesn't sell domains). Site download/export requires Pro Plus ($49/yr).",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Sites are built from stacked sections (and elements within them) via a visual left-panel/canvas builder, not a fully freeform canvas and not a rigid block library like WordPress Gutenberg.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Sections and elements can be reordered via drag-and-drop in the builder.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text and elements are edited by clicking directly on them in the live preview canvas.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "No version history / revision rollback feature documented anywhere in Carrd's official docs (Sites or Building sections); only in-session undo within the current editing session is implied, not a saved history.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Changes save automatically while editing in the dashboard; a separate explicit 'Publish' step is required to push saved changes live.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native iOS/Android app for editing sites; Carrd is browser-based only (though its own editor is responsive).",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Templates/starting points are a one-time starting layout, not a live theme; there is no documented feature to swap a built site's template afterward without manually rebuilding sections.",
+      "source": "https://carrd.co/build",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment. Carrd is explicitly designed as the simplest mainstream site builder: one core interaction model (sections and elements), no separate design/content modes, and most users are live within minutes per its own marketing and the founder's own account of its positioning versus Squarespace/Wix.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08",
+      "editorial": true
+    },
+    "design.template_count": {
+      "value": 318,
+      "note": "Total starting points shown on the official template picker (carrd.co/build), spanning Profile, Landing, Portfolio, Form, and Sectioned categories plus a Blank option. Free accounts can only use a subset; premium templates require Pro Lite+.",
+      "source": "https://carrd.co/build",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Built-in library served via Google Fonts API; Pro Standard+ can toggle 'Serve fonts locally.' Fully custom (non-Google) font files require a workaround via the Embed element and an externally hosted font file/CSS @font-face, not a direct upload.",
+      "source": "https://carrd.co/docs/sites/serving-fonts-locally",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Carrd sites are responsive by default with limited manual breakpoint-level tuning (e.g., hide-on-mobile toggles on some elements); it is not a full breakpoint-editing system like Webflow's Designer.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "Custom CSS is added via the Embed element (HTML/CSS/JS), which requires Pro Standard or higher.",
+      "source": "https://carrd.co/docs/building/embedding-custom-code",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Custom JavaScript is added via the same Embed element, requiring Pro Standard or higher.",
+      "source": "https://carrd.co/docs/building/embedding-custom-code",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Built-in element-level animation/transition options (e.g., slideshow/animated elements) exist in the builder, though it's not a full timeline-based interaction/animation tool like Webflow's or Framer's.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Carrd supports 'Shared Styles' that apply a style definition across multiple elements/sections site-wide.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment. Sections/elements give real layout and style control (colors, spacing, custom CSS/JS on Pro Standard+), well beyond a rigid template-bound builder, but the one-page, section-stacking paradigm and lack of a true freeform/absolute-position canvas cap it well short of Webflow/Framer-level unconstrained design.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08",
+      "editorial": true
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "All Carrd sites (free and paid) are hosted by Carrd; there is no self-hosted deployment path while live on the platform.",
+      "source": "https://carrd.co/docs/sites/using-a-custom-domain",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "No self-hosted/open-source version of Carrd exists; the only 'take it elsewhere' path is the Pro Plus static HTML/CSS/JS download, after which the site is no longer connected to or re-uploadable to Carrd.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": null,
+      "note": "Carrd's docs don't explicitly name a CDN provider or confirm CDN-backed asset delivery; unverifiable from official sources reviewed.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "SSL is provided automatically for both .carrd.co subdomains and connected custom domains.",
+      "source": "https://carrd.co/docs/sites/using-a-custom-domain",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or guarantee found in Carrd's official docs or terms.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "No published hard bandwidth/storage caps in the plan comparison; limits instead take the form of per-plan site counts (3/10/25 sites) and per-file upload size caps (Pro Lite+: images/GIFs up to 16MB, videos up to 64MB per docs-derived plan comparison).",
+      "note": "Exact upload size figures corroborated by search-derived Pro Lite feature summary; official docs page (carrd.co/docs/pro/plans) confirms tiered site counts but bandwidth is not a named line item, implying no separate bandwidth metering.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Pro Plus ($49/yr) or higher can download a site as a ZIP of unminified HTML/CSS/JS. Elements requiring Carrd's platform (notably forms) are visibly present but non-functional in the export, and the export cannot be re-uploaded to Carrd.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": null,
+      "note": "Queried https://cdn.httparchive.org/v1/cwv?technology=Carrd&geo=ALL&rank=ALL directly (and lower-cased 'carrd') on 2026-07-08: both return an empty JSON array for every month, meaning Carrd is not a tracked technology in HTTP Archive's CWV Technology Report (verified the API itself works and returns full monthly data through 2026-05 for other technologies, e.g. Wix, using the same query shape). No combined pass rate, split, or origins count can be reported.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Carrd&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "no",
+      "note": "Carrd's Pro features page documents image handling only as raw upload size/quality allowances (up to 16MB uploads on Lite and higher, bigger/higher-quality images on higher tiers) with no mention of compression, format conversion, or automatic optimization anywhere in the docs.",
+      "source": "https://carrd.co/docs/pro/features",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "no",
+      "note": "Carrd's documentation contains no mention of automatic srcset generation, responsive image sets, modern format conversion, or LQIP placeholders; only manual image and background upload elements are documented.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "No official Carrd documentation found confirming or denying lazy-loading of images/media.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No cache-control settings exposed to site owners in Carrd's Publish/Settings docs (no headers, CDN cache purge, or TTL controls documented).",
+      "source": "https://carrd.co/docs/sites",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Site title and description are set/edited any time from Publish, available on all plans including free.",
+      "source": "https://carrd.co/docs/sites/changing-a-title-and-description",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Redirects (Pro Plus) and section anchor/URL naming are configurable; the base published URL is the chosen .carrd.co subdomain or custom domain, which is fully owner-set.",
+      "source": "https://carrd.co/docs/sites/setting-up-redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Carrd is fundamentally a one-page (single scrolling URL) builder; 'pages' are in-page anchor sections (#section), not separate crawlable URLs, unless the owner manually builds a multi-site link structure or uses Pro Plus redirects to map slash-paths to sections/external URLs.",
+      "source": "https://carrd.co/docs/sites/setting-up-redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plan-gated",
+      "note": "Redirects (all served as true 301s, with wildcard/path-substitution support) require Pro Plus or higher.",
+      "source": "https://carrd.co/docs/sites/setting-up-redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Pro Plus includes explicit 'canonical URL' configuration per the official Pro features/plans documentation.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt (and ads.txt and other supporting site files) can be directly edited via Dashboard > Sites > Manage > Files, but only on Pro Plus or higher.",
+      "source": "https://carrd.co/docs/sites/customizing-site-files",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Every site (including free-tier) automatically gets a standards-compliant sitemap.xml (with Google's image/video extensions) at /sitemap.xml, no configuration required.",
+      "source": "https://carrd.co/docs/sites/setting-up-a-sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No built-in schema.org/JSON-LD generator; Carrd has no dedicated structured-data feature in its docs. A Pro Standard+ user can manually inject JSON-LD via the Embed element (which supports arbitrary HTML/CSS/JS placed in <head>).",
+      "source": "https://carrd.co/docs/building/embedding-custom-code",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "No native multi-locale hreflang feature; a site has one Language setting (for lang attribute/RTL/translation-tool hints), not per-locale URL variants. hreflang could only be hand-added via the Pro Standard+ Embed/meta-tags features.",
+      "source": "https://carrd.co/docs/sites/setting-a-language",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Custom social Share Image is available from Pro Lite ($9/yr); custom meta tags (which can include Open Graph name=content pairs) require Pro Standard.",
+      "source": "https://carrd.co/docs/sites/adding-a-share-image",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable via the Meta Tags feature (Pro Standard+) using 'robots=noindex' as a documented example; since Carrd sites are single-URL, this is effectively whole-site noindex rather than true per-subpage control.",
+      "source": "https://carrd.co/docs/sites/setting-up-meta-tags",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": null,
+      "note": "No official Carrd documentation page found confirming an explicit alt-text field on the Image element; unverifiable from official sources reviewed.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": false,
+      "note": "Carrd's Building docs list no blog/post/article element or content type; the platform is explicitly a one-page (and simple multi-section) site builder with no publishing/blog engine.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "No collections/custom content type system exists; sections and elements are manually placed per-site, not driven by a structured content model.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": false,
+      "note": "No categories/tags feature exists since there is no blog/collection content model to taxonomize.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": false,
+      "note": "No content/publish scheduling feature documented; changes go live immediately upon clicking Publish.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "No version history/rollback feature found in official docs.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Sharing lets a Pro site owner grant Admin or Editor access to other accounts (including free-tier accounts) for collaborative editing of the same site; this is access-sharing rather than a true multi-author publishing workflow, but it does allow more than one person to edit.",
+      "source": "https://carrd.co/docs/sites/sharing-access-to-a-site",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No RSS feed feature; consistent with having no blog/post engine to feed from.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "none",
+      "note": "No public content/read API for site data is documented anywhere in Carrd's official docs.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "app-addon",
+      "note": "No native cart/checkout/product-catalog system; selling works by embedding third-party widgets (Stripe Checkout, Gumroad Buy Button, PayPal, and Stripe-powered payment-enabled Forms) on Pro Standard+, with Carrd providing only the page design around them.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No Carrd-imposed product limits since there is no native product catalog; limits (if any) are set by the connected third party (Stripe, Gumroad, PayPal, Lemon Squeezy), not by Carrd.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None from Carrd itself; it never touches payment processing. All transaction/processing fees are set by the connected provider (Stripe, PayPal, Gumroad, Lemon Squeezy) directly.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe Checkout (widget + payment-enabled Forms), PayPal, Gumroad Buy Button, and (per third-party integration guides) Lemon Squeezy via embed/widget. No native gateway of Carrd's own.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Fully supportable via the Gumroad Buy Button widget or Stripe Checkout, both aimed squarely at simple digital-product/one-off sales rather than physical-goods store operations.",
+      "source": "https://carrd.co/docs/building/adding-a-gumroad-buy-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring billing is possible only through the connected processor (e.g. a Stripe Checkout session configured for a recurring Price ID); Carrd has no native subscription/billing feature.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "Currency handling is entirely delegated to the connected payment widget (Stripe/PayPal/Gumroad); Carrd itself has no currency/localization settings for commerce.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale feature or integration documented; Carrd is web-only.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No cart concept exists on Carrd (each payment widget is a standalone buy button/checkout session), so there is no abandoned-cart recovery feature, native or otherwise.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "None native. Any shipping/tax calculation is handled entirely inside the connected processor's own checkout (e.g., Stripe Checkout's built-in tax/shipping options), not by Carrd.",
+      "source": "https://carrd.co/docs/building/adding-a-stripe-checkout-button",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Pro Plus's ZIP download includes the site's HTML/CSS/JS/media, but interactive elements requiring the Carrd platform (notably forms) are non-functional once exported, and the export can't be re-imported to Carrd, so it's a one-way, partly-functional snapshot rather than a full structured export.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "ZIP archive of unminified static HTML, CSS, and JavaScript files (Pro Plus and higher only).",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "The visual design/markup itself is fully exportable as static files (Pro Plus), but any functionality that depends on Carrd's backend (forms, widgets tied to Carrd's rendering) breaks in the exported copy, so the site cannot be losslessly relocated off-platform and kept fully working.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are registered with any third-party registrar and merely pointed at Carrd via A/CNAME records, so the domain itself is always freely portable, independent of Carrd.",
+      "source": "https://carrd.co/docs/sites/using-a-custom-domain",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "While live, a Carrd site only runs on Carrd's own hosting; there is no self-host/off-platform-runtime mode. The Pro Plus static export is a disconnected snapshot with broken dynamic elements, not a portable running site.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "No public content/read-write API is documented for programmatically accessing a site's content; the only extraction path is the manual Pro Plus ZIP download.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment. Low switching cost in effort (sites are simple, small, and cheap to rebuild elsewhere) keeps risk from being 'high,' but functional lock-in is real: static export requires the priciest tier, breaks all interactive elements (forms, widgets), can't be re-imported, and there's no API or CMS-style structured export; so 'taking the site elsewhere working' is effectively not possible, only 'rebuilding from a visual reference.'",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08",
+      "editorial": true
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "No official app marketplace or plugin store; Carrd instead documents a small, fixed set of first-party Widget integrations (Stripe, PayPal, Gumroad, Typeform, Facebook) plus a broader independent third-party ecosystem of unofficial 'plugin templates' sold by community creators (not vetted/distributed by Carrd itself).",
+      "source": "https://carrd.co/docs/building/adding-widgets",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": false,
+      "note": "No public API for managing sites/content programmatically is documented in official Carrd docs.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": false,
+      "note": "No native webhooks feature; outbound automation instead goes through the Pro Plus Custom Form integration with Zapier/Make/n8n, which are themselves the ones exposing webhook-style triggers, not Carrd directly.",
+      "source": "https://carrd.co/docs/forms/setting-up-a-custom-zapier-form",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "note": "The Embed element (arbitrary HTML/CSS/JS anywhere including <head>) requires Pro Standard or higher.",
+      "source": "https://carrd.co/docs/building/embedding-custom-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "None. Carrd is a closed, no-code visual builder with no exposed developer framework, theme language, or SDK; the only 'code' surface is the Embed element's raw HTML/CSS/JS injection.",
+      "source": "https://carrd.co/docs/building/embedding-custom-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": false,
+      "note": "No CLI or developer tooling of any kind is documented.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Custom Forms (Pro Plus) can send submissions to a Zapier Zap, Make scenario, or n8n workflow.",
+      "source": "https://carrd.co/docs/forms/setting-up-a-custom-zapier-form",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Forms: Mailchimp, Sendy, and other email tools (signup forms, Pro Standard+); Stripe (payment-enabled forms and Checkout widget); Zapier/Make/n8n/Airtable (custom forms, Pro Plus). Widgets: Stripe, PayPal, Gumroad, Typeform, Facebook. Analytics: Cloudflare Web Analytics, Fathom, Google Analytics, Matomo, Plausible, PostHog, Simple Analytics, Umami (all via a generic tracking-code Analytics setting, Pro Standard+).",
+      "source": "https://carrd.co/docs/sites/setting-up-site-analytics",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No AI site-generation feature (prompt-to-site) is documented anywhere in Carrd's official docs or plans.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No AI writing/copy assistant feature is documented in the builder.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No AI image generation/editing tools are documented.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No AI-driven SEO suggestions/assistant feature is documented.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "None. Carrd has shipped no AI features as of this review (no AI generation, writing, image, or SEO assistant tooling anywhere in the official docs or pricing pages), consistent with its positioning as a deliberately minimal, hand-built one-page tool.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "basic",
+      "note": "Two access levels only: Admin (full control) and Editor (content-editing access) can be granted per-site to another account via Sharing; no granular custom-permission system.",
+      "source": "https://carrd.co/docs/sites/sharing-access-to-a-site",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No documentation of real-time simultaneous multi-user editing (like Figma-style co-editing); Sharing grants access to edit, not simultaneous live co-editing safeguards.",
+      "source": "https://carrd.co/docs/sites/sharing-access-to-a-site",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No editorial/approval workflow (draft review, publish approval) is documented; any Editor/Admin with access can publish directly.",
+      "source": "https://carrd.co/docs/sites/sharing-access-to-a-site",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "The builder shows a live preview of unpublished changes before the owner clicks Publish, but there's no separate staging environment/URL distinct from production.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature is documented.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No activity/audit log feature is documented for tracking who changed what on a shared site.",
+      "source": "https://carrd.co/docs/sites/sharing-access-to-a-site",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email support only (support ticket/contact form); no live chat or phone support documented. Community support via an active unofficial Facebook Group and X/Twitter presence.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "Carrd is run by a very small team (the maker has publicly described it as a two-person operation); no 24/7 support commitment is documented.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment. Docs are organized, plain-language, and cover most features with short focused articles (carrd.co/docs), but coverage has real gaps for this research (e.g., no dedicated page confirming image alt text, lazy loading, or CDN specifics), and there's no searchable knowledge base depth comparable to WordPress/Shopify's documentation.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08",
+      "editorial": true
+    },
+    "support.community_size": {
+      "value": "Large informal community relative to the product's simplicity: an active 'Carrd Users' Facebook Group with tens of thousands of members, plus a long-running independent third-party plugin/template economy (e.g. plugins.carrd.co, multiple template shops); no official forum run by Carrd itself.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "None found",
+      "note": "No SOC 2, ISO 27001, or other security certification is published anywhere in Carrd's official docs, terms, or marketing pages reviewed.",
+      "source": "https://carrd.co/docs/general/terms",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "none",
+      "note": "No backup/restore feature is documented for site data; the only safeguard against data loss is the user's own Pro Plus static export, which is a one-way snapshot, not a restorable backup.",
+      "source": "https://carrd.co/docs/sites/downloading",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "None documented. No built-in accessibility checker, alt-text prompts, or WCAG-guidance tooling found anywhere in Carrd's official docs.",
+      "source": "https://carrd.co/docs/building",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "none",
+      "note": "A site has a single Language setting (affects lang attribute, RTL orientation, and non-editable element labels like Timers) but there is no feature for running multiple language versions of one site with separate content/URLs; that would require building and connecting entirely separate Carrd sites manually.",
+      "source": "https://carrd.co/docs/sites/setting-a-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No translation-management workflow exists; the Language setting only helps external tools like Google Translate correctly detect the site's language.",
+      "source": "https://carrd.co/docs/sites/setting-a-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No per-locale URL structure or hreflang generation exists; consistent with there being no multi-locale site feature at all.",
+      "source": "https://carrd.co/docs/sites/setting-a-language",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Selecting a right-to-left language in the site Language setting correctly reorients text-containing elements.",
+      "source": "https://carrd.co/docs/sites/setting-a-language",
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Carrd's own docs state sites do not include analytics or tracking by default; the Site Analytics feature is purely an integration layer for third-party providers (Google Analytics, Plausible, Matomo, Fathom, Cloudflare, PostHog, Simple Analytics, Umami), not a native dashboard.",
+      "source": "https://carrd.co/docs/sites/setting-up-site-analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "With no built-in analytics of any kind, there is no default privacy-first data collection; whatever privacy posture exists is entirely a function of whichever third-party provider the user chooses to embed.",
+      "source": "https://carrd.co/docs/sites/setting-up-site-analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "Session replay is not mentioned anywhere in Carrd's documentation or Pro features list; the only analytics capability documented is enabling third-party tracking codes.",
+      "source": "https://carrd.co/docs/pro/features",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "Heatmaps are not mentioned anywhere in Carrd's documentation or Pro features list.",
+      "source": "https://carrd.co/docs/pro/features",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Carrd sites are lightweight single-page or simple multi-page sites with editable meta tags and an automatic sitemap.xml, supporting basic crawlability, but there is no structured data or schema support and page content is constrained to a single scrollable page format, limiting the extractable, citable content AI answer engines favor.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "carrd.co/llms.txt returns a 404, and no llms.txt generation or support feature is mentioned anywhere in the docs.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "Search engine visibility is controlled only via a manual meta-tags field where users can hand-type a robots noindex directive (Pro Standard and up); there is no per-bot or granular robots.txt editor or UI toggle documented for individual published sites.",
+      "source": "https://carrd.co/docs/sites/setting-up-meta-tags",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No MCP server, Model Context Protocol integration, or AI agent tooling is mentioned anywhere in Carrd's documentation.",
+      "source": "https://carrd.co/docs",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "plan-gated",
+      "note": "The Form element (Contact, Signup, Custom, payment-enabled forms) is a documented native builder feature, but every form guide states it requires Pro Standard or higher; it is not available on the Free or Pro Lite tiers.",
+      "source": "https://carrd.co/docs/forms/setting-up-a-contact-form",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "Carrd has no native membership, user accounts, or login-gated content system; the only native access control is a single whole-site password gate (Pro Plus and up), not per-section or member-tier gating.",
+      "source": "https://carrd.co/docs/sites/adding-password-protection",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Carrd is a fully hosted, proprietary SaaS builder with no self-hosting option documented anywhere; all sites are built, published, and served entirely through Carrd's own platform.",
+      "source": "https://carrd.co/docs/general",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Every paid tier caps the number of sites per account (Pro Lite, Pro Standard, and Pro Plus each carry their own base site-count limit, with additional site-count add-ons purchasable on top); the Free plan is limited to a single site.",
+      "source": "https://carrd.co/docs/pro/plans",
+      "verified": "2026-07-09"
+    }
+  }
+}

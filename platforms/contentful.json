@@ -1,0 +1,751 @@
+{
+  "slug": "contentful",
+  "name": "Contentful",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Contentful, Inc. (San Francisco, CA). Contentful signed a definitive agreement to be acquired by Salesforce, announced June 1, 2026; deal expected to close Q3 of Salesforce's FY2027, subject to regulatory approval. Contentful states it will continue operating with the same platform, APIs, and support model.",
+      "source": "https://www.contentful.com/blog/a-new-chapter-for-contentful/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2013,
+      "note": "Founded in Berlin, Germany by Sascha Konietzke and Paolo Negri; company later moved HQ to San Francisco.",
+      "source": "https://en.wikipedia.org/wiki/Contentful",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "headless-cms",
+      "source": "https://www.contentful.com/developers/docs/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary SaaS content platform; not open source. Client SDKs and the CLI are open source (MIT-licensed on GitHub), but the core platform is closed.",
+      "source": "https://www.contentful.com/developers/docs/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS (open-source client SDKs/CLI under MIT)",
+      "source": "https://en.wikipedia.org/wiki/Contentful",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Enterprises needing an API-first content backend decoupled from any single frontend",
+        "Omnichannel content delivery (web, mobile apps, IoT, digital signage) from one content source",
+        "Teams with in-house developers who build and own the presentation layer",
+        "Multi-brand or multi-locale organizations needing structured, reusable content models",
+        "Composable-architecture stacks (Contentful as the content layer alongside separate commerce/search/personalization tools)"
+      ],
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.contentful.com/pricing/",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free plan (formerly 'Community'): 1 Starter Space, 10 users, 2 roles, 2 locales, 100K API calls/mo, 50 GB CDN bandwidth/mo, 25 content types, 2 environments, 10,000 records. No overages allowed on Free; hard caps.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "10 users, 2 roles (Admin, Editor), 2 locales, 100,000 API calls/mo (no overage), 50 GB CDN bandwidth/mo (no overage), 25 content types, 2 environments, 10,000 records, 1 Starter Space, community support only, no SLA.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "30-day free trial of a paid plan; no credit card required to start. About a week before the trial ends Contentful emails a reminder; if no payment method is added by trial end, the account is downgraded to the free plan rather than charged.",
+      "source": "https://www.contentful.com/help/admin/billing-subscription/contentful-free-plan/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 300,
+      "note": "There is no low-cost custom-domain tier; Contentful is API-only (no hosted frontend or 'domain' concept). The cheapest paid tier is Lite at $300/mo flat, billed monthly (no published annual discount found). The Free plan has no seat/feature gate tied to a domain since Contentful never serves a rendered site.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 300,
+      "note": "Lite ($300/mo) is Contentful's only fixed self-serve paid price point; above it, Premium/Enterprise plans are custom-quoted (contact sales), so no public 'most popular' number exists beyond Lite.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Not applicable: Contentful is a headless content platform, not a commerce platform. It has no native storefront/checkout; ecommerce data is modeled as content and stitched to a separate commerce backend (e.g., Shopify, commercetools) by the implementing developer.",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable / no platform badge on any plan",
+      "note": "Contentful never renders a public-facing site, so there is no 'Made with Contentful' badge to remove on any tier, free or paid.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an introductory-vs-renewal price gap; Lite is a flat $300/mo, and Premium/Enterprise are individually negotiated contracts rather than teaser pricing.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 0,
+      "note": "No published money-back guarantee found on the pricing or legal pages; the 30-day free trial (no charge until you add a payment method) functions as the de facto risk-free window instead of a refund policy.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Contentful bills the CMS only; you separately pay for hosting/CDN, the frontend framework/hosting (Vercel, Netlify, etc.), and any commerce, search, or personalization tooling. Add-ons stack on top of Platform plans: Personalization (Start/Core/Scale tiers, contact sales, priced by Monthly Active Profiles), AI Actions (Enterprise Platform plans only, pay-as-you-go or pre-paid credit packs beyond an included quota), and Studio (visual experience builder, custom annual pricing). Premium/Enterprise 'Premium Spaces' (Standard, Enterprise, Templated) are additional custom-priced units beyond the base Platform plan. Extra locales, users, or environments beyond a plan's included amounts are also negotiated add-ons on Premium/Enterprise.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+
+    "editor.model": {
+      "value": "api-only",
+      "note": "Contentful's own web app is a structured-data entry form (fields defined by your content model), not a WYSIWYG page canvas. Actual page rendering is built and owned by developers on whatever frontend they choose; there is no default rendered preview of a 'site' inside Contentful itself. Contentful Studio (an add-on) layers an optional drag-and-drop visual page builder on top for pre-wired component-based frontends, but this is not the core editing model.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": false,
+      "note": "The core content-entry UI is form-based field editing, not drag-and-drop page layout. Drag-and-drop visual composition exists only in Contentful Studio, a separate paid add-on product with its own pricing, not part of the base CMS editor.",
+      "source": "https://www.contentful.com/products/studio/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": false,
+      "note": "No click-to-edit rendered page in the base product, since Contentful does not render pages itself. Editors work in structured field forms inside the web app; on-page inline editing would require the developer to wire up Contentful's Live Preview / Studio SDK against their own frontend.",
+      "source": "https://www.contentful.com/developers/docs/references/content-preview-api/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Entry versioning: every publish creates a snapshot, letting editors view prior published versions, see who published and when, diff against the current version, and restore all or selected changes. Versioning applies to the master environment.",
+      "source": "https://www.contentful.com/help/content-and-entries/versions/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Draft changes to entries are saved automatically as you type in the web app entry editor.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native mobile app for editing content was found in current Contentful docs/marketing pages; content management is web-app and API based.",
+      "source": "https://www.contentful.com/developers/docs/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Not applicable in the visual-builder sense: Contentful has no site 'templates' to switch between. Content types (schemas) can be changed, but altering a content type's fields is a content-modeling change that can break entries and requires migration, not a safe one-click switch.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment. Getting real value from Contentful requires someone to design a content model (content types, field relationships, validations) before any content exists, plus a developer to build the presentation layer against the API. There is no out-of-the-box site; both roles add ramp-up time compared to a builder that ships a working site by default.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+
+    "design.template_count": {
+      "value": 0,
+      "note": "Contentful ships no site templates or themes at all; it has no rendering layer. 'Content model templates' exist (reusable schema blueprints for content types, e.g. blog, product), which is a different concept from a visual site template.",
+      "source": "https://www.contentful.com/help/reuse-content-structures/content-model-templates/templates-permissions/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": false,
+      "note": "Not applicable: Contentful has no design/rendering surface, so there is no concept of uploading a font to the platform. Fonts are entirely controlled by the developer-built frontend.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Not applicable in the visual-builder sense, but scored as full-control because responsive behavior is entirely up to the developer's frontend code with zero constraints imposed by Contentful, unlike a builder that limits breakpoint options.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Not applicable in the visual-builder sense (there is no in-app CSS editor), but scored as 'yes' because the frontend is 100% developer-built code with unrestricted CSS, since Contentful supplies no rendering layer to constrain.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Same as custom_css: the entire frontend, including all JavaScript, is written and hosted by the developer outside Contentful. No in-app restriction exists because there is no in-app rendering.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native animation/interaction tooling in the CMS itself; any animation is implemented by the developer in the separately-built frontend. Contentful Studio (paid add-on) adds some visual composition tooling but that is a distinct product from the core CMS.",
+      "source": "https://www.contentful.com/products/studio/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": false,
+      "note": "No design tokens or global style system in the base CMS; Contentful Studio (separate paid add-on) offers a design-tokens panel for teams using its visual builder, but this is not a core-product capability.",
+      "source": "https://www.contentful.com/products/studio/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment, scored from the developer's perspective: since Contentful imposes no rendering layer at all, the frontend can be built with total design freedom (any framework, any CSS approach). This is the opposite of 'template-bound' but for a fundamentally different reason than a code-based site builder -- there's simply no visual product to constrain.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Contentful hosts and serves the content API and assets via its CDN, but it does not host or serve a rendered website. The frontend application must be hosted separately (e.g., Vercel, Netlify, AWS) by the developer.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Contentful is SaaS-only; the content platform itself cannot be self-hosted. (The frontend that consumes the API can of course be hosted anywhere, including self-managed infrastructure.)",
+      "source": "https://www.contentful.com/developers/docs/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Content Delivery API, GraphQL API, Images API, and the Asset CDN are served through Contentful's global multi-region delivery infrastructure (MRDI), covered by up to 99.99% availability SLA on qualifying plans.",
+      "source": "https://www.contentful.com/developers/docs/infrastructure/mrdi/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Contentful's own API/CDN endpoints (cdn.contentful.com, images.contentful.com, etc.) are served over HTTPS by default; this does not extend to a customer's own frontend domain, which is hosted and certificated separately.",
+      "source": "https://www.contentful.com/developers/docs/infrastructure/mrdi/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Up to 99.99% availability SLA across CDA, GraphQL API, Images API, and Asset CDN; SLA terms apply to customers with a Contentful Success Plan (i.e., Premium/Enterprise-tier agreements) and specific committed percentages are set per Service Order, not published as a flat universal number. Free and Lite plans carry no SLA.",
+      "source": "https://www.contentful.com/legal/service-level-agreement/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Free: 50 GB CDN bandwidth/mo, 100K API calls/mo, both hard-capped with no overage. Lite: 100 GB CDN bandwidth/mo, 1M API calls/mo. Enterprise/Premium: custom bandwidth and unlimited API calls per contract.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Not applicable: there is no rendered site inside Contentful to export as static files. Content itself can be exported (see ownership.content_export) and a developer's separate frontend/SSG could of course generate a static build, but that is outside Contentful.",
+      "source": "https://www.contentful.com/developers/docs/tutorials/cli/import-and-export/",
+      "verified": "2026-07-08"
+    },
+
+    "performance.cwv_pass_rate": {
+      "value": 45.8,
+      "note": "HTTP Archive CWV Technology Report, latest month available (2026-05-01), 'overall' vital, desktop+mobile origins combined: 7,957 of 17,382 origins passing (45.8%). Split: desktop 52.5% (4,368/8,321), mobile 39.6% (3,589/9,061). Because Contentful is a headless CMS, this measures the Core Web Vitals of the developer-built frontends of sites that happen to use Contentful as their content backend, not any rendering performance of the Contentful product itself -- Contentful supplies no frontend at all.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Contentful&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "The Images API's fm parameter converts to WebP, AVIF, JPG, PNG, or GIF only when the developer explicitly specifies the target format in the URL; there is no fm=auto or automatic content-negotiation mode, and quality is also a manual query parameter, so optimization requires developer implementation, not zero-config.",
+      "source": "https://www.contentful.com/developers/docs/references/images-api/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "manual",
+      "note": "The Images API supports on-the-fly resizing and format conversion via URL query parameters, but srcset and sizes markup must be hand-built by the developer in their frontend; Contentful even publishes a how-to blog post for constructing responsive source sets yourself, confirming it is not automatic.",
+      "source": "https://www.contentful.com/developers/docs/references/images-api/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": false,
+      "note": "Not a platform feature: Contentful serves image URLs via its Images API, but actual lazy-loading behavior (loading=\"lazy\", intersection observers, etc.) is implemented by the developer in the frontend markup, not provided by Contentful itself.",
+      "source": "https://www.contentful.com/developers/docs/references/images-api/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "The CDN-backed Content Delivery API and Images API are cached at the edge automatically; cache hits are not rate-limited (only requests that miss cache count against plan rate limits). Cache invalidation on publish is automatic, and developers can layer their own caching (ISR, ISG, ustom headers) in the frontend.",
+      "source": "https://www.contentful.com/developers/docs/references/graphql/",
+      "verified": "2026-07-08"
+    },
+
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Not a built-in field; SEO title/meta description are ordinary custom fields the content modeler adds to a content type (e.g., a 'SEO' group with metaTitle/metaDescription text fields), then rendered by the developer's frontend into actual <title>/<meta> tags. Contentful supports this pattern natively via its flexible field types, including via AI Actions templates for meta description generation.",
+      "source": "https://www.contentful.com/blog/ai-actions-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Slug is typically modeled as a Short Text field (often with a 'unique value' validation) on a content type; fully editable by content editors. URL construction from that slug happens in the frontend router, which Contentful does not control.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by Contentful itself; it has no URL routing concept at all since it never serves rendered pages. The entire URL structure (paths, trailing slashes, locale prefixes) is defined by the developer's frontend routing.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "no",
+      "note": "Contentful has no built-in redirect management feature (no hosting/routing layer to attach redirects to). Redirects must be implemented in the frontend host/CDN/edge layer (e.g., Vercel, Cloudflare, Next.js middleware) outside Contentful.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Not a dedicated Contentful feature; canonical URLs are typically stored as a plain text/URL field on a content type (or computed from the slug) and rendered into <link rel=\"canonical\"> by the developer's frontend, which has unrestricted control.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "Not applicable/no: Contentful serves no site, so it has no robots.txt to edit. robots.txt is a file the developer creates and serves from their own frontend hosting.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "none",
+      "note": "Contentful generates no sitemap. A developer must generate one in the frontend build (using the Content Delivery/GraphQL API to enumerate entries) since Contentful has no site-level awareness of published pages.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No automatic schema.org generation. Structured data must be modeled as content fields and/or hardcoded into the frontend template as JSON-LD by the developer; AI Actions can help draft structured-data-adjacent copy (FAQs, meta) but does not emit schema markup itself.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Contentful's locale system (multi-locale entries/spaces) supplies the underlying localized content and locale codes, but hreflang tags themselves must be rendered by the developer's frontend using that locale data; Contentful does not emit hreflang automatically since it renders no pages.",
+      "source": "https://www.contentful.com/help/localization/manage-locales/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Same pattern as title/meta: OG image/title/description are typically modeled as fields (often reusing the SEO field group) and rendered into <meta property=\"og:*\"> tags by the developer's frontend; fully controllable, just not automatic.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable by adding a Boolean 'noindex' field to a content type and having the frontend conditionally render a <meta name=\"robots\" content=\"noindex\"> tag; not a built-in toggle since Contentful has no page/site concept, but fully supported via content modeling.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Every Asset has a built-in 'Description' field intended for alt text, settable per locale; the frontend is expected to render it into the <img alt> attribute. AI Actions offers an alt-text-generation template as well.",
+      "source": "https://www.contentful.com/blog/ai-actions-seo/",
+      "verified": "2026-07-08"
+    },
+
+    "content.blog_native": {
+      "value": false,
+      "note": "No prebuilt blog engine, post types, or listing/archive pages. A 'blog' is entirely a content model (e.g., a Blog Post content type) plus a hand-built frontend that queries and renders it; Contentful ships blog starter templates/repos on GitHub as a dev accelerator, but nothing is native out of the box.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "This is Contentful's core strength: content types (schemas) are fully custom, defined per space, up to 50 fields each, with rich field types (short/long/rich text, number, date, boolean, location, JSON, media/entry references, arrays). Free plan allows 25 content types; higher plans raise the cap.",
+      "source": "https://www.contentful.com/developers/docs/concepts/data-model/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Tags (public/private, environment-level) for filtering and frontend navigation, plus a dedicated Taxonomy Manager (SKOS-aligned controlled vocabularies with hierarchy) that can be delivered via the Content Delivery API.",
+      "source": "https://www.contentful.com/help/taxonomy/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native scheduled publish/unpublish per entry with timezone selection, plus 'Timeline' for staging multiple future versions of the same entry side by side; validation errors are checked at schedule time to prevent broken content from queuing.",
+      "source": "https://www.contentful.com/help/scheduled-publishing/",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "See editor.undo_revision_history: automatic snapshotting on every publish, with diff/compare and restore of prior versions, on the master environment.",
+      "source": "https://www.contentful.com/help/content-and-entries/versions/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Up to 10 users on Free, 20 on Lite, custom scaling on Enterprise; multiple named roles (Admin, Editor, Author, Translator, Freelancer) support multi-author workflows out of the box.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No built-in RSS feed generation; Contentful has no page/site rendering layer to emit a feed from. A developer can generate RSS in their frontend build using the Content Delivery/GraphQL API.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Multiple first-class APIs: Content Delivery API (read published content), Content Preview API (read drafts/unpublished), Content Management API (full read-write CRUD on content types, entries, assets, roles, webhooks), and a GraphQL Content API auto-generated from the content model.",
+      "source": "https://www.contentful.com/developers/docs/references/content-management-api/",
+      "verified": "2026-07-08"
+    },
+
+    "ecommerce.native": {
+      "value": "none",
+      "note": "Contentful has no native commerce engine (no cart, checkout, product catalog, or payment processing). It is commonly paired with a separate commerce backend (Shopify, commercetools, BigCommerce, etc.) via its marketplace apps, with Contentful holding merchandising/marketing content rather than transactional commerce data.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "Not applicable: no native product entities exist. If products are modeled as regular Contentful entries, they count against the plan's general 'records' limit (e.g., 10,000 on Free), not a dedicated product cap.",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None; not applicable. Contentful never processes payments or transactions, so it charges no transaction fee.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Not applicable. No native payment processing; any gateway is entirely owned by the third-party commerce platform integrated alongside Contentful.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "No native digital product delivery/licensing mechanism; would need to be built via content modeling plus an external commerce/fulfillment system.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "No native recurring billing; Contentful is not a commerce or billing platform.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "No native currency/pricing handling; multi-currency selling would live entirely in an integrated commerce platform, with Contentful at most storing display copy per locale.",
+      "source": "https://www.contentful.com/help/localization/manage-locales/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability; not a commerce platform.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No cart concept exists in Contentful at all.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "None. Not applicable to a headless content platform; shipping and tax logic live entirely in an integrated commerce backend.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+
+    "ownership.content_export": {
+      "value": "full",
+      "note": "The CLI's `space export` command (folded into contentful-cli from the standalone contentful-export tool) dumps the full space: content model, entries, assets, roles/permissions, and webhooks, as JSON.",
+      "source": "https://www.contentful.com/developers/docs/tutorials/cli/import-and-export/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "JSON (via CLI `space export`/`contentful-export`, importable into another space with `space import`); raw asset files are downloadable via their CDN URLs; full programmatic access via Content Management API for custom export formats.",
+      "source": "https://www.contentful.com/developers/docs/tutorials/cli/import-and-export/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Not applicable: there is no design/site to export from Contentful, since it never rendered one. The 'design' lives entirely in the developer's own separately-owned frontend codebase, which was never inside Contentful to begin with.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Contentful has no concept of a bound domain at all (it serves an API, not a site), so there is no platform-side domain lock-in of any kind.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "The frontend that consumes Contentful's API can run anywhere (any cloud, any host) by design; only the content backend itself remains SaaS-only on Contentful's infrastructure.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Content Management API provides full read-write access to every entry, asset, content type, and piece of metadata; Content Delivery/GraphQL APIs provide full read access to published content.",
+      "source": "https://www.contentful.com/developers/docs/references/content-management-api/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment. Content itself exports cleanly (JSON, full fidelity, open CMA), which is a real ownership advantage over closed hosted builders. But content-modeling decisions (field structure, reference graphs, rich-text format, locale architecture) are Contentful-specific and require nontrivial remapping to migrate to another headless CMS or self-hosted system; and the recent Salesforce acquisition adds roadmap/pricing uncertainty for existing customers to weigh.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+
+    "extensibility.app_marketplace_size": {
+      "value": "100+ apps/integrations in the official Contentful Marketplace (search, DAM, personalization, ecommerce, analytics, workflow tooling), including partners like Algolia, Cloudinary, BigCommerce, Brandfolder, Bynder, Google Analytics, GitLab, and Optimizely; plus a self-serve App Framework for building custom private or marketplace apps.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Content Delivery API, Content Management API, Content Preview API, GraphQL Content API, and Images API are all public and fully documented.",
+      "source": "https://www.contentful.com/developers/docs/references/content-management-api/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Configurable per space (Settings > Webhooks) with custom headers, filters, and payload templates; pre-built webhook templates exist for destinations like Algolia and AWS. Content-event triggers include publish/unpublish/archive/delete on entries and assets.",
+      "source": "https://www.contentful.com/developers/docs/webhooks/overview/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Not applicable in the visual-builder sense (no page canvas to embed code into), but developers have unrestricted custom code in their own frontend, and the App Framework/UI Extensions SDK lets developers embed custom React-based fields and sidebar widgets directly inside the Contentful web app itself.",
+      "source": "https://www.contentful.com/developers/docs/extensibility/apps/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Framework-agnostic API/SDK layer: official SDKs for JavaScript/TypeScript, Java, PHP, Python, Ruby, .NET/C#, Swift/iOS, and Android; GraphQL and REST content APIs consumable from any stack; integrates natively with static-site generators and meta-frameworks (Next.js, Gatsby, Nuxt, Astro, etc.) via community/official starter templates. No proprietary rendering framework is imposed.",
+      "source": "https://www.contentful.com/developers/docs/javascript/tools/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Official `contentful-cli` (npm) supports login/config, space import/export, content-type/space/environment management, and migration scripts; open source on GitHub.",
+      "source": "https://www.contentful.com/developers/docs/tools/cli/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Official Zapier integration (triggers on entry publish/update, etc.) connecting Contentful to thousands of Zapier-supported apps. No dedicated native Make (Integromat) app was confirmed in official docs; Make automation is typically done via Contentful's webhooks/API rather than a first-party Make connector.",
+      "source": "https://zapier.com/apps/contentful/integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Marketplace apps for search (Algolia), DAM/media (Cloudinary, Bynder, Brandfolder), personalization (Ninetailed, acquired by Contentful in 2024), commerce (BigCommerce and others via apps), analytics (Google Analytics 360), dev/CI tooling (GitLab, Heroku), and Slack/Jira for workflow notifications. Contentful Studio adds a visual, component-driven experience-building layer as an add-on product for teams that want in-app page composition on top of the API.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+
+    "ai.site_generation": {
+      "value": false,
+      "note": "No AI site/page generation exists because Contentful renders no sites. Contentful Studio (separate paid add-on) includes an AI Image Generator and AI content generator for populating components within its visual builder, but that is scoped to a distinct add-on product, not the core CMS.",
+      "source": "https://www.contentful.com/products/studio/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI Actions (Enterprise Platform plans) embeds generative AI into content workflows via natural-language prompts and pre-built templates for translation, SEO optimization, grammar correction, and custom prompt-based content generation; supports bringing your own model (OpenAI, AWS, Google) or using Contentful's default.",
+      "source": "https://www.contentful.com/products/ai-actions/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing in the core CMS; an AI Image Generator exists specifically inside the separate Contentful Studio add-on, not as a base-platform feature.",
+      "source": "https://www.contentful.com/products/studio/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "AI Actions includes pre-built templates specifically for SEO tasks: keyword optimization, meta description creation, FAQ generation, and alt-text writing, in addition to general translation and content generation templates.",
+      "source": "https://www.contentful.com/blog/ai-actions-seo/",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "AI Actions is gated to Enterprise-tier Platform plans (contact sales), with usage billed pay-as-you-go or via discounted pre-paid credit packs beyond an included quota; not available on Free or Lite. Workflow Automation can chain AI Actions into approval/publish pipelines with Slack/email/Teams notifications. Contentful Studio's AI content/image generation is a further separate add-on with its own custom pricing, layered on top of AI Actions and the base platform.",
+      "source": "https://www.contentful.com/products/ai-actions/",
+      "verified": "2026-07-08"
+    },
+
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Five preset space roles (Admin, Editor, Author, Translator, Freelancer) plus fully custom roles with field/content-type/environment-level permission rules; custom roles and default-role editing are gated to Premium-tier plans and above (not available on Free or Lite).",
+      "source": "https://www.contentful.com/help/roles/space-roles-and-permissions/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Lite plan and above include 'live collaboration' per Contentful's pricing page; multiple editors can work in a space simultaneously with entry-level locking/awareness.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Native Workflows feature with configurable steps/stages and role-based workflow permissions, plus scheduled publish/unpublish and AI Actions-driven auto-routing through approval chains with Slack/email/Teams notifications.",
+      "source": "https://www.contentful.com/help/workflows/workflows-roles-and-permissions/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "Full sandbox Environments (clone of master or another sandbox) for isolating content-model/content changes, plus a dedicated Content Preview API (preview.contentful.com) for rendering unpublished drafts in a developer's own preview build.",
+      "source": "https://www.contentful.com/developers/docs/concepts/multiple-environments/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "Comments and task management are listed as Lite-plan-and-above features (not on Free) on the Contentful pricing page, enabling in-entry discussion threads.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Entry version history captures who published what and when (for entries); broader organization-level audit logging is part of Enterprise-tier governance/compliance features.",
+      "source": "https://www.contentful.com/help/content-and-entries/versions/",
+      "verified": "2026-07-08"
+    },
+
+    "support.channels": {
+      "value": "Community support and Help Center/docs on Free. Lite and above: ticketed support via the Contentful website and in-app chat ('Talk to us'). Premium/Enterprise: prioritized support with guaranteed response-time SLAs by severity, plus a dedicated Customer Success Manager.",
+      "source": "https://www.contentful.com/help/getting-started/how-to-get-help/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "note": "24/7 customer support is included specifically on Enterprise Platform plans per Contentful's pricing page; not available on Free or Lite, which have no guaranteed response times.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Contentful's developer docs are organized into clear Concepts/References/Tutorials/SDK sections with live API reference, per-language SDK guides, a searchable Help Center for non-technical admin/editor topics, and a public API changelog -- comprehensive and well-maintained compared to most CMS competitors.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Developer community hosted on Discord (migrated from Slack in July 2023, where it had grown past 12,000 members); active open-source presence across contentful-cli, SDKs, and starter templates on GitHub.",
+      "source": "https://www.contentful.com/developers/discord/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "ISO/IEC 27001:2022 certified (since June 2019, annual surveillance audits, full recertification every 3 years); SOC 2 Type 2 attestation (full report under NDA, public SOC 3 summary available); TISAX assessed by TUV Rheinland for automotive-industry data handling.",
+      "source": "https://www.contentful.com/security/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "No automatic scheduled backup product; backups are performed via the CLI's `space export` (full JSON dump of content model, entries, assets, roles, webhooks) run manually or scripted by the customer. Entry-level version history provides granular undo separately from full-space backup.",
+      "source": "https://www.contentful.com/blog/configuring-automatic-backups-for-contentful/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No built-in accessibility checker/scanner in the CMS. Contentful documents WCAG 2.1 AA guidance in its SEO guide (alt-text best practices, 3-15 word natural-language descriptions, marking decorative images), and every Asset has a dedicated Description field intended for alt text delivered via the API; actual on-page accessibility (semantic HTML, ARIA, contrast) is entirely the responsibility of the developer-built frontend.",
+      "source": "https://www.contentful.com/seo-guide/images-seo/",
+      "verified": "2026-07-08"
+    },
+
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Locales are a first-class space-level concept (ISO codes like en-US, de-AT); every field can be localized. Free plan includes 2 locales, Lite includes 3, Enterprise offers a custom number. Multiple architectural strategies supported: field-level, entry-level, content-type-level, or space-level localization, chosen per project.",
+      "source": "https://www.contentful.com/developers/docs/tutorials/general/setting-locales/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Dedicated Translator role for locale-scoped editing, locale-based publishing (publish one locale's changes independently of others so editors can work asynchronously), and AI Actions includes a translation template for automated first-pass translation.",
+      "source": "https://www.contentful.com/help/localization/locale-based-publishing/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Contentful supplies the locale-structured content and codes needed for per-locale URLs and hreflang, but actual URL routing and hreflang tag emission must be built by the developer's frontend, since Contentful renders no pages itself.",
+      "source": "https://www.contentful.com/seo-guide/international-seo/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Not a special toggle; RTL languages (e.g., Arabic, Hebrew) are supported the same as any other locale (Contentful stores and delivers whatever text/locale is defined), with actual RTL layout/direction handled by the developer's frontend since Contentful does no rendering.",
+      "source": "https://www.contentful.com/developers/docs/tutorials/general/setting-locales/",
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Contentful is a headless content backend with no native website traffic dashboard; the newer Contentful Analytics product (beta) is content-performance and conversion analytics tied to entries, not a pageview or session visitor-traffic dashboard.",
+      "source": "https://www.contentful.com/products/analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Contentful has no built-in visitor traffic analytics module, so there is no first-party privacy-focused analytics claim to evaluate.",
+      "source": "https://www.contentful.com/products/analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No mention of session replay in Contentful's Analytics product page or docs; the beta product is described as content and conversion insights plus an AI query agent, not user-session recording.",
+      "source": "https://www.contentful.com/products/analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No mention of heatmap functionality anywhere in Contentful's product or docs pages; not part of the Analytics beta feature set as described.",
+      "source": "https://www.contentful.com/products/analytics/",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Contentful imposes no rendering layer, so a developer can pair it with any SSR or SSG framework (Next.js, Astro) to ship fast, fully server-rendered, schema-rich pages with clean structured content delivered via API; none of the AEO ceiling is CMS-imposed.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Contentful's developer documentation serves a working llms.txt at its docs root, and per-page markdown versions are available by appending .md to any docs URL; the bare root domain contentful.com/llms.txt 404s, the file lives under the developer docs path.",
+      "source": "https://www.contentful.com/developers/docs/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "Contentful serves no site or robots.txt for customer sites at all, since the developer's chosen frontend host controls that file entirely; the CMS itself provides zero crawler-control tooling or guidance layer for AI bots specifically.",
+      "source": "https://www.contentful.com/developers/docs/concepts/apis/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Contentful officially documents and operates both a hosted remote MCP server and an open-source local MCP server, exposing tools for AI agents to read and write entries, assets, and content types, and to invoke AI Actions across spaces and environments.",
+      "source": "https://www.contentful.com/developers/docs/tools/mcp-server/",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "no",
+      "note": "Contentful is headless with no rendering layer, so it has no native form builder that renders a live form; forms are handled either by content-modeling form fields for the developer's frontend to render, or via third-party marketplace apps that reference external form services.",
+      "source": "https://www.contentful.com/marketplace/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "Contentful's help center and marketplace show no native or app-based gated-content or membership or member-login capability; content-level access controls are limited to internal editor roles and permissions, not end-user membership gating, which would require external auth built by the developer.",
+      "source": "https://www.contentful.com/help/apps-at-contentful",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Contentful is pure multi-tenant SaaS with no self-hosted or on-premise option; its Subscription Services run on infrastructure Contentful manages directly, including encryption, patching, and platform maintenance.",
+      "source": "https://www.contentful.com/security/",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Free and Lite plans include just one Starter Space (Lite allows purchasing one additional Space); Enterprise/Premium plans offer an unlimited Spaces allowance, so multi-site capacity scales with plan tier rather than being available by default on the entry-level paid plan.",
+      "source": "https://www.contentful.com/pricing/",
+      "verified": "2026-07-09"
+    }
+  }
+}

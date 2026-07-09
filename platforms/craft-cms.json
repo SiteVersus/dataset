@@ -1,0 +1,757 @@
+{
+  "slug": "craft-cms",
+  "name": "Craft CMS",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Pixel & Tonic, Inc.",
+      "note": "Privately held software company based in Bend, Oregon, founded by Brandon Kelly. Sole maker of Craft CMS, Craft Commerce, and Craft Cloud.",
+      "source": "https://craftcms.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2013,
+      "note": "Craft 1.0 shipped June 4, 2013 (public beta had been running since November 2012). Confirmed via Craft's own 10-year anniversary post.",
+      "source": "https://craftcms.com/blog/10-years",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "self-hosted-cms",
+      "note": "Core product is self-hosted PHP software you install on your own server or a hosting partner. Pixel & Tonic also sells Craft Cloud, an optional first-party managed hosting product for the same software, but Craft itself is not a SaaS platform by default.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Source code is publicly viewable on GitHub and the Craft License permits use, modification, and redistribution, but it is not an OSI-approved open source license: paid editions (Team/Pro) require a purchased license key, license-validation logic must not be circumvented, and each license is restricted to one production environment. Craft itself describes this as deliberately not falling under the FOSS umbrella.",
+      "source": "https://craftcms.github.io/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "The Craft License (proprietary, source-available; Solo edition free, Team/Pro require a paid license key)",
+      "note": "Custom license, not GPL/MIT/Apache. Permits viewing/modifying source and running Solo edition free indefinitely; Team and Pro editions require payment and forbid altering license-enforcement code.",
+      "source": "https://craftcms.github.io/license/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "custom-designed marketing and brand sites",
+        "multi-site and multilingual deployments",
+        "structured/complex content modeling",
+        "agency and developer-led builds",
+        "headless or hybrid (Twig + GraphQL) architectures"
+      ],
+      "note": "Craft's own positioning emphasizes flexible content modeling and design freedom for 'design portfolios, multinational marketing sites, and everything in between,' with native multi-site as a signature strength. It is a developer-oriented tool, not a no-code builder.",
+      "source": "https://craftcms.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://craftcms.com/pricing",
+      "note": null,
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Solo edition is free forever: one user account, self-hosted, with unlimited entries/pages/locales/assets and core developer tools (GraphQL API, Twig, debug toolbar). Requires you to provide your own hosting.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Solo edition: 1 user account only, self-hosted (you supply hosting), no branded control panel. Otherwise unlimited content types, entries, pages, locales, multi-site, live preview, image editor, versioning, and scheduling.",
+      "note": "The free tier's real constraint is single-user access, not content or feature caps, which is unusual versus SaaS builders' free tiers.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Team and Pro editions can be trialed indefinitely on non-production domains (localhost, .test, staging subdomains) before purchasing a license key for the live production domain.",
+      "note": "Not a time-boxed trial in the SaaS sense; it's a domain-based restriction, so evaluation time is effectively unlimited pre-launch.",
+      "source": "https://craftcms.com/knowledge-base/how-craft-licenses-and-renewals-work",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 0,
+      "note": "Craft has no domain restriction at any edition -- even the free Solo edition runs on a fully custom production domain (self-hosted). Solo is $0; the only ongoing cost at that tier is self-hosting (~$10-20/mo market-typical, tracked separately as it's a hosting cost, not a Craft license cost). This is a license-based product, not a subscription, so this figure is not directly comparable to SaaS builder monthly plans; see pricing.typical_total_cost_notes for the full picture.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 16.6,
+      "note": "Craft is license-based, not subscription-based; this is a monthly-equivalent approximation for Pro edition, the most common choice for agency/client work (unlimited users, branded control panel, GraphQL API). $399 one-time (includes 1st year of updates) + $99/yr renewal thereafter, amortized over 3 years: (399 + 99 + 99) / 36 = ~$16.60/mo. Excludes hosting and developer time -- see pricing.typical_total_cost_notes for the full cost picture.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Craft Commerce Pro is $1,199 one-time (includes first year of updates) plus $299/yr renewal, on top of a separate Craft CMS license and hosting -- there is no vendor-quoted 'monthly plan' figure to convert cleanly, and blending license amortization with hosting would be a guess rather than a verified figure. Left null rather than fabricated; see ecommerce.platform_transaction_fee and pricing.typical_total_cost_notes for the real cost components.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Pro edition ($399 + $99/yr) is required to remove/customize the Craft control panel branding for client-facing white-labeling.",
+      "note": "Solo and Team both show default Craft branding in the admin control panel; Pro adds 'branded control panel and communications' per the official pricing page. This is about the CMS admin UI, not the public-facing site (which never carries Craft branding at any tier).",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Initial license fee ($279 Team / $399 Pro) includes one year of updates and support; continued access to new versions costs $99/yr after that -- roughly 20-25% of the initial price annually, though the underlying license itself is perpetual (you keep using your installed version forever even if you stop renewing).",
+      "source": "https://craftcms.com/knowledge-base/how-craft-licenses-and-renewals-work",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "Could not find an official published refund/money-back window for Craft license purchases; the trial model (test free on non-production domains before buying) substitutes for a post-purchase refund policy in Craft's own documentation, but no explicit day count is stated.",
+      "source": "https://craftcms.com/knowledge-base/how-craft-licenses-and-renewals-work",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Real total cost has three independent components: (1) CMS license -- free (Solo) to $399 one-time + $99/yr (Pro); (2) hosting -- self-hosted PHP/MySQL server (~$10-40/mo budget VPS/shared, more for managed) OR Craft Cloud ($120/mo Team, $240/mo Pro, billed monthly; $110-220/mo if billed annually) which bundles the matching CMS license free; (3) developer/agency time, since Craft is a code-first, Twig-templated framework with no visual page builder -- nearly every Craft site requires a developer to build and maintain the front end. Plugins (SEO, redirects, ecommerce add-ons) are mostly separately priced. Craft Commerce, if needed, adds $1,199 + $299/yr on top.",
+      "note": "Unlike SaaS website builders, sticker price understates true cost -- developer time is typically the largest line item for any real Craft build.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "code-first",
+      "note": "Craft's control panel is a structured, form-based content-entry admin (fields/entries/elements), not a visual page builder or freeform canvas. Page layout and design come entirely from developer-built Twig templates (or a headless front end via GraphQL); editors fill in structured fields rather than dragging visual page sections.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "The control panel supports drag-and-drop for reordering elements within structures and relational/Matrix fields (e.g., rearranging content blocks or category hierarchy), but this is content-organization drag-and-drop, not visual drag-and-drop page building.",
+      "source": "https://craftcms.com/docs/5.x/system/control-panel.html",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Live Preview offers a split-screen view where edits in the content form refresh a real-time front-end preview; this is not true click-on-the-page inline editing (you edit in a form pane alongside the preview, not by clicking directly into rendered page text).",
+      "source": "https://craftcms.com/docs/getting-started-tutorial/build/preview.html",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Native Revisions system: every save creates an auditable, recoverable revision; editors can view a read-only prior state and revert content from any revision via the entry's breadcrumb menu.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "As soon as a field is altered, Craft auto-saves changes to a private 'provisional draft' for that user; this also powers Live Preview, which refreshes whenever the provisional draft auto-saves.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No native Craft mobile app exists. The control panel is a responsive web app usable in mobile browsers (Safari 11+ on iOS, Chrome 81+/Firefox 68+ on Android), and headless projects can power custom-built native apps via GraphQL, but there is no first-party editing app.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": true,
+      "note": "Content is stored independently of presentation (structured fields/elements in the database), separate from Twig templates that render them, so swapping or rewriting templates does not require rebuilding content -- a deliberate architectural strength versus builders where design and content are fused.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: Craft requires PHP/server hosting knowledge and Twig templating skill to build anything -- there is no drag-and-drop site builder or template gallery. Content editors themselves face a moderate curve once a site is built (structured, well-organized control panel), but standing up or modifying a Craft site is a developer task, placing overall platform learning curve at the steep end versus hosted builders.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 2,
+      "note": "Craft ships 2 official 'starter projects' (a Basic Blog, available in Twig/Nuxt/Next.js/Astro front ends, and a WordPress-Inspired Blog in Twig) as developer scaffolding -- these are code starting points, not a visual template gallery to pick a finished design from, since Craft has no built-in visual themes.",
+      "source": "https://craftcms.com/starters",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "No platform restriction; fonts are loaded via standard front-end code (CSS @font-face, web font services) in developer-controlled Twig templates.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Craft has no opinion on front-end styling or breakpoints; the developer writes all HTML/CSS/JS in Twig templates (or a decoupled front end), so responsive behavior is fully custom-coded rather than constrained by platform UI.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS with no plan gating at any edition -- Craft has no visual styling system to work around since templates are hand-built.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript with no plan gating; front-end code is entirely developer-authored.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No built-in, no-code animation/interaction authoring tool ships with Craft; any animation is implemented by the developer via custom CSS/JS in templates, same as any hand-coded site.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": false,
+      "note": "Craft has no native design-token or global-styles UI panel (no visual theme editor); consistent styling is achieved through developer-authored CSS conventions (variables, base Twig layouts), not a CMS feature.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: as a code-first, self-hosted platform with a full custom Twig/GraphQL front end and no imposed visual theme system, Craft places no ceiling on achievable design -- the cost is that achieving any of it requires developer skill, not a no-code editor.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Not included by default -- core Craft ships no hosting; you bring your own server, a hosting partner, or optionally purchase Craft Cloud (Pixel & Tonic's own first-party managed hosting, sold separately starting at $120/mo).",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Default self-hosted Craft requires the developer or agency to manage server, PHP, and update maintenance themselves; Craft Cloud (a separate, optional first-party managed hosting product starting at $120/mo) is the managed alternative, not the default mode.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Self-hosting is the default mode for Craft CMS -- any PHP 8.2+ server with MySQL/MariaDB/PostgreSQL meeting requirements can run it.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "Not included with self-hosted Craft by default (depends entirely on chosen host). Craft Cloud, the optional first-party hosting product, does bundle a global CDN for assets and image transforms via Cloudflare.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Not provided by Craft the software; depends on chosen hosting (most modern hosts include free Let's Encrypt SSL, but that's a hosting-layer feature). Craft Cloud does include SSL certificates as a standard feature of its plans.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable to self-hosted Craft (SLA depends entirely on chosen host). Craft Cloud's Enterprise tier includes a 99.99% uptime SLA guarantee; Team/Pro Cloud tiers were not confirmed to carry a published SLA figure.",
+      "note": "SLA only exists at the hosting layer, whether that's a third-party host or Craft's own Cloud product.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable to self-hosted Craft (depends on chosen server/host). On Craft Cloud: Team plan includes 250GB bandwidth/mo and 10GB asset storage per environment; Pro plan includes 500GB bandwidth/mo and 20GB per environment; extra bandwidth is $25 per 50GB, storage upgrades $10-150/mo. Database storage is unlimited on Craft Cloud.",
+      "note": "Figures are for the optional Craft Cloud product, not the core software.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Craft is a dynamic PHP application backed by a database (Yii framework); it is not a static-site generator and has no native full static HTML export feature. Static caching layers exist (including on Craft Cloud) but that is response caching, not a static export capability.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 67.9,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API (technology 'Craft CMS'): combined 67.9% (desktop 7,000/10,392 = 67.4%, mobile 7,420/10,860 = 68.3%).",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Craft%20CMS&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "Native Image Transforms system resizes/crops/re-encodes images on-demand or via predefined named transforms, non-destructive (originals untouched), but format conversion (WebP/AVIF, when supported by ImageMagick) requires an explicit format parameter in developer-defined transforms; nothing happens automatically without template/config work.",
+      "source": "https://craftcms.com/docs/5.x/development/image-transforms.html",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "manual",
+      "note": "Native Image Transforms expose getSrcset()/getImg() methods to output srcset, but developers must write template code and manually configure the sizes attribute; not zero-config. No native LQIP/blur-up/placeholder generation; that requires third-party plugins (Imager X, SVG Placeholder).",
+      "source": "https://craftcms.com/docs/5.x/development/image-transforms.html",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": false,
+      "note": "Could not verify that Craft applies lazy-loading attributes automatically out of the box; official image-transform documentation covers resizing/cropping but not an automatic loading=\"lazy\" default. Developers commonly add this manually in templates. Marked false to avoid overstating an unverified automatic behavior.",
+      "source": "https://craftcms.com/docs/5.x/development/image-transforms.html",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Native template caching ({% cache %} tag), data caching, and configurable cache invalidation are core Craft features; Craft Cloud additionally adds automatic static caching with edge invalidation.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Control panel dashboard widgets are Support, Feed, Drafts, New Users, Quick Post, Recent Entries, and Updates; no traffic/visitor analytics dashboard ships in core.",
+      "source": "https://craftcms.com/docs/5.x/system/control-panel.html",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Not applicable to core, which has no built-in analytics to be privacy-first or not.",
+      "source": "https://craftcms.com/docs/5.x/system/control-panel.html",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No core session replay; the plugin store offers only a legacy Google Analytics widget and a Clicky integration, neither of which is session replay.",
+      "source": "https://plugins.craftcms.com/analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No core heatmap feature and no dedicated heatmap plugin found on the official plugin store's analytics category.",
+      "source": "https://plugins.craftcms.com/analytics",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Not a built-in dedicated meta-title/description field out of the box -- developers add custom fields (e.g., a 'Meta Description' text field in a field layout) to entries, a standard and simple setup pattern. Fully editable once configured, achievable natively without a plugin, though it requires initial developer setup rather than existing by default.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Every entry has an editable URI/slug field, configured per-section with flexible URI format patterns (including dynamic tokens); fully native.",
+      "source": "https://craftcms.com/docs/5.x/system/routing.html",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by core. Section URI formats are fully developer-configurable (dynamic tokens, nested paths, regex-based routes in routes.php); no fixed URL pattern is forced on any content type.",
+      "note": "Maximum flexibility, but requires developer configuration -- nothing is preset.",
+      "source": "https://craftcms.com/docs/5.x/system/routing.html",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "Not in core. Retour (by nystudio107, a well-known Craft ecosystem developer -- not first-party Pixel & Tonic) is the de facto standard redirect-management plugin, auto-creating redirects on slug changes and supporting 301s with hit statistics.",
+      "source": "https://nystudio107.com/docs/retour/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Achievable natively -- Twig templates can output any canonical link tag using each entry's URL/absoluteUrl; not automatic without template code, but requires no plugin.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt is a standard file at the site's web root, fully editable like any static file or Twig-rendered template in a self-hosted install; no admin-UI toggle, but complete developer-level control.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "plugin",
+      "note": "Not shipped in core. Achievable via a hand-built Twig template looping over entries (documented community pattern) or, more commonly, via plugins like Sitemap (putyourlightson) or Sprout Sitemaps. No first-party sitemap generator exists.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "plugin",
+      "note": "No native JSON-LD/schema.org generator in core. Standard approaches are the Schema plugin (community, MIT-licensed) or the popular third-party SEOmatic plugin, both of which handle schema.org JSON-LD markup outside of core Craft.",
+      "source": "https://plugins.craftcms.com/schema",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Craft's native multi-site system tracks which entries exist across which sites/languages, giving developers the data needed to output hreflang tags in Twig templates, but core does not auto-generate hreflang tags itself -- that requires template code or a plugin like SEOmatic (which automates it based on the native multi-site data).",
+      "source": "https://craftcms.com/docs/5.x/system/sites.html",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Achievable natively via custom fields plus Twig template output of Open Graph/Twitter Card meta tags; not automatic out of the box but requires no plugin, same pattern as title/meta description.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable natively by adding a per-entry boolean/select field controlling a robots meta tag output in the template; standard, simple setup requiring no plugin.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Native Assets have a built-in, editable Alt Text field as part of core asset metadata.",
+      "source": "https://craftcms.com/docs/5.x/reference/element-types/assets.html",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": false,
+      "note": "Craft has no pre-built blog out of the box -- you define a 'Section' (e.g., 'Blog') and build the listing/entry templates yourself, or start from the official WordPress-Inspired Blog starter project. The content-modeling capability to build a blog is native and simple, but there is no ready-made blog engine that works with zero setup, unlike WordPress or Squarespace.",
+      "source": "https://craftcms.com/starters",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Defining custom content types (Sections/Entry Types with arbitrary field layouts, plus Matrix fields for flexible nested content blocks) is Craft's signature core strength -- no plugin required.",
+      "source": "https://craftcms.com/docs/5.x/system/elements.html",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Categories (hierarchical, parent-child taxonomy) and Tags (flat folksonomy) are both native core element types.",
+      "source": "https://craftcms.com/docs/5.x/reference/element-types/categories.html",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native Post Date (future-dated = scheduled auto-publish) and Expiry Date (auto-unpublish) fields exist on every entry; a solid core scheduling capability with no plugin needed.",
+      "source": "https://craftcms.com/docs/5.x/reference/element-types/entries.html",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native Revisions system (view/revert any prior saved state) plus Drafts (named, savable work-in-progress versions) ship in core.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Native user accounts and granular permissions support unlimited authors (Pro edition) or up to 5 users in one group (Team edition); Solo edition is single-user only.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Achievable natively -- a Twig template saved with an .xml/.atom extension can query entries and output a valid RSS/Atom feed; documented as a standard Craft pattern in the official knowledge base, requiring template code but no plugin.",
+      "source": "https://craftcms.com/knowledge-base/rss-and-atom-feeds",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Native GraphQL API (Pro edition) supports both queries (read) and mutations (write, e.g., save_<section>_<entryType>_Entry) once a schema is configured; content is private by default until explicitly exposed via public or token-authenticated schemas.",
+      "source": "https://craftcms.com/docs/5.x/development/graphql.html",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "app",
+      "note": "No native form builder ships with Craft core. Formie is the dominant solution: a paid marketplace plugin (not first-party Pixel & Tonic) with a drag-and-drop builder, 25+ field types, and multi-page support.",
+      "source": "https://plugins.craftcms.com/formie",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "No native membership or paywall system. Marketplace plugins (Membership, SS Craft Membership, Headcount) install directly into the self-hosted Craft codebase and hook Craft's own User Groups/permissions system, matching the self-hosted plugin ecosystem pattern rather than a hosted marketplace add-on.",
+      "source": "https://plugins.craftcms.com/membership",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Craft Commerce is a separate, paid first-party plugin from Pixel & Tonic (not bundled with core Craft) -- Pro edition is $1,199 one-time + $299/yr renewal, on top of a separate Craft CMS license.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No product/variant count caps on any Commerce edition. Pro edition is capped at 5 stores and 5 inventory locations; Enterprise allows a custom/unlimited number of stores and inventory locations.",
+      "note": "Limits are on store/location count, not product volume.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None charged by Craft Commerce itself -- it is licensed software, not a hosted marketplace, so there is no platform-level transaction cut. Fees are set entirely by whichever payment gateway (Stripe, PayPal, etc.) is connected.",
+      "note": "Distinct from hosted ecommerce SaaS platforms that add their own per-transaction fee on top of the payment processor's cut.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "First-party official plugins for Stripe (Payment Intents API; only first-party gateway supporting subscriptions) and PayPal (PayPal Checkout, replacing the deprecated PayPal Pro/Express/REST plugin). Additional gateways available via third-party Commerce plugins.",
+      "note": "Each gateway is installed as its own separate plugin, not bundled into Commerce core.",
+      "source": "https://github.com/craftcms/commerce-stripe",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Craft Commerce supports digital/downloadable products via standard product-type configuration.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring/subscription billing requires the separate Recurring Orders plugin on top of Craft Commerce; the Stripe gateway plugin is the only first-party gateway that supports subscriptions at all.",
+      "source": "https://plugins.craftcms.com/recurring-orders",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Multi-currency selling is listed as a native Craft Commerce Pro feature on the official pricing page.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No native or first-party point-of-sale feature in official Craft Commerce documentation or pricing pages; POS-style functionality would require a third-party/community plugin, none of which is officially maintained by Pixel & Tonic.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Craft automatically purges (does not recover/email) abandoned carts after 90 days by default. Actual abandoned-cart recovery (e.g., reminder emails with cart-retrieval links) requires a separate third-party plugin, not a native Commerce feature.",
+      "source": "https://craftcms.com/docs/commerce/5.x/system/gateways.html",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Native shipping rule/rate configuration and tax rate/category configuration ship in Craft Commerce core (Store settings); integrations with dedicated tax-calculation services (e.g., Avalara) are available via additional plugins for more advanced scenarios.",
+      "note": "Basic shipping/tax setup is native; advanced automated tax compliance needs a plugin.",
+      "source": "https://craftcms.com/commerce/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Full database export (direct DB access, since you control the server/hosting) plus native GraphQL API export; complete content ownership since Craft is self-hosted.",
+      "source": "https://craftcms.com/docs/5.x/development/graphql.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Full SQL database dump (native db/backup CLI command), JSON via native GraphQL API, and direct file-system access to all asset files, since the site owner controls the server.",
+      "note": "Because Craft is self-hosted, export is not mediated or limited by a vendor.",
+      "source": "https://craftcms.com/docs/5.x/reference/cli.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Twig templates, CSS, and JS are plain code files fully owned by the site operator, portable to any Craft install or, with rework, another PHP/Twig-compatible platform.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains are managed independently via standard DNS/registrar, as with any self-hosted software; Craft imposes no domain lock-in.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Craft runs on any PHP 8.2+/MySQL-MariaDB-PostgreSQL-compatible server; moving off Craft Cloud (if used) to another host requires only a standard code+database migration, not a platform-specific export process.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Native GraphQL API (Pro edition) exposes full read/write access to entities once schemas are configured; Team/Solo editions lack GraphQL, limiting full programmatic access to Pro.",
+      "source": "https://craftcms.com/docs/5.x/development/graphql.html",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: self-hosted architecture, full database/code ownership, and a source-available codebase give Craft structurally low platform lock-in versus SaaS builders -- the license restricts running a paid edition without payment, but content, design, and hosting are never trapped behind a vendor. The tradeoff is that migrating away still requires developer expertise to execute, same as Drupal or any code-first CMS.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Hundreds of free and commercial plugins listed on the official Craft Plugin Store; no exact total count is published on the store's own pages.",
+      "note": "Smaller ecosystem than WordPress by orders of magnitude, reflecting Craft's smaller, more developer-focused user base.",
+      "source": "https://plugins.craftcms.com/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native GraphQL API ships with Pro edition (queries and mutations); Solo/Team editions do not include GraphQL per the pricing page.",
+      "source": "https://craftcms.com/docs/5.x/development/graphql.html",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Not in core, but available via a first-party Webhooks plugin maintained by Pixel & Tonic itself (craftcms/webhooks on GitHub), which sends GET/POST requests on system events for integration with Zapier, IFTTT, or custom endpoints.",
+      "source": "https://github.com/craftcms/webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Full custom PHP (modules/plugins), Twig, JS, and CSS with no plan restriction -- Craft is self-hosted software you control.",
+      "source": "https://craftcms.com/docs/5.x/development/twig.html",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "PHP 8.2+ built on the Yii 2 framework, with Twig templating and a native GraphQL API; Composer-based dependency/plugin management; MySQL 8+, MariaDB 10.4.6+, or PostgreSQL 13+ database support. Craft 6 (in alpha as of mid-2026) is being rebuilt on Laravel instead of Yii, with a Vue/Inertia control panel.",
+      "note": "Craft 5.x (current stable, released mid-2024) runs on Yii 2; the in-progress Craft 6 represents a full framework migration to Laravel, expected GA Q4 2026.",
+      "source": "https://craftcms.com/docs/5.x/requirements.html",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Native console command-line interface (the `craft` executable) ships with core, covering database backup/restore, cache management, migrations, GraphQL schema management, and more -- not a bolt-on tool.",
+      "source": "https://craftcms.com/docs/5.x/reference/cli.html",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Achieved via the first-party Webhooks plugin (Pixel & Tonic-maintained) connecting to Zapier's Webhooks trigger, documented officially on GitHub; not a native, zero-config Zapier app, but an official supported integration path.",
+      "source": "https://github.com/craftcms/webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "No bundled first-party SaaS integrations ship in core Craft (no built-in CRM, email marketing, or analytics connectors). Payment gateways (Stripe, PayPal) are separate first-party plugins for Craft Commerce specifically. The platform's philosophy is build-your-own-stack via plugins and the GraphQL/REST-adjacent APIs rather than bundled integrations.",
+      "note": "Reflects Craft's developer-tool positioning versus all-in-one SaaS platforms with native bundled integrations.",
+      "source": "https://plugins.craftcms.com/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No native AI site-generation feature ships with Craft CMS itself; AI capabilities in the Craft ecosystem are exclusively third-party plugins (e.g., AI Assistant, Content Buddy, CoPilot), none of which is a first-party Pixel & Tonic product.",
+      "source": "https://plugins.craftcms.com/categories/ai",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No native AI writing assistant ships with core Craft. AI-assisted content generation (OpenAI/ChatGPT-powered rewriting, translation, drafting) is available only via third-party plugins (AI Assistant by Solspace, OpenAI Content Writer, Content Buddy, CoPilot) requiring the site owner's own API keys and separate plugin licenses.",
+      "source": "https://plugins.craftcms.com/categories/ai",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No native AI image generation/editing ships with core Craft. Third-party plugins (e.g., Content Buddy's DALL-E 2 integration, AltTextLab's AI alt-text generator) provide this, again requiring separate licenses and API keys.",
+      "source": "https://plugins.craftcms.com/categories/ai",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No native AI SEO assistance ships with core Craft. Any AI-assisted SEO features (meta description generation, keyword suggestions) come from third-party plugins combining AI plugins with SEO plugins like SEOmatic, not a built-in capability.",
+      "source": "https://plugins.craftcms.com/categories/ai",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: fully custom, server-rendered Twig HTML gives developers complete control over every byte of markup (headings, semantic structure, meta, schema), favoring AI-answer-engine parsing; nothing is automatic (no built-in sitemap or meta system), so this strength is only realized with developer or plugin setup.",
+      "source": null,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No first-party llms.txt feature in Craft core or in Pixel & Tonic's own docs/blog; llms.txt support exists only via third-party marketplace plugins (LLM Ready, LLMify).",
+      "source": "https://plugins.craftcms.com/llm-ready",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "robots.txt is a plain editable file or Twig template at the web root (e.g. templates/robots.txt.twig); no dedicated admin-UI toggle exists for granular per-bot crawler rules in core.",
+      "source": "https://craftcms.com/docs/5.x/reference/config/general.html",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No official Pixel & Tonic MCP server exists on github.com/craftcms or craftcms.com. The only MCP integration found, \"Craft CMS MCP\" on the plugin store, is built by third-party developer Stimmt Digital B.V., not Pixel & Tonic.",
+      "source": "https://plugins.craftcms.com/mcp",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Craft CMS core ships with no built-in AI features as of Craft 5.x. All AI capability in the Craft ecosystem comes from third-party plugins (AI Assistant, OpenAI Content Writer, Content Buddy, CoPilot, AltTextLab) that require the site owner to supply and pay for their own AI provider API key (typically OpenAI). This differs from CMS platforms with a first-party AI roadmap.",
+      "note": "No first-party AI product from Pixel & Tonic has been announced as of this research date.",
+      "source": "https://plugins.craftcms.com/categories/ai",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Highly granular native permissions system: direct per-user or per-User-Group assignment, additive across multiple groups, covering control panel access, per-section/per-volume content permissions, user administration, and utility access. Team edition is limited to 1 user group; Pro allows unlimited groups.",
+      "source": "https://craftcms.com/docs/5.x/system/user-management.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Craft's official pricing page lists Multi-site as Included identically across Solo, Team, Pro, and Enterprise editions, with no numeric site cap stated; edition differences are user-account counts (Solo 1, Team up to 5, Pro unlimited), not site counts.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No real-time, Google-Docs-style simultaneous multi-user editing of the same entry. Each user gets their own private provisional draft, which avoids overwrite conflicts but does not provide live concurrent co-editing of a single draft.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "Could not verify a native multi-stage editorial approval/moderation workflow (e.g., draft to review to publish with role-gated transitions) in official Craft 5.x documentation. Craft's native model is drafts plus direct publish/schedule by permitted users, not a formal moderation state machine like Drupal's Content Moderation; approval workflows would need a plugin.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Native Live Preview provides real-time draft preview against the live template. True separate staging environments are achieved via multi-environment config (native support for environment-specific settings in config files) combined with a second hosting environment, or via Craft Cloud's built-in staging environment (included in Team/Pro Cloud plans as a second environment). Core Craft alone (self-hosted, without Cloud) does not provision a staging environment automatically.",
+      "source": "https://craftcms.com/cloud",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "Could not verify a native in-editor internal commenting/annotation feature for editorial staff collaboration in official Craft 5.x documentation. No evidence of this in the control panel or drafts-revisions documentation.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "Could not verify a native, dedicated audit-log feature (tracking who changed what and when across the system) in official Craft 5.x documentation; revisions provide content-level history but this is not the same as a comprehensive system audit log. Would likely require a plugin or Craft Cloud/Enterprise-level logging.",
+      "source": "https://craftcms.com/docs/5.x/system/drafts-revisions.html",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Official developer support via email is included with paid Team/Pro licenses; extensive official documentation and knowledge base; Discord community server (8,000+ members); GitHub issue trackers for core and plugins; Enterprise edition adds dedicated premium support.",
+      "note": "Paid-license email support is a distinguishing feature versus purely community-supported open-source CMSs.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No published 24/7 support commitment for Team/Pro editions (standard email-based developer support); Enterprise edition offers 'dedicated premium support' but official materials do not explicitly state 24/7 availability.",
+      "source": "https://craftcms.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Craft's official documentation (docs, knowledge base, glossary, and an interactive getting-started tutorial) is unusually thorough and well-organized for a developer-focused CMS, with version-specific docs (3.x/4.x/5.x) maintained in parallel and clear separation between system concepts, reference, and how-to guides.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Official Discord server has 8,000+ members; the independent CraftQuest Community Survey 2026 drew 253 developer respondents, suggesting a modest but engaged core community relative to mass-market CMSs.",
+      "note": "Meaningfully smaller community than WordPress or Drupal, consistent with Craft's niche, developer/agency-focused positioning.",
+      "source": "https://craftcms.com/community",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "No independent SOC 2 or ISO certification found for Pixel & Tonic or core Craft CMS itself. Craft Cloud's documentation states its infrastructure runs on SOC-2-compliant cloud providers (AWS and Cloudflare), but this is a statement about underlying infrastructure vendors, not a certification held by Pixel & Tonic/Craft Cloud directly.",
+      "note": "Distinguish infrastructure-provider compliance from a platform's own audited certification; only the former was confirmed.",
+      "source": "https://craftcms.com/docs/cloud/security.html",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "Native CLI commands (db/backup, db/restore) let developers trigger and restore database backups on demand; not automatic/scheduled by default on self-hosted installs. Craft Cloud does provide automatic backups with 30-day retention as part of its managed hosting.",
+      "source": "https://craftcms.com/docs/5.x/reference/cli.html",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Craft has a formal, published commitment to WCAG 2.2 AA and ATAG 2.0 conformance for the control panel, with a published Accessibility Conformance Report (originally for WCAG 2.1 AA under Craft 4.0) documenting per-criterion status; ongoing accessibility improvements are tracked and shipped (e.g., accessible comboboxes, keyboard-operable image focal-point tool). This covers the admin/authoring interface, not an automated front-end accessibility checker for the public site (which would require a plugin).",
+      "note": "Accessibility commitment targets the editor experience (ATAG) as much as output; front-end site accessibility remains the developer's responsibility.",
+      "source": "https://craftcms.com/accessibility",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Multi-site and multilingual support is a foundational, widely-cited Craft strength: a single installation can power unlimited sites with different languages, domains, or paths, with field-level control over which content is shared vs. localized per site.",
+      "source": "https://craftcms.com/docs/5.x/system/sites.html",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Native entry propagation rules (per-site, per-site-group, per-language-group, all sites, or manual per-entry selection) plus a static message-translation system (Yii-based, per-language-code files) support structured translation workflows without a plugin, though there is no dedicated translator-assignment/review UI beyond standard permissions and drafts.",
+      "source": "https://craftcms.com/docs/5.x/system/sites.html",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-locale URLs are native (same-domain paths like /de/ or separate domains per site), and the data needed to generate hreflang (which entries exist on which sites) is native; automatic hreflang tag output itself requires template code or a plugin (see seo.hreflang), so this is native infrastructure with manual/plugin activation for the tag itself.",
+      "source": "https://craftcms.com/docs/5.x/system/sites.html",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Since Craft imposes no front-end template constraints, RTL layout is fully achievable via standard CSS in developer-built templates; the control panel itself also supports RTL languages as part of its localization system.",
+      "source": "https://craftcms.com/docs/5.x/system/sites.html",
+      "verified": "2026-07-08"
+    }
+  }
+}

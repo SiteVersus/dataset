@@ -1,0 +1,736 @@
+{
+  "slug": "framer",
+  "name": "Framer",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Framer B.V. (Amsterdam, Netherlands)",
+      "note": "Founded by Koen Bok and Jorn van Dijk in 2014 as a design-prototyping tool; pivoted to a full website builder, relaunched as Framer Sites in May 2022. This profile scopes to the current website-builder product, not the legacy React prototyping tool.",
+      "source": "https://www.framer.com/about/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2022,
+      "note": "Company founded 2014 (prototyping tool); the Framer website-builder product launched publicly in 2022. No official launch-date page or Wikipedia article exists; ProductHunt launch record is the citable date source.",
+      "source": "https://www.producthunt.com/products/framer",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Freeform visual canvas + managed hosting; not a traditional CMS.",
+      "source": "https://www.framer.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary, closed-source SaaS. ToS prohibits reverse engineering/decompiling. A legacy, unrelated open-source 'Framer Library for React' prototyping project exists but is not the website-builder product.",
+      "source": "https://www.framer.com/legal/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (commercial SaaS)",
+      "note": "No Wikipedia page exists for Framer the company/product as of research date; sourced from official Terms of Service instead.",
+      "source": "https://www.framer.com/legal/terms-of-service",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Marketing and landing pages",
+        "Portfolios",
+        "Agency and freelance client sites",
+        "Startup/SaaS marketing sites with a blog",
+        "Design-led sites needing custom animation/interaction"
+      ],
+      "note": "Per Framer's own plan-guidance docs; not well-suited to complex ecommerce or large-scale content operations without third-party plugins.",
+      "source": "https://www.framer.com/help/articles/best-use-cases-for-each-framer-plan/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.framer.com/pricing/",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No custom domain (framer.app/.website subdomain only); up to 3 editors; 30 pages; 10 CMS collections; 1,000 CMS items; 1 GB bandwidth/month; 5 MB file uploads; 1 free locale to try; 500 AI credits/day up to 1,000/month; Framer branding shown.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No time-limited trial of paid plans; Free plan itself is usable indefinitely, and paid plans can be tested by upgrading (with a 7-day money-back window, 14 days in EU/Turkey).",
+      "source": "https://www.framer.com/help/articles/subscriptions-and-charges/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 10,
+      "note": "Basic plan, billed annually (monthly equivalent). Basic is the cheapest tier that includes a custom domain. Monthly (non-annual) billing is higher; official page does not surface the monthly-billed figure in static content, but is confirmed materially higher via multiple independent trackers (~$15/mo); see pricing.renewal_pricing_differs.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 30,
+      "note": "Pro plan, billed annually (monthly equivalent); Framer's own positioning ('for teams at agencies, startups, and scaleups') suggests this as the flagship paid tier.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Framer has no native ecommerce plan or tier. Selling requires a third-party plugin (e.g., Frameship, ShopiFrame, Framer Commerce) layered on top of a Basic/Pro subscription, each with its own separate pricing not controlled by Framer.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Basic ($10/mo annual)",
+      "note": "Framer branding/badge is present on the Free plan and removed starting at Basic.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Monthly billing costs more than the annual-equivalent rate shown by default on the pricing page (independently corroborated at roughly $15/mo vs $10/mo for Basic, and ~$45/mo vs $30/mo for Pro), consistent with Framer's stated ~20% annual discount; exact monthly-billed figures could not be scraped directly from the JS-rendered pricing toggle.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 7,
+      "note": "7 days worldwide; 14 days for customers in the EU and Turkey.",
+      "source": "https://www.framer.com/help/articles/subscriptions-and-charges/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Add-on costs stack quickly: extra Editor seats $20/mo each, Content Editor seats $10/mo each, extra locale $20/mo each, Advanced Hosting (reverse-proxy) add-on $200/mo, Convert analytics add-on $50 per 500k events. Overages beyond plan limits are billed per block (e.g., +100 pages $20, +10 CMS collections $40, +10,000 CMS items $20, +100 GB bandwidth $40). Ecommerce requires a separate third-party plugin subscription or one-time license on top.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "freeform-canvas",
+      "note": "Figma-like freeform visual canvas with frames/stacks, not a rigid section template system.",
+      "source": "https://www.framer.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "source": "https://www.framer.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "On-page editing mode lets Content Editors click and edit copy/CMS content directly without opening the full canvas.",
+      "source": "https://www.framer.com/help/articles/member-roles-and-permissions/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Ctrl/Cmd+Z undo plus a separate Version History panel with snapshots (every 5 min for 4 hours, hourly for 24 hours, then daily); restoring is done by copying elements from a prior snapshot into the current version, not a one-click full rollback.",
+      "source": "https://www.framer.com/academy/lessons/version-history",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Editor saves continuously; separate Staging & Versions system controls what goes live.",
+      "source": "https://www.framer.com/help/articles/staging-and-versions/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Mobile-friendly CMS editing (introduced ~March 2026) lets teammates edit CMS/on-page content from a phone browser; full canvas design editing is desktop-only. A separate Framer iOS app exists mainly for prototype preview, not full site editing.",
+      "source": "https://www.framer.com/updates/mobile-friendly-cms",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "No official claim of safe template-switching; Framer templates are typically 'remixed' as a starting duplicate rather than swapped underneath existing content, so switching templates generally means rebuilding.",
+      "source": "https://www.framer.com/marketplace/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial judgment: easier than raw code, but the freeform canvas, stacks/constraints model, and CMS/variable binding require more design-tool fluency than a rigid section-based builder like Squarespace.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Framer's official marketplace lists templates from third-party creators alongside official ones without a clean official-only count; third-party aggregations cite 2,000+ across the marketplace, but that figure blends free/paid, official/community templates and could not be confirmed as an official Framer-published count.",
+      "source": "https://www.framer.com/marketplace/templates/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Upload .woff2/.woff/.ttf/.otf, including variable fonts.",
+      "source": "https://www.framer.com/help/articles/how-to-add-custom-fonts/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Manual breakpoint editing per device size plus fine-grained per-element responsive constraints on the canvas.",
+      "source": "https://www.framer.com/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Custom Code component/embed supports CSS on any plan (paid plans needed for a custom domain to matter in practice).",
+      "source": "https://www.framer.com/help/articles/guide-to-seo-features-and-tools/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Custom Code embeds support JavaScript; also supports AI-assisted code components for custom interactions.",
+      "source": "https://www.framer.com/ai/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Native no-code animation system: entrance/exit, hover/tap/drag gestures, scroll-linked transforms, layout animations, and 4 built-in page transitions (fade, slide, zoom, wipe), hardware-accelerated.",
+      "source": "https://www.framer.com/help/articles/how-animations-and-effects-work-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Reusable color/text styles and shared components function as design tokens across a project.",
+      "source": "https://www.framer.com/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: freeform canvas with pixel-level positioning, custom code, and full animation control puts Framer closer to a design tool than a template-bound builder.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "No self-hosting of the actual built site; a 'reverse proxy' setup only lets you serve a Framer-hosted site under your own domain/CDN layer (Enterprise-oriented, or the paid Advanced Hosting add-on on Pro/Enterprise); the site itself still runs on Framer's infrastructure.",
+      "source": "https://www.framer.com/help/articles/how-to-self-host-using-reverse-proxy/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Global CDN with smart pre-rendering (popular pages cached globally, quieter pages rendered on demand) included by default; a premium/expanded CDN is part of Enterprise.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Automatic SSL provisioning/renewal (via Let's Encrypt) on all plans, including custom domains.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.99% uptime guarantee (Pro and Enterprise); backups tested every 30 days, continuous off-site backup.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Free: 1 GB bandwidth/mo, 5 MB max file upload. Basic: 50 GB bandwidth/mo. Pro: 100 GB bandwidth/mo (overage $40/100 GB, cap 2 TB). Enterprise: custom.",
+      "source": "https://www.framer.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No official static HTML/CSS/JS export. Framer's help center explicitly states published sites depend on backend services (pre-rendering, image optimization, font subsetting, SSR, CDN delivery) that are tightly coupled to Framer's own infrastructure, so there is no self-hostable static bundle. Unofficial third-party scraper tools exist to reverse-engineer a live site into static files, but this is not a supported export feature.",
+      "source": "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully hosted SaaS; Framer operates the CDN, pre-rendering pipeline, SSL, image optimization, and font subsetting with no platform software for the site owner to patch or upgrade, consistent with there being no self-host or static-export path (hosting.self_host_option, hosting.static_export both false).",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 78.4,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 78.4% of 22,300 origins with good CWV (desktop 87.6%, mobile 69.0%). Report technology name: 'Framer Sites'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Framer%20Sites&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Automatic image optimization/compression is part of the managed hosting pipeline: images are resized and converted to modern formats at the edge (AVIF served to supporting browsers, WebP as fallback) with no manual configuration required.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Standard behavior for images on published Framer sites as part of the built-in performance pipeline.",
+      "source": "https://www.framer.com/help/articles/site-optimization/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Smart pre-rendering/caching is automatic and managed by Framer; site owners do not get direct cache-control configuration except indirectly through the paid Advanced Hosting reverse-proxy add-on (Pro/Enterprise), which allows fine-grained caching behavior at the proxy layer.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Framer generates srcset and sizes attributes for most image elements so browsers pick the right size automatically, and automatically converts most JPEG/PNG/WebP/GIF uploads to AVIF (falling back to WebP for browsers that don't support AVIF), all with no manual configuration. LQIP/blur-up placeholder loading is not documented as a native behavior; Framer's help docs describe layout-shift prevention via predicted image dimensions instead, and a third-party plugin ('Blur it') exists specifically to add blur-up effects, which corroborates it isn't built in.",
+      "source": "https://www.framer.com/help/articles/how-are-images-optimized-in-framer/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Site-wide defaults plus per-page overrides; CMS detail pages support dynamic per-item title/description.",
+      "source": "https://www.framer.com/help/articles/how-to-update-page-titles-descriptions-and-social-images/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Slugs auto-generate from page titles but are editable in page settings, including adding static path segments for CMS detail pages.",
+      "source": "https://www.framer.com/help/articles/guide-to-seo-features-and-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "CMS collection URLs follow a /collection-path/:slug pattern; static segments can be inserted but the overall pattern is collection-based rather than fully freeform nesting.",
+      "source": "https://www.framer.com/help/articles/guide-to-seo-features-and-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plan-gated",
+      "note": "Native 301 redirect manager exists but is gated to Pro and above (not available on Free/Basic); Pro includes 100 redirects with paid overage tiers, Enterprise offers higher/unlimited limits, project cap around 2,500.",
+      "source": "https://www.framer.com/help/articles/how-to-setup-redirects-to-maintain-seo-ranking/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Every page gets an automatic self-referencing canonical tag by default (prevents www/non-www and trailing-slash duplicate-content issues); a manual override is available for edge cases like reverse-proxy setups where Framer can't auto-detect the domain.",
+      "source": "https://www.framer.com/help/articles/setting-up-a-custom-canonical-url-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Auto-generated robots.txt for every published site; can be fully replaced by uploading a custom file via Static Files.",
+      "source": "https://www.framer.com/help/articles/how-can-i-access-the-robots-txt-file/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Auto-generated at /sitemap.xml with no manual configuration required.",
+      "source": "https://www.framer.com/help/articles/guide-to-seo-features-and-tools/",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No automatic schema.org markup. Site owners must hand-add JSON-LD via the Custom Code embed, optionally referencing CMS fields with {{Field}} template syntax for per-item structured data on CMS detail pages.",
+      "source": "https://www.framer.com/help/articles/structured-data-through-json-ld/",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "hreflang and lang tags are generated and managed automatically in the backend once locales are set up; not manually editable in the UI.",
+      "source": "https://www.framer.com/help/articles/language-attribute/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph title/description/social image configurable per page and per CMS item.",
+      "source": "https://www.framer.com/help/articles/how-to-update-page-titles-descriptions-and-social-images/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Simple toggle in Page Settings > 'Search engines' that adds <meta name=\"robots\" content=\"noindex\">; available regardless of plan.",
+      "source": "https://www.framer.com/help/articles/how-do-i-prevent-specific-pages-from-getting-indexed-by-search-engines/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text field available per image in the accessibility panel; an AI plugin (Alt Text Go) can auto-generate it, but native manual entry works out of the box.",
+      "source": "https://www.framer.com/help/articles/guide-to-web-accessibility-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Blogging is built via the native CMS (collections + templated detail pages), not a separate dedicated blog module.",
+      "source": "https://www.framer.com/cms/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "CMS 'Collections' are fully custom content types with up to 30 configurable fields (text, rich text, image, date, reference, enum, arrays, etc.).",
+      "source": "https://www.framer.com/developers/cms",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Achieved via CMS reference/multi-select fields linking one collection to another (e.g., a Categories collection linked to Articles), not a dedicated built-in taxonomy system.",
+      "source": "https://www.framer.com/cms/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": false,
+      "note": "No native 'publish at a future date/time' scheduling for CMS items as of research date; common workarounds are a manual Draft toggle field or third-party plugins (e.g., CMS Auto Publish, Framer CMS Scheduler) that add true scheduling.",
+      "source": "https://www.framer.community/c/requests/schedule-a-cms-item-to-go-live-at-a-certain-date",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Covered by the same project-wide Version History mechanism as design changes (snapshots on a decaying interval), not a per-CMS-item revision log.",
+      "source": "https://www.framer.com/academy/lessons/version-history",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Roles include Editor, Content Editor, and Viewer, with Content Editors scoped to CMS/on-page content edits without canvas/layout access.",
+      "source": "https://www.framer.com/help/articles/member-roles-and-permissions/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No native RSS feed generation confirmed; multiple third-party plugins (Feedify RSS, Feed Control, RSS to CMS) exist specifically to fill this gap, which corroborates the absence of a native feed.",
+      "source": "https://www.framer.community/c/support/how-to-provide-rss-service",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "New 'Server API' (framer-api npm package, open beta since Feb 2026) allows any server to read and write CMS collections, publish changes, and update project settings via an API key; free during beta. Separate from this, the in-editor Plugin API also exists (read-only for user 'Unmanaged' collections, read-write for plugin-owned 'Managed' collections).",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Native Form component (10+ input types, multiple variants) is free and available across all plans, including Free, with unlimited submissions as of Framer's current pricing structure; also supports native webhooks to send submissions to email, Google Sheets, Zapier/Make, or a custom endpoint.",
+      "source": "https://www.framer.com/forms/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "No native members-only/gated-content or paywall system. Reachable only via third-party marketplace plugins built by independent developers (e.g., FrameAuth by Danny Sapio, Thenty, Outseta, Gately, Auth Plugin), which add login, content-gating, and Stripe-based paid access on top of a Framer site.",
+      "source": "https://www.framer.com/marketplace/plugins/frameauth/",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Framer has no built-in cart, checkout, product database, or payment processing of its own. All commerce is bolted on via third-party plugins/integrations (Stripe Payment Links for simple one-off sales; Shopify-bridging plugins like Frameship, ShopiFrame, or Framer Commerce for full storefronts).",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "No native product limits exist because there is no native product catalog; limits are entirely a function of whichever third-party plugin/Shopify plan is used.",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None from Framer itself (it never touches the transaction); fees come entirely from whichever payment processor or plugin is used (Stripe's standard processing fees, or a third-party plugin's own subscription/license cost).",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Not native. Reachable via third-party integration: Stripe (Payment Links or via a plugin), Shopify Payments/checkout (via Shopify-bridge plugins), PayPal, Gumroad, LemonSqueezy depending on the plugin chosen.",
+      "source": "https://checkoutpage.com/platforms/framer",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "No native digital product delivery; requires a third-party plugin or external service (e.g., Gumroad, LemonSqueezy) linked in.",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Only via a connected processor/plugin (e.g., a Stripe recurring Payment Link); nothing native.",
+      "source": "https://checkoutpage.com/blog/framer-ecommerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "Only through a third-party commerce plugin (e.g., Framer Commerce advertises Shopify Markets/local pricing support); not a native Framer capability.",
+      "source": "https://www.framer.com/marketplace/plugins/framer-commerce/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability, native or otherwise documented; out of scope for a site builder.",
+      "source": "https://www.framer.com/cms/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No cart concept exists natively; would depend entirely on whichever external commerce platform (e.g., Shopify) is bridged in, not on Framer.",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "None native. Entirely delegated to the connected commerce backend (e.g., Shopify's own shipping/tax settings when using a Shopify-bridge plugin).",
+      "source": "https://www.framer.community/c/support/framer-e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "CMS content can be exported/synced out via the Server API or plugin API (e.g., to Notion/Airtable) since content is structured data, but there is no one-click 'export all my content' file download documented; design/layout is not portable at all.",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Structured CMS data reachable via the Server API (JSON over WebSocket/REST-compatible). No native file-based export format (no CSV/XML export documented) and no code/HTML export of the site itself.",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Framer's own help center states plainly it does not offer HTML export for self-hosting, because published sites depend on backend services (pre-rendering, image optimization, SSR, CDN) coupled to Framer's infrastructure. Unofficial third-party scrapers (e.g., NoCodeExport, FramerExporter) can scrape a live published site's rendered output into static files, but this is not a supported/sanctioned export path and can break dynamic/CMS functionality.",
+      "source": "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Standard custom domain via DNS (A/CNAME records); domain remains owned by the customer at their registrar and can be pointed elsewhere at any time.",
+      "source": "https://www.framer.com/hosting/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The built site cannot run anywhere except Framer's own infrastructure; the 'reverse proxy' option only re-routes a custom domain/CDN layer in front of Framer, it does not move hosting off-platform.",
+      "source": "https://www.framer.com/help/articles/how-to-self-host-using-reverse-proxy/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The Server API can read all Collections (Managed and Unmanaged) in a project as structured data via an API key.",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: no code/HTML export path exists (officially confirmed), and the site cannot be self-hosted or run off-platform under any plan; content is somewhat portable via the Server API, but the design/build itself is fully locked to Framer's hosting.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "~30-60+ officially listed plugins at initial marketplace launch (per Framer's own March 2026 update post), growing steadily; separate from a much larger (2,000+) third-party template marketplace. No single official 'current plugin count' page found.",
+      "source": "https://www.framer.com/updates/plugins",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Server API (framer-api, open beta since Feb 2026) provides genuine external programmatic access via API key; there is also an in-editor Plugin API/SDK.",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native webhook support confirmed for form submissions (JSON POST to a configured endpoint), which is the documented bridge to Zapier/Make.",
+      "source": "https://www.framer.com/help/articles/framer-form-webhook-setup/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom Code (HTML/CSS/JS) embeds are available; not documented as plan-gated, though the surrounding page/site limits (pages, CMS items) that affect where you'd use it are plan-gated.",
+      "source": "https://www.framer.com/help/articles/guide-to-seo-features-and-tools/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "React-based code components (via Framer's Plugin/Component SDK) can be written for custom interactive elements; the core site builder itself is a proprietary visual canvas, not a conventional dev framework/stack you install locally.",
+      "source": "https://www.framer.com/developers/cms",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "framer-api npm package and Plugin SDK provide developer tooling for scripting against a Framer project (CMS sync, publishing, canvas updates).",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Supported indirectly via native webhooks (form submissions trigger a webhook that Zapier/Make can consume), not a first-party Zapier app listing found.",
+      "source": "https://www.framer.community/c/developers/how-can-i-integrate-zapier-make",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Google Search Console connector, Notion/Airtable CMS sync (via plugins/Server API), analytics platforms, and a growing plugin catalog (Dither, Doodles, CMS integrations). Ecommerce (Shopify) and payments (Stripe) are third-party plugin territory rather than native integrations.",
+      "source": "https://www.framer.com/updates/plugins",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Framer AI agents can generate editable pages, sections, copy, and visuals from a text prompt, refined conversationally on the canvas.",
+      "source": "https://www.framer.com/ai/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI agent can write and iterate on on-page copy as part of page/section generation.",
+      "source": "https://www.framer.com/ai/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI agent generates layouts and visuals directly on canvas as part of design generation; dedicated standalone AI image-generation tooling beyond that was not independently confirmed.",
+      "source": "https://www.framer.com/ai/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "AI agent can audit a site and surface 'contrast, typos, missing alt text, SEO gaps, inconsistent styles' on request.",
+      "source": "https://www.framer.com/ai/",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "AI usage is metered via 'credits' (Free: 500/day up to 1,000/mo; Basic: 1,000/mo; Pro: 3,000/mo; additional credit bundles purchasable). Legacy standalone tools 'Workshop' and 'Wireframer' have been superseded by the current conversational AI agent, though Workshop remains accessible on older models. AI can also set up and populate CMS collections from a description, and can translate/localize an entire page's copy while preserving layout.",
+      "source": "https://www.framer.com/blog/ai-credits-simpler-plans-and-lower-prices/",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment based on this file's own SEO cells. In favor: pages are pre-rendered to HTML (not client-rendered JS) so AI crawlers get full content without executing JavaScript; Framer serves a markdown version of pages to agents via an 'Accept: text/markdown' header or a '?md' URL suffix specifically to aid LLM parsing; automatic self-referencing canonical tags (seo.canonical_control) and automatic XML sitemap (seo.xml_sitemap) reduce duplicate/undiscoverable content; native hreflang (seo.hreflang) helps multi-locale sites get cited correctly; robots.txt is both auto-generated and fully replaceable (seo.robots_txt_editable), and Framer states it is regularly tested against GPTBot, PerplexityBot, Google-Extended, and other AI crawlers, which are allowed by default. Holding it back from 'strong' without caveat: structured data is manual-JSON-LD only, not automatic (seo.structured_data), so most Framer sites won't have schema markup unless the owner adds it; and Core Web Vitals, while good overall (78.4% pass rate), are notably weaker on mobile (69.0%) than desktop (87.6%), and page speed is a factor in crawl/render reliability for AI systems. On balance the platform-level plumbing (rendering, markdown delivery, canonicals, sitemap) is unusually AI-crawler-aware for a website builder, so 'strong' fits, with the caveat that AEO outcomes for any individual site still depend on the owner adding structured data.",
+      "source": "https://www.framer.com/help/articles/make-site-readable-by-ai-agents/",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Supported but not automatic: Framer does not auto-generate an llms.txt file. Site owners create their own (TXT or JSON, Markdown recommended) and upload it via Static Files under Domains, after which it's served at /llms.txt; a third-party marketplace plugin ('LLM Text Generator') can scan the project and generate one automatically, but that's an add-on, not a built-in generator. This is a Pro/Scale/Enterprise feature (Static Files gating), not available on Free/Basic.",
+      "source": "https://www.framer.com/help/articles/llms-txt-framer/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "No dedicated per-bot UI toggle (e.g. individual switches for GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot) was found in official docs. Control is via the same general mechanisms used for search SEO: per-page noindex, and robots.txt, which is auto-generated but can be fully replaced with a custom file via Static Files (see seo.robots_txt_editable). Framer's own AI-readiness doc states all AI and search crawlers are allowed by default and that individual pages can be marked noindex or specific agents restricted 'through your site settings,' but doesn't document a distinct AI-bot-specific control panel beyond that, so this reads as robots.txt-level (basic) rather than a granular native permission matrix.",
+      "source": "https://www.framer.com/help/articles/make-site-readable-by-ai-agents/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No official first-party MCP server from Framer B.V. as of research date. The Server API (framer-api, open beta) is a conventional REST/API-key integration, not an MCP endpoint. AI-agent access to Framer projects exists only through third-party/community marketplace plugins (e.g., an 'MCP: AI Plugin' by independent developer Tommy D. Rossi, and unofficial GitHub projects), which is the opposite of an official offering.",
+      "source": "https://www.framer.com/updates/server-api",
+      "verified": "2026-07-09"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Built-in analytics dashboard is included by default on every plan (Analytics tab in the toolbar, no setup required), tracking unique visitors, pageviews, live visitors, bounce rate, session duration, traffic sources, UTM parameters, top pages, 404s, entry/exit pages, geography, device, browser, and OS. History depth is plan-gated (Basic/Pro: 30 days, Scale: 90 days, Enterprise: back to November 2024), but the dashboard itself is not an add-on. This is distinct from the separately-priced 'Convert' add-on, which layers on A/B testing, funnels, and custom triggers on top of the native analytics.",
+      "source": "https://www.framer.com/help/articles/how-framer-s-built-in-analytics-work/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": true,
+      "note": "Framer's built-in analytics do not use cookies or tracking technologies, are anonymized, and are GDPR-compliant by default, so no cookie consent banner is required to run them.",
+      "source": "https://www.framer.com/analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session replay in Framer's built-in analytics or the Convert add-on. Available only through official marketplace plugins built by third-party developers (e.g., OptiScope, which bundles session recordings with heatmaps and scroll tracking) or external tools connected via embed/webhook (Hotjar, Microsoft Clarity).",
+      "source": "https://www.framer.com/marketplace/plugins/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmap view in the built-in analytics dashboard. Reachable via official marketplace plugins from third-party developers (e.g., Humblytics, OptiScope) or external tools like Hotjar/Clarity, not a first-party Framer feature.",
+      "source": "https://www.framer.com/marketplace/plugins/",
+      "verified": "2026-07-09"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Editor / Content Editor / Viewer roles, with edit rights further scoped to Content, Canvas, and Publishing permissions individually; Viewers are free/unlimited.",
+      "source": "https://www.framer.com/help/articles/member-roles-and-permissions/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Real-time multiplayer editing with visible collaborator cursors/avatars.",
+      "source": "https://www.framer.com/help/articles/live-collaboration-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Branching workflow: isolated branch copies get a shareable preview URL for stakeholder review, then a 'Review Changes' diff view before merging ('Apply') into the main published version.",
+      "source": "https://www.framer.com/help/articles/how-to-use-branches-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "Staging & Versions lets you pin a specific version to the live custom domain while continuing to edit/preview on the base domain; separate from per-branch preview URLs.",
+      "source": "https://www.framer.com/help/articles/staging-and-versions/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": null,
+      "note": "Could not independently confirm a native in-canvas commenting feature (distinct from branch review/diffing) from official sources within research scope.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "No official documentation of a dedicated activity/audit log surfaced during research; Enterprise security materials reference monitoring/compliance controls generally but not a customer-facing audit log feature specifically.",
+      "source": "https://www.framer.com/enterprise/infrastructure/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "Framer pricing is per-project, not per-account or per-workspace: each individual site requires its own separate plan subscription to get a custom domain, higher limits, or branding removal, confirmed by the existence of a dedicated 'move a subscription between projects' flow where moving a plan to a new project removes the custom domain from the original one. A workspace can hold unlimited projects and centralizes payment method/invoicing across them ('share the same billing setup'), and Enterprise workspaces can pool/allocate seats across sites, but that is shared account administration, not one subscription unlocking paid features on multiple sites at once.",
+      "source": "https://www.framer.com/help/articles/move-a-site-plan-between-projects/",
+      "verified": "2026-07-09"
+    },
+    "support.channels": {
+      "value": "In-app 'Contact Support' (Product Experts) and email (support@framer.com) on Basic/Pro; Enterprise adds Slack, Microsoft Teams, and a named Product Specialist/Engineering contact with custom onboarding.",
+      "source": "https://www.framer.com/help/articles/support-explained/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No always-on support confirmed. Documented response-time targets are up to 72 hours (general product support) and up to 24 hours (in-app support); Enterprise cites a median first-response under 10 minutes but as an SLA/quality metric, not a 24/7 guarantee.",
+      "source": "https://www.framer.com/help/articles/support-explained/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: extensive, well-organized official Help Center plus a separate structured 'Framer Academy' course library covering CMS, localization, animation, and version control in depth; above average for the category.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "~25,700 members on the official Framer Discord server; also an active Framer Community forum (framer.community) and an ~11,000-follower subreddit.",
+      "source": "https://discord.com/invite/framer",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2 Type 2",
+      "note": "SOC 2 Type 2 attestation available to Enterprise customers via Framer's Trust Center; SOC 2 Type 1 completed prior to Type 2. No ISO 27001 certification found during research.",
+      "source": "https://www.framer.com/legal/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Continuous off-site backups with restoration processes tested every 30 days, per Framer's security documentation; combined with project Version History for content/design rollback.",
+      "source": "https://www.framer.com/legal/security",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Built-in accessibility panel: custom semantic HTML tags, alt text fields, custom tab order, reduced-motion setting, and a documented contrast-ratio guide; a dedicated WCAG AA/AAA Contrast Checker and an AI alt-text generator are available as marketplace plugins rather than fully native tools.",
+      "source": "https://www.framer.com/help/articles/guide-to-web-accessibility-in-framer/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native Locales system: add a locale, all text strings (titles, descriptions, alt text) populate into a per-page localization table for translation.",
+      "source": "https://www.framer.com/help/articles/adding-a-new-locale/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Manual translation entry or AI Translation (partial or full automatic translation) directly in the Localization view.",
+      "source": "https://www.framer.com/help/localization/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "hreflang and lang tags generated and managed automatically once locales are configured; also supports 'Automatic Locale' redirection based on visitor browser language.",
+      "source": "https://www.framer.com/help/articles/how-does-automatic-locale-work/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not independently confirm native RTL layout mirroring support (vs. just RTL text rendering) from official Framer sources within research scope; flagging for manual verification rather than guessing.",
+      "source": null,
+      "verified": "2026-07-08"
+    }
+  }
+}

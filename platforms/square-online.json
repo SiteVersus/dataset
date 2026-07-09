@@ -1,0 +1,755 @@
+{
+  "slug": "square-online",
+  "name": "Square Online",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Square (Block, Inc.)",
+      "note": "Square Online is Square's own free website/online-store builder (built on Weebly technology after Square's 2018 acquisition of Weebly, but developed and marketed as a distinct product from legacy Weebly). Square rebranded to Block, Inc. in December 2021.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2018,
+      "note": "Square Online launched in 2018 (originally as Square Online Store) as Square's own store builder, later absorbing much of Weebly's editor technology post-acquisition. Distinct from Weebly's 2006 founding date.",
+      "source": "https://en.wikipedia.org/wiki/Square,_Inc.",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary, closed-source hosted SaaS bundled into Square's commerce platform.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (commercial SaaS)",
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Existing or new Square sellers who want their online store and in-person POS/inventory on one unified account",
+        "Simple free storefronts funded by transaction fees rather than a subscription",
+        "Retail and restaurant businesses using Square hardware in-store that want matching online ordering"
+      ],
+      "note": "Square explicitly steers new signups to Square Online (over legacy Weebly) because it shares one Item Library, one Orders feed, and one Square Payments account with Square POS.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://squareup.com/us/en/pricing",
+      "note": "Square Online no longer has a standalone pricing page with its own plan names; online-store features are now bundled into Square's unified Free/Plus/Premium subscription tiers (unified pricing launched October 6, 2025). squareup.com/us/en/online-store/plans redirects into the same unified pricing content.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Square Free ($0/month) includes the website builder and online store with no subscription cost; monetized entirely through per-transaction processing fees.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No custom domain (square.site subdomain only), Square branding/ads shown, higher online processing fee (3.3% + 30 cents vs. 2.9% + 30 cents on paid plans), no abandoned-cart recovery, fewer design-customization tools (mega menus, dynamic carousel banners, marquee text, item badges are Plus-plan features). Products/items are unlimited even on Free.",
+      "note": "Unlike Weebly's legacy tiers, Square's current Free plan has no separate 'Personal' step-up; the only paid tiers are Plus ($49/mo) and Premium ($149/mo), both far above typical website-builder entry pricing because they bundle full commerce/POS software.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Square Plus and Square Premium each include a 30-day free trial; Square Free itself has no time limit and can be used indefinitely as a free tier.",
+      "note": null,
+      "source": "https://community.squareup.com/t5/Getting-Started/Money-back-guarantee/td-p/35888",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 49,
+      "note": "Square Plus is $49/month per location, flat (not billed lower annually; Square's unified pricing is a flat per-location monthly rate, not an annual-discount structure like classic website builders). This is the cheapest plan that unlocks a custom domain and branding removal.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 49,
+      "note": "Square Plus ($49/mo) is marketed as Square's 'Best value' plan in the unified 3-tier structure (Free / Plus / Premium); Premium is $149/mo and positioned for larger, multi-location or high-volume sellers.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 0,
+      "note": "Online selling (shopping cart, unlimited items, checkout via Square Payments) works on the $0 Free plan; a custom domain and branding removal require upgrading to Plus ($49/mo).",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Square Plus ($49/mo per location)",
+      "note": "Square branding is only removed once a custom domain is connected, which requires Plus or Premium; Free-plan sites keep Square branding and the square.site subdomain.",
+      "source": "https://squareup.com/help/us/en/article/6916-connect-your-domain-with-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Square's unified per-location pricing ($0 / $49 / $149) is flat month to month with no annual-commitment discount and no documented introductory-rate-that-increases-at-renewal pattern; Square explicitly markets 'no locked-in contracts, cancel or switch anytime.'",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "note": "30-day money-back guarantee referenced in Square's official community/support guidance for subscription plans; functions similarly to the 30-day free trial on Plus/Premium (cancel within the window at no cost).",
+      "source": "https://community.squareup.com/t5/Getting-Started/Money-back-guarantee/td-p/35888",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Online processing fees are 3.3% + 30 cents on Free vs. 2.9% + 30 cents on Plus/Premium; all payments must run through Square's own processor (no Stripe/PayPal checkout option), so this fee cannot be shopped elsewhere. Plus/Premium ($49-$149/mo per location) also bundle full POS, inventory, staff, and marketing software well beyond a typical website plan, so the sticker price reflects Square's whole commerce suite, not just the website.",
+      "note": null,
+      "source": "https://squareup.com/us/en/payments/our-fees",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Drag-and-drop elements placed within preset sections/layouts (Weebly-derived editor), not a freeform canvas.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Click-to-edit text and elements directly in the site editor.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "The editor has undo/redo (including Ctrl/Cmd+Z) for the current open session only; undo history is lost once you exit the editor, close the tab, or navigate away, and text is auto-committed (no longer undoable) once you click outside the element. No persistent version history or site rollback exists; Square support has confirmed there is no way to roll back a published site to a prior version.",
+      "source": "https://community.squareup.com/t5/General-Discussion/Is-there-any-way-to-rollback-a-site/m-p/264273",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Text elements save automatically once you click outside them, but this is commit-on-blur rather than continuous background autosave, and there's no draft recovery if the browser crashes mid-edit.",
+      "source": "https://community.squareup.com/t5/Weebly-Community-Feedback/How-to-undo-and-redo-in-the-Site-Editor/td-p/599953",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": null,
+      "note": "Could not verify current official status of a dedicated Square Online mobile editing app (distinct from the Weebly app, which Square discontinued December 1, 2025) from official sources. The main Square app supports item/order management but full site-editor mobile support was not confirmed. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Square support confirms page content itself carries over when switching category-page templates, but 'advanced customizations' (colors, fonts, custom HTML, header) and all catalog content on that page are lost in the switch. Also unlike a traditional theme system, Square Online only offers two category-page layouts (Shop All / Order Online) rather than a switchable theme library.",
+      "source": "https://community.squareup.com/t5/Online-Store/How-do-I-switch-my-Square-Online-site-template/td-p/156459",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial: simple section-based drag-and-drop editor with a small, guided feature set aimed at sellers who are not web designers; easier to pick up than Webflow or WordPress, comparable to Weebly and Wix's simpler modes.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Conflicting signals from official/semi-official sources: Square's marketing site (squareup.com/us/en/website-themes) presents a theme gallery, but the page renders client-side (no static count retrievable), and an official Square Community moderator states category pages only offer two layout options (Shop All / Order Online) rather than a large switchable theme library. Left null rather than guess at an exact count.",
+      "source": "https://squareup.com/us/en/website-themes",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": null,
+      "note": "Could not verify an official, documented custom font upload feature for Square Online from squareup.com sources (over 100 built-in font options are offered per marketing copy, but upload-your-own-font capability was not confirmed). Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Site editor produces responsive layouts automatically; no documented per-breakpoint editing controls.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "no",
+      "note": "No native custom-CSS field in the Square Online site editor; official and community sources confirm there is currently no place to add CSS directly, and even wrapping styles in a <style> tag inside the header code field throws an error. The only workaround is injecting CSS via JavaScript through the header code field or the developer Snippets API (which excludes checkout pages).",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Custom code / third-party embeds and the header/footer 'Tracking codes' field exist, but the Snippets API (the documented developer path for injecting scripts) is an early-access program and code cannot run on checkout pages; broad JS injection availability by plan tier was not fully confirmed, so treated as gated/limited rather than unconditionally yes.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": null,
+      "note": "Could not verify official documentation of native scroll/interaction animation tools (Square's marketing copy mentions dynamic carousel banners and marquee text as Plus-plan features, but not general animation/interaction tooling). Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Site-wide 'Site Styles' (colors, fonts, button styles, icon sets) are configurable and apply across the whole site per Square's website-builder marketing page.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "template-bound",
+      "note": "Editorial: section-based editor with a fixed element/layout set (effectively two category-page layouts), no native custom CSS, and design customization concentrated in Plus-tier features (mega menus, banners, badges); flexibility is narrower than Wix, Squarespace, or Webflow.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Fully closed hosted platform; no self-hosting path.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": null,
+      "note": "Could not confirm a specifically-named CDN offering from official Square sources. Left null rather than assume.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Free SSL is included in the website builder's core feature set.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No published uptime SLA or guarantee percentage found in official Square terms or documentation. Square's status page and third-party monitors show periodic outages (e.g., a multi-hour DNS-related outage in September 2023, two shorter 2026 incidents) but no contractual SLA. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited bandwidth on all plans, including Free, per Square's marketing copy; no published storage cap distinct from item/catalog limits (which are also unlimited).",
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": null,
+      "note": "Could not verify a documented static-site export/archive feature for Square Online (distinct from Weebly's ZIP Archive tool, which is a legacy-Weebly feature). Square Online's own export paths are CSV-based (items, customers) rather than a full static HTML export. Left null rather than guess a definitive 'no.'",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Square Online is fully hosted SaaS with no self-hosting path or exposed server/update management; inferred from the platform's structure since no official statement explicitly ruling out self-hosting was needed given the closed hosted-builder model confirmed across Square's own docs.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 0.0,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API, technology 'Square Online': combined (desktop+mobile) 'overall good' pass rate is 4 of 11,700 tested origins = 0.0% (desktop 2/2,918 = 0.1%; mobile 2/8,782 = 0.0%). This is a persistent pattern, not a one-month anomaly: Dec 2025-May 2026 all show combined pass rates of 0.0-0.1%. The 'Weebly eCommerce' technology tag returns no data (empty result set) in the HTTP Archive API, so 'Square Online' is the only applicable tag.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Square%20Online&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Square automatically resizes item images so they have the perfect size and configuration no matter where they're displayed, with no merchant configuration required; community reports suggest WebP conversion coverage may be inconsistent across page types, but automatic resizing itself is confirmed.",
+      "source": "https://squareup.com/us/en/the-bottom-line/inside-square/square-online-customization-updates",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Square Online sites and item images are automatically adjusted to fit mobile, tablet, and desktop screen sizes with no merchant configuration; no documented LQIP or blur-up placeholder behavior.",
+      "source": "https://squareup.com/help/us/en/article/6948-insights",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Could not verify from official sources whether images are lazy-loaded by default. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Fully managed hosting with no documented owner-facing cache/CDN controls.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Square Dashboard has a native Insights section for Square Online: Traffic & Sources (unique visits, page views, referring sites, search terms) and Purchase Funnel (average sales per visit, conversion rate, add-to-cart rate/count), genuine traffic plus conversion depth, but requires Plus or Premium; Free does not get these reports.",
+      "source": "https://squareup.com/help/us/en/article/6948-insights",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Square requires merchants to add a third-party cookie banner (its preferred partner is Cookiebot) for GDPR/EU compliance, implying Square's own tracking is not cookieless by default.",
+      "source": "https://squareup.com/help/us/en/article/7149-eu-cookies",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No official Square documentation describes a native session-replay feature; Lucky Orange is listed in the Square App Marketplace as a one-click-install third-party integration providing session recordings.",
+      "source": "https://squareup.com/us/en/app-marketplace/app/lucky-orange",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmap feature; the same Lucky Orange App Marketplace integration used for session replay also provides dynamic heatmaps.",
+      "source": "https://squareup.com/us/en/app-marketplace/app/lucky-orange",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO settings (title, description) for pages, items, and categories via Site Editor and Item Library.",
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": null,
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Standard pages sit at root level; items and categories follow fixed URL patterns tied to the online-store structure (e.g., product/category paths) that can't be fully restructured; Stories (blog) posts follow their own fixed path.",
+      "note": null,
+      "source": "https://squareup.com/help/us/en/article/6953-optimize-your-items-for-search-engines",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native, true 301 redirects available to Square Online Free, Plus, and Premium subscribers alike (not plan-gated); limited to one redirect per page and only works for URLs on the same domain (not useful for cross-domain migrations), and doesn't support redirecting file types like images or PDFs.",
+      "source": "https://squareup.com/help/us/en/article/7045-redirects",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": null,
+      "note": "Could not verify a manual canonical-tag override feature in official Square documentation; Square likely auto-generates canonicals but explicit site-owner control was not confirmed. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "Auto-generated robots.txt exists at /robots.txt on publish but is not manually editable by the site owner per official/community guidance; this is treated as a safety feature to prevent accidental de-indexing.",
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Auto-generated sitemap referenced in the site's robots.txt; updates automatically as pages/items are added.",
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No official documentation confirming automatic schema.org/JSON-LD markup for products or pages; the only documented path for injecting custom code (including JSON-LD) is the header code/tracking field or the developer Snippets API, which is manual and excludes checkout pages.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "No native hreflang management; Square's own App Marketplace learning-hub content documents Weglot (a third-party app) as the path to multilingual sites with automatically-added hreflang tags and language-specific subdomains.",
+      "source": "https://squareup.com/us/en/app-marketplace/learning-hub/localization-with-weglot",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Native 'Customize social media links' settings let site owners control the Open Graph image and text shown when a page is shared on Facebook/social platforms.",
+      "source": "https://squareup.com/help/ca/en/article/6937-change-the-look-of-social-media-links",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page 'Search visibility' setting under page SEO settings lets owners choose 'Hidden from search engine results' on a page-by-page basis; the page stays live and reachable by direct link, but is excluded from indexing.",
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Image alt text is editable as part of official item/page SEO guidance.",
+      "source": "https://squareup.com/help/us/en/article/6953-optimize-your-items-for-search-engines",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "'Stories' is Square Online's native blog feature for business updates, product highlights, and articles.",
+      "source": "https://squareup.com/help/us/en/article/7085-create-stories-in-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "no",
+      "note": "Dynamic content is limited to Stories (blog) posts and store items/categories; no general-purpose custom content types or collections documented.",
+      "source": "https://squareup.com/help/us/en/article/7085-create-stories-in-square-online-store",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": false,
+      "note": "Stories support categories only; Square does not currently offer a way to add tags to blog Stories (categories can be used as a tag-like workaround, but true multi-tag taxonomy is not supported). Store items separately support categories.",
+      "source": "https://community.squareup.com/t5/Square-Online/Tag-or-Categorize-Stories/td-p/659346",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": null,
+      "note": "Could not verify official documentation confirming a scheduled-publish feature for Stories posts (distinct from legacy Weebly's confirmed blog-post scheduling). Left null rather than assume Square Online inherited this exact feature.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "No persistent content revision/rollback history; consistent with the confirmed absence of site-wide version rollback (editor.undo_revision_history).",
+      "source": "https://community.squareup.com/t5/General-Discussion/Is-there-any-way-to-rollback-a-site/m-p/264273",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Team members can be added with permission sets (Standard/Enhanced/Full) that grant Square Online/dashboard access, enabling multiple people to manage site content.",
+      "source": "https://squareup.com/help/us/en/article/5822-employee-permissions",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "Confirmed by official Square Community staff: Square Online does not currently generate an RSS feed from Stories, and it is not on the roadmap. Owners can manually embed an externally-hosted RSS feed into a page section, but the platform does not produce one natively.",
+      "source": "https://community.squareup.com/t5/Online-Store/RSS-Feed-for-Stories/m-p/659860",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "plugin",
+      "note": "The Sites API (early access) only exposes site metadata (title, domain, published status), not content read/write; the Snippets API injects head-only scripts. Neither is a general-purpose content CRUD API for site owners.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Built-in form builder with pre-built templates (Contact Us, Catering Request, RSVP, Custom Quote, Appointment Request, Event Request, Wholesale Inquiry), field customization, reCAPTCHA, and email routing; submissions flow into the Square Messages inbox. Available to Free, Plus, and Premium subscribers.",
+      "source": "https://squareup.com/help/us/en/article/6870-add-a-contact-form-to-your-square-online-store",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "Square Online's only native gating mechanism is binary site or page password protection (Plus/Premium only), not a true membership system with accounts or tiers; Square Subscriptions is recurring billing for items/services, not content gating, and no official membership app was confirmed.",
+      "source": "https://squareup.com/help/us/en/article/7047-password-protection",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Shopping cart, checkout, and Item Library-based catalog are built into every plan including Free.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No documented item/product limit on any plan, including Free; Square's own marketing and support-community responses confirm unlimited items with photos, descriptions, and variations across all tiers.",
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "No separate Square platform transaction fee on top of processing (unlike Weebly's legacy 3% platform fee); Square's revenue on Free comes from a higher payment-processing rate instead. Online processing: 3.3% + 30 cents (Square Free) vs. 2.9% + 30 cents (Square Plus/Premium); in-person: 2.6% + 15 cents (Free), 2.5% + 15 cents (Plus), 2.4% + 15 cents (Premium).",
+      "note": null,
+      "source": "https://squareup.com/us/en/payments/our-fees",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Square Payments only. Checkout is automatically configured to Square's own processor; Stripe and PayPal are explicitly not supported as checkout processors on Square Online per official Square Community staff confirmation. Digital wallets and buy-now-pay-later options layer on top of Square as the processor: Apple Pay, Google Pay, Cash App Pay, Afterpay, Square gift cards, and Square Pay (saved card).",
+      "note": "This is a significant lock-in point versus most competitors (Shopify, Squarespace, Weebly, Wix) which support Stripe and/or PayPal as alternative or additional processors.",
+      "source": "https://squareup.com/help/us/en/article/7014-accept-payments",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": null,
+      "note": "Could not verify current official documentation confirming native digital-goods/downloadable-product sales on Square Online (a feature Weebly historically listed on paid plans). Left null rather than assume Square Online inherited this exact feature under the new unified pricing.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Square supports recurring/subscription billing (weekly, bi-weekly, monthly, quarterly, bi-annual, annual) with auto-charge to a saved card; Square Plus specifically calls out enabling 'subscriptions' as a plan feature for online items.",
+      "source": "https://squareup.com/help/us/en/article/7627-get-started-with-subscriptions-in-dashboard",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Official Square support confirms Square does not support multi-currency payments; a Square account only accepts the currency of the country it was activated in (e.g., USD-only for a US account). International buyers can still purchase, but their card issuer handles the conversion, and displayed prices remain in the seller's single account currency.",
+      "source": "https://squareup.com/help/us/en/article/5415-can-i-accept-multiple-currencies-with-square",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Square Online shares one Item Library and inventory pool with Square POS/Retail hardware by design; online and in-store inventory cannot be kept in separate pools, reflecting tight ecosystem integration rather than an optional add-on.",
+      "source": "https://squareup.com/us/en/point-of-sale/features/inventory-management",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "plan-gated",
+      "note": "Abandoned-cart emails are available to Square Online Plus and Premium subscribers only, not on the Free plan (no separate Square Marketing subscription required beyond Plus/Premium as of the current setup).",
+      "source": "https://squareup.com/help/us/en/article/8422-important-changes-to-your-square-online-abandoned-carts",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Automatic sales-tax calculation and shipping-rate tools are part of the online store; Square Premium adds 'real-time shipping rates' as a named plan feature per the unified pricing page.",
+      "note": null,
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Items/products and customers can be exported to CSV from the Square Dashboard; no documented full-site export (pages, Stories/blog content, design) comparable to Weebly's ZIP archive.",
+      "source": "https://squareup.com/help/us/en/article/7871-export-card-on-file-to-third-party-payment-processors",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "CSV for items/products and customers. No documented static HTML/site export.",
+      "note": null,
+      "source": "https://squareup.com/help/us/en/article/7871-export-card-on-file-to-third-party-payment-processors",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "No documented mechanism to export the built website (design, layout, pages) for use outside Square Online; only catalog/customer data exports to CSV.",
+      "source": "https://squareup.com/help/us/en/article/7871-export-card-on-file-to-third-party-payment-processors",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Externally-purchased/connected domains can be repointed elsewhere; Square-registered domains can generally be transferred out via standard registrar transfer processes (EPP code), consistent with Square's own domain-purchase terms.",
+      "source": "https://squareup.com/us/en/online-store/domains",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "No supported migration path to run a Square Online site off-platform; only catalog/customer CSV data is portable, and payment/card-on-file data migration to another PCI DSS Level 1 processor takes up to two weeks through a formal Square process, not a self-serve export.",
+      "source": "https://squareup.com/help/us/en/article/7871-export-card-on-file-to-third-party-payment-processors",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "The Sites API (early access) exposes only metadata (title, domain, publish status), not full page/content read-write access; not positioned as a general content-access API for site owners.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial: no site/design export path, no self-hosting, Square Payments is mandatory for checkout (Stripe/PayPal unsupported) so payment-processor choice itself is locked in, inventory is pooled with Square POS by design, and content/site APIs are metadata-only. Leaving Square Online means rebuilding the site and re-platforming payments simultaneously, a materially higher switching cost than most competitors in this dataset.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Square App Marketplace lists third-party integrations (e.g., Weglot for translation) alongside Square's own first-party apps (Marketing, Loyalty, Team Communication); no official total app count found. Historically Weebly's separate App Center listed 400+ apps (frozen to new submissions since Feb 2020), but that catalog is distinct from Square Online's own App Marketplace.",
+      "note": null,
+      "source": "https://squareup.com/us/en/app-marketplace/learning-hub/localization-with-weglot",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Square's broader REST/GraphQL API platform is extensive (Payments, Orders, Catalog, etc.), and a dedicated Online API (Sites API + Snippets API) exists specifically for Square Online sites, though the latter is early-access and metadata/script-only.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Square's platform-wide webhook system covers orders, payments, and catalog events relevant to an online store.",
+      "source": "https://developer.squareup.com/docs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "note": "Header/footer tracking-code embeds exist, but broad custom-code embedding is constrained (no custom CSS field at all; JS/Snippets API excludes checkout pages and is early-access); treated as limited/gated rather than a clean yes.",
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "No modern dev framework/stack for site building itself; developer extensibility is via Square's general REST/GraphQL Payments-and-Commerce API platform plus the early-access Online API (Sites API, Snippets API) for site metadata and head-script injection.",
+      "note": null,
+      "source": "https://developer.squareup.com/docs/online-api",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": null,
+      "note": "Square's broader developer platform documents SDKs in multiple languages, but no dedicated CLI for Square Online site development was confirmed. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Square has an official Zapier integration covering orders, customers, and catalog events usable with Square Online stores.",
+      "source": "https://developer.squareup.com/docs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Deep native integration with the rest of the Square ecosystem: Square POS/Retail (shared Item Library and single inventory pool), Square Payments (mandatory processor), Square Marketing (email campaigns, abandoned-cart emails), Square Loyalty, Square Gift Cards, Square Team Communication, plus social/marketplace channels (Facebook Shops, Instagram, Pinterest, Google Product Listings, Google Food Ordering).",
+      "note": null,
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": null,
+      "note": "Could not verify an official AI-driven full-site-generation tool (like Wix ADI or Squarespace Blueprint) for Square Online from squareup.com sources. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "Square's official AI-tools press release confirms an 'AI-assisted copy generator' for Square Online that writes both short and long-form website content, from headlines to blog (Stories) posts, and auto-written product descriptions in the Item Library.",
+      "source": "https://squareup.com/us/en/press/square-ai-tools",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "Square's Photo Studio app (integrated with the commerce/website ecosystem) generates AI product-photo backgrounds from 50+ style prompts, per Square's official AI-tools announcement.",
+      "source": "https://squareup.com/us/en/press/square-ai-tools",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "Square's official AI copy generator is explicitly marketed as helping sellers 'boost SEO' alongside content generation, though this is bundled into the general copy tool rather than a dedicated SEO-audit assistant.",
+      "source": "https://squareup.com/us/en/press/square-ai-tools",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "AI-assisted copy generator (headlines through blog/Stories posts, product descriptions) and AI-generated product-photo backgrounds (Photo Studio, 50+ style prompts) are Square's confirmed native AI features for Square Online, announced via Square's official generative-AI press release. No confirmed AI full-site-generation/setup wizard comparable to Wix ADI or Squarespace Blueprint.",
+      "note": null,
+      "source": "https://squareup.com/us/en/press/square-ai-tools",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Editorial judgment: Square Online offers real but basic on-page SEO controls (title, description, slug, alt text) and an automatic sitemap, but no official documentation confirms automatic schema.org/JSON-LD generation for products, canonical-tag control is unconfirmed, and robots.txt is not owner-editable at all, which caps technical AEO control below platforms with fuller SEO/structured-data ownership.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "Square's own corporate site (squareup.com) publishes an llms.txt, but it documents Square's product ecosystem, not a capability exposed to Square Online merchants to generate one for their own storefront.",
+      "source": "https://squareup.com/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "Square Online does not expose robots.txt editing to merchants; an auto-generated robots.txt is published on publish but is not manually editable, per official SEO settings guidance and confirmed by long-standing community feature requests for this capability.",
+      "source": "https://squareup.com/help/us/en/article/6874-seo-settings-for-square-online-store",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Square officially offers a Model Context Protocol server (currently Beta) bridging AI assistants to the Square REST API platform (customers, orders, items, payments), available as a remote server or local Node.js setup with OAuth support. This is a developer/API-platform capability, not a Square-Online-storefront-content MCP specifically.",
+      "source": "https://developer.squareup.com/docs/mcp",
+      "verified": "2026-07-09"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Square's account-wide permission-set system (Standard/Enhanced/Full, or fully custom permission sets) governs team-member access to Square Online/Dashboard alongside POS, inventory, and other Square services, more granular than a basic single-tier invite system.",
+      "source": "https://squareup.com/help/us/en/article/5822-employee-permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Square confirms merchants can create multiple Square Online sites from a single account, sharing one item catalog, available to Free, Plus, and Premium subscribers; no stated numeric cap or 'unlimited' marketing language, and each additional site needs its own domain to publish.",
+      "source": "https://squareup.com/help/us/en/article/7088-manage-multiple-websites-with-square-online-store",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": null,
+      "note": "Could not verify whether multiple team members can edit the Square Online site editor simultaneously (Weebly's legacy editor confirmed this; Square Online's own editor was not separately confirmed). Left null rather than assume.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native approval/review-before-publish workflow documented for Square Online.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "The site editor supports previewing changes before publishing; no dedicated separate staging environment/URL was confirmed.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature documented for Square Online.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": null,
+      "note": "Could not verify a team-activity/audit log specifically for Square Online site changes from official sources (Square does log some account-level activity for payments/team management, but site-edit-level audit trails were not confirmed). Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email/ticket and live chat for all sellers; phone support is limited (not available to all Free-plan sellers -- historically tied to owning Square hardware like Register/Terminal or a paid subscription); 24/7 Support Center help articles and community forum (community.squareup.com) for all users.",
+      "note": null,
+      "source": "https://squareup.com/help/us/en/article/4993-contact-square-support",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "Live chat support operates Monday-Friday, 6am-6pm Pacific Time, not 24/7; the Support Center/help articles are available 24/7 but that is self-serve documentation, not live support. Square Premium explicitly adds '24/7 phone support' as a named upgrade feature, confirming it is not available at lower tiers.",
+      "source": "https://squareup.com/us/en/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial: Square's Support Center has substantive, well-organized articles for most Square Online workflows (domains, SEO, redirects, payments), though the transition to unified pricing has left some legacy Weebly-era terminology and article cross-references (Professional/Performance plan names) inconsistent with current Free/Plus/Premium naming.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "The Square Community (community.squareup.com) is an official, actively-moderated forum covering Square Online, POS, and Payments with staff responses; no official member-count figures published.",
+      "note": null,
+      "source": "https://community.squareup.com",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2, SOC 1, and ISO 27001 at the Square/Block, Inc. corporate level; full PCI DSS compliance is built into Square Payments processing, and compliance documentation is available through Square's Trust Center.",
+      "note": null,
+      "source": "https://squareup.com/gb/en/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "none",
+      "note": "Square Online has no rollback/version-restore functionality for the site; the only documented recovery path is contacting Square support to manually restore the Item Library (catalog data only, not full site) to a prior date, and even that is not guaranteed self-serve.",
+      "source": "https://community.squareup.com/t5/General-Discussion/Is-there-any-way-to-rollback-a-site/m-p/264273",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No native accessibility auditing or remediation tooling found in Square's official Square Online documentation; ADA/WCAG compliance is handled entirely through third-party widgets (accessiBe, UserWay, All in One Accessibility) installed via embed code, not a first-party Square feature.",
+      "note": "Absence inferred from silence on squareup.com/us/en/website-builder's full feature list rather than an explicit official statement ruling it out; flagged for re-check if Square ships this later.",
+      "source": "https://squareup.com/us/en/website-builder",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "No native multi-language site builder; Square's own App Marketplace learning-hub content documents Weglot as the officially-promoted path to a multilingual Square Online site (100+ languages via machine translation plus manual editing).",
+      "source": "https://squareup.com/us/en/app-marketplace/learning-hub/localization-with-weglot",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native translation-management workflow; Square Online supports setting a single site display language manually (Settings > Language & Units), but multi-language content management runs entirely through the third-party Weglot app.",
+      "source": "https://squareup.com/us/en/app-marketplace/learning-hub/localization-with-weglot",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No native per-locale URL structure or hreflang management; Square's own guidance credits Weglot (third-party) with providing language-specific subdomains and automatically-added hreflang tags for multilingual SEO.",
+      "source": "https://squareup.com/us/en/app-marketplace/learning-hub/localization-with-weglot",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not verify native RTL language/layout support from official Square sources. Left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    }
+  }
+}

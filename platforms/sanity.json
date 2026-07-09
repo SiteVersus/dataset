@@ -1,0 +1,740 @@
+{
+  "slug": "sanity",
+  "name": "Sanity",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Sanity.io (Sanity Inc.)",
+      "source": "https://www.sanity.io/about",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2017,
+      "note": "Founded circa 2016-2017 by Simen Svale Skogsrud, Even Westvang, Oyvind Rostad, and Magnus Kongsli Hillestad in Oslo/San Francisco; publicly launched November 2017. Sources conflict on the exact founding vs. incorporation year (some cite 2016, one company-registry-style source cites October 2018 as the legal incorporation date); no single official Sanity-published timeline page was found confirming this precisely, so treat as approximate.",
+      "source": "https://www.sanity.io/about",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "headless-cms",
+      "note": "Split architecture: Sanity Studio is an open-source (MIT), self-hostable React/Vite editing application; Content Lake, the real-time structured-content datastore/backend it talks to, is a proprietary hosted service that cannot be self-hosted. No native frontend/theme rendering is provided; developers build the presentation layer separately (Next.js, Astro, Remix, etc.), which is the defining trait of headless CMS.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "False for the platform as a whole, matching how WordPress.com is scored: the Content Lake datastore/backend that every Sanity project requires is closed-source hosted infrastructure with no self-run option. Sanity Studio, the editing UI, is genuinely MIT open source (github.com/sanity-io/sanity). ",
+      "source": "https://github.com/sanity-io/sanity",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Sanity Studio: MIT License (open source). Content Lake (hosted backend/datastore): proprietary, closed-source SaaS; no self-hosted equivalent exists.",
+      "source": "https://github.com/sanity-io/sanity",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Developer teams building custom frontends (Next.js, Astro, Remix, etc.) backed by a structured content API",
+        "Content operations needing real-time multiplayer editing and granular content modeling",
+        "Marketing/editorial teams wanting a visual, click-to-edit preview (Presentation tool) on top of a headless architecture",
+        "Omnichannel content (web, mobile app, digital signage, etc.) served from one structured content source",
+        "Teams wanting portable, queryable structured content (GROQ/GraphQL) rather than a page-builder-style CMS"
+      ],
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.sanity.io/pricing",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Free tier is $0 forever (not a time-limited trial): 20 seats (Administrator & Viewer roles only), 2 datasets (public only), 10,000 documents, 1M API CDN requests/mo, 250k API requests/mo, 100GB assets, 100GB bandwidth/mo, 1,000 AI credits/mo.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "20 seats but limited to Administrator and Viewer roles only; 2 datasets, public visibility only (no private datasets); 10,000 documents; 1M API CDN requests/mo; 250,000 API requests/mo; 100GB asset storage; 100GB bandwidth/mo; 1,000 AI credits/mo; 3 days of document history retention.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No fixed-length free trial of a paid plan in the traditional sense. Sanity states every new project automatically gets temporary access to additional paid-tier features for a limited period at no cost, after which it settles onto the plan you've chosen (Free by default). The Free plan itself has no expiration.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 0,
+      "note": "Not applicable in the same sense as a website builder: Sanity is headless, so 'custom domain' is a frontend concern outside Sanity's own billing (there is no Sanity-hosted public website to attach a domain to). The Free plan ($0) is fully usable for a production Content Lake backing a self-hosted frontend on any domain. Growth tier (functionally the entry paid tier) is $15/seat/month, self-serve, no annual-commitment discount offered on Growth/Free per the pricing page.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 15,
+      "note": "Growth plan: $15 per seat/month, up to 50 seats, billed monthly (no annual self-serve discount listed for Growth/Free; only Enterprise customers can arrange annual billing via sales). Adds private datasets, Editor/Developer/Contributor roles, comments, task management, scheduled drafts, 90-day history retention.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Not applicable: Sanity has no native ecommerce product. Commerce is handled via third-party integrations (e.g., official Sanity Connect for Shopify) layered on top of a standard Free/Growth/Enterprise Content Lake plan; there is no separate 'ecommerce plan' or ecommerce-specific pricing tier.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable; Sanity Studio and Content Lake carry no platform branding/watermark on any plan (Free included) since there is no Sanity-hosted public-facing site to brand; the frontend is entirely developer-built and unbranded by default.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an intro-vs-renewal price gap; Growth is a flat $15/seat/month self-serve rate with no discounted first-term/promo pricing found on the official pricing page.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No money-back guarantee or refund policy was found stated on the official pricing page. Self-serve plans (Free/Growth) are usage-based/monthly with no minimum term mentioned, which reduces the practical need for one, but no explicit guarantee is documented.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Growth is priced per seat ($15/seat/mo up to 50 seats), so cost scales with team size, not just usage. Growth add-ons are separately billed: Dedicated Support $799/mo, Increased Quota (to 50k documents, 5M API CDN requests, 1M API requests, 500GB bandwidth/assets) $299/mo, Additional Datasets $999/dataset/month, and Extra Compute/AI credit overages at $0.05–$1.00 per unit. Because Sanity is headless, total cost of ownership also includes hosting/building the separate frontend (e.g., Vercel/Netlify) and, if used, AI Assist/agent-actions credit consumption; none of which are included in the Content Lake price.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "code-first",
+      "note": "Developers define content schemas as JavaScript/TypeScript objects; Sanity Studio then auto-generates a structured editing UI (forms, not a page canvas) from that schema. Studio is not a page-layout/drag-and-drop website builder; it is a structured-content editing workbench. A separate optional layer, the Presentation tool, adds click-to-edit and drag-and-drop *section reordering* on top of a developer-built frontend (see design/collaboration notes), but the core editing model is code-first schema definition.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": false,
+      "note": "No native drag-and-drop page/layout builder (this is a headless CMS with no page-rendering layer). The optional Presentation tool does support drag-and-drop *reordering of content sections* inside a developer-built live preview, but that is section-arrangement within a pre-built frontend, not visual page construction from scratch.",
+      "source": "https://www.sanity.io/docs/visual-editing/introduction-to-visual-editing",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "The Presentation tool's Visual Editing overlays let editors click any element in a live frontend preview (iframe) and jump directly to the corresponding field in Sanity Studio to edit it; true click-to-edit, though it requires the frontend developer to wire up overlay support (stega-encoded fields / data-sanity attributes) rather than working automatically on any arbitrary frontend.",
+      "source": "https://www.sanity.io/docs/visual-editing/visual-editing-overlays",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Full document-level History experience: view and (via the History API) restore prior revisions using the document's _rev property. Retention is plan-gated: 3 days (Free), 90 days (Growth), 365 days or custom (Enterprise); the latest published/draft version is always available regardless of plan.",
+      "source": "https://www.sanity.io/docs/user-guides/history-experience",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Studio sends edits to the backend as patches/transactions in real time as you type; there is no manual 'Save' button for draft content.",
+      "source": "https://www.sanity.io/docs/user-guides/history-experience",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native Sanity mobile app for content editing was found; Studio is a responsive web application (self-hosted or on sanity.studio) accessed via browser, not a dedicated iOS/Android app.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Not applicable in the website-builder sense; Sanity has no built-in visual 'templates' to switch between. Content lives independently of presentation, so in principle the same structured content can be re-rendered under an entirely new frontend; but there is no one-click theme-swap mechanism, and changing schemas requires developer migration work.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: Sanity requires a developer to define schemas in code and build/maintain a separate frontend application before any content team can use it. There is real editorial-side payoff (a clean, fast Studio UI once configured), but initial setup and ongoing schema/frontend maintenance demand real software development skills, unlike a hosted website builder a marketer could configure alone.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Not applicable / not published as a single figure; Sanity ships developer starter templates (Next.js, Astro, Remix, etc. quickstarts) rather than a curated count of visual site templates, since presentation is entirely developer-built and not part of the product.",
+      "source": "https://www.sanity.io/docs/visual-editing/introduction-to-visual-editing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": false,
+      "note": "No, in the website-builder sense; Sanity has no site-rendering layer, so there is no Sanity-native 'upload a font for your site' feature. Fonts are entirely a concern of the developer-built frontend, outside Sanity's product surface.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Not applicable in the visual-builder sense, but scored full-control because responsiveness is entirely up to the developer-built frontend code with zero platform constraints; the opposite of an automatic, platform-managed responsive layout.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Sanity places no restriction on CSS: the entire presentation layer (including all CSS) is written by the developer in the separate frontend codebase. Studio's own admin UI can also be customized/themed via its React-based Studio configuration API.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Same reasoning as custom CSS; the frontend is 100% custom-coded (any JS framework), and Studio itself is extensible with custom React components/plugins.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native animation/interaction authoring tool; Sanity has no page-design surface. Any animation is implemented by the developer in the frontend codebase, not configured inside Sanity.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": false,
+      "note": "No native design-token/global-style system for a rendered site (no site-rendering layer exists). Sanity's schema system defines *content* structure, not visual design tokens; any design-token system lives in the separate frontend codebase.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "editorial": true,
+      "note": "Editorial judgment: because Sanity imposes zero rendering layer, the frontend developer has complete design freedom (identical to hand-coding), the maximum possible flexibility of any platform in this comparison; at the cost of requiring that hand-coding to exist at all.",
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Content Lake (the structured-content datastore/API backend) is fully managed/hosted by Sanity on Google Cloud Platform infrastructure, included on every plan including Free. This covers only the content backend, not a rendered website; the frontend must be hosted separately (e.g., Vercel, Netlify, self-managed).",
+      "source": "https://www.sanity.io/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "False in the sense that matters: the Content Lake backend (the actual content datastore and APIs) is SaaS-only and cannot be self-hosted on any plan. Sanity Studio, the editing app, IS self-hostable (builds to static files servable anywhere), which distinguishes Sanity from fully closed hosted CMSs; but a working Sanity project always depends on Sanity's cloud.",
+      "source": "https://www.sanity.io/docs/studio/deployment",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Global CDN included on all plans for both the API CDN (cached GROQ/content queries) and the image asset pipeline (cdn.sanity.io), infrastructure on Google Cloud Platform.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Content Lake API and asset CDN are served over HTTPS by default; Enterprise adds support for custom CDN domains. (Applies to the Sanity-hosted backend/API only; SSL for the separately hosted frontend is that host's responsibility.)",
+      "source": "https://www.sanity.io/enterprise",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "No formal SLA on self-serve Free/Growth plans. Enterprise plan includes a contractual uptime SLA, described on Sanity's own marketing copy as '>99.9% uptime' with 24/7/365 monitoring and 24/7 incident response; exact contractual percentage and remedies are negotiated per Enterprise agreement, not published as a fixed number.",
+      "source": "https://www.sanity.io/enterprise",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Free: 100GB assets, 100GB bandwidth/mo, 1M API CDN requests/mo, 250k API requests/mo. Growth: same base 100GB assets/100GB bandwidth/1M CDN/250k API (upgradeable via the $299/mo Increased Quota add-on to 500GB bandwidth/assets, 5M API CDN requests, 1M API requests). Enterprise: custom quota.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Sanity Studio itself builds to a static dist/ folder (Vite-based SPA) hostable anywhere. Separately, dataset content can be exported via the CLI (sanity dataset export) as NDJSON + asset files for backup/migration; not a 'static site export' of a rendered website (there is no rendered website in Sanity itself), but full structured-content portability.",
+      "source": "https://www.sanity.io/docs/studio/deployment",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 56.7,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API (technology name 'Sanity'): combined desktop+mobile good-CWV rate 56.7% (9,020 of 15,918 origins). Desktop 63.5% (4,955 of 7,802 tested), mobile 50.1% (4,065 of 8,116 tested). HEADLESS CAVEAT: this measures real-world sites that use Sanity as a content backend, not a Sanity-rendered output; the actual frontend (framework, hosting, image handling, JS bundle size) is 100% developer-built and varies enormously per site, so this number reflects the *ecosystem* of Sanity-powered frontends (skews toward JS-framework sites, which is a plausible driver of the lower mobile score) rather than any performance characteristic Sanity itself controls.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Sanity&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "The auto=format URL parameter automatically returns WebP or AVIF based on the requesting browser's Accept header with zero developer-side format-detection logic required, edge-cached globally via cdn.sanity.io. Delivering these optimized URLs in markup is still up to the frontend developer.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks/image-urls",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Sanity computes a blurHash and base64 LQIP (low-quality image placeholder) automatically on every image upload as async asset metadata, and the image URL API supports w/h/dpr parameters for responsive delivery; constructing the actual srcset/sizes markup from those parameters is still a pattern the developer implements in their frontend.",
+      "source": "https://www.sanity.io/docs/image-metadata",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": false,
+      "note": "Not a platform-native feature; Sanity has no rendering layer, so lazy-loading of images/content is implemented by the developer in the frontend code (trivial to add, but not something Sanity provides or enforces automatically).",
+      "source": "https://www.sanity.io/docs/image-urls",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Site owners/developers control caching via the API CDN vs. non-cached API endpoint choice, GROQ query design, webhook-triggered revalidation (e.g., Next.js ISR/on-demand revalidation patterns), and image CDN cache behavior; far more caching control than a hosted builder, though it requires developer implementation rather than a UI toggle.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Not a built-in SEO panel (no such UI exists in a headless CMS); but because content schemas are fully custom, developers routinely add title/meta-description fields to document schemas, and the frontend template controls how they render. Marked true/possible via custom schema, not a shipped default.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Sanity ships a native 'slug' field type in the schema system specifically for editable, validated URL slugs, generated from a source field (e.g., title) with manual override.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by Sanity; there is no Sanity-controlled URL routing since there is no rendering layer. The frontend framework (Next.js, Astro, etc.) fully owns URL/route structure.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "no",
+      "note": "Not a Sanity feature; redirects are implemented and served entirely by the separately hosted frontend/hosting layer (e.g., Vercel redirects, Next.js middleware), not configured within Sanity itself. Some developers model a 'redirects' document type in Sanity content and consume it from the frontend, but that is a custom pattern, not a native product feature.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Achievable via custom schema fields consumed by the frontend template; no dedicated built-in canonical-tag feature since Sanity renders no HTML itself.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "Not a Sanity feature; robots.txt is served by the frontend hosting layer, entirely outside Sanity's product surface.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "none",
+      "note": "No native sitemap generation; Sanity provides the content via API; the frontend framework/developer is responsible for generating and serving an XML sitemap from that content.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No automatic schema.org generation. Developers model structured-data fields in the schema and render JSON-LD manually in the frontend template using that content.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "No native hreflang feature. Localization is achieved via field-level or document-level content modeling patterns (optionally with official plugins like @sanity/document-internationalization), and hreflang tags themselves must be rendered by the frontend using that locale data.",
+      "source": "https://www.sanity.io/docs/localization",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Achievable via custom schema fields (image, og title/description, etc.) rendered by the frontend template; no dedicated built-in OG panel since Sanity has no page-rendering UI.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable via a custom boolean/schema field consumed by the frontend's meta-robots rendering logic; not a native toggle since Sanity has no concept of a 'page' with rendering settings.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Sanity's native image field type supports an optional alt-text field out of the box (developers can enable/require it in schema configuration).",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": false,
+      "note": "No pre-built blog engine ships with Sanity; a 'blog' is a custom content model (document type + fields) the developer defines, then renders on the frontend. Official quickstart templates for blogs exist as starting points, but there is no native, ready-to-use blog feature.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "This is Sanity's core strength: fully custom document types/schemas defined in code, with typed fields, arrays, references, and validation; essentially unlimited custom content modeling, more flexible than plugin-based custom-post-type systems.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Achieved via native Reference and array-of-references field types linking documents (e.g., a Post referencing Category/Tag documents); not a dedicated 'taxonomy' feature by name, but fully supported and a standard modeling pattern.",
+      "source": "https://www.sanity.io/docs/schema-types",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Scheduled publishing (schedule a document/Content Release to go live at a future date/time) is a native Studio feature on the Growth plan and above; not available on Free.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native per-document History experience with restore-to-prior-revision capability; retention window is plan-gated (3/90/365+ days on Free/Growth/Enterprise).",
+      "source": "https://www.sanity.io/docs/user-guides/history-experience",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Real-time multiplayer editing with multiple named seats; Free plan supports up to 20 seats (Administrator/Viewer roles only), Growth up to 50 seats with a fuller role set (Editor, Developer, Contributor added).",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No native RSS feed generation; like sitemaps, this is left entirely to the frontend developer to build from the queried content, since Sanity has no rendering/output layer.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Multiple content APIs: GROQ query API (read, Sanity's own powerful query language) and REST-style HTTP API, Mutation API and the newer Actions API (both read-write, the latter is what powers Studio's own edits and supports the draft/publish authoring model), plus a GraphQL API that is explicitly READ-ONLY (mutations are not exposed through GraphQL; the Mutation/Actions APIs must be used instead). Live Content API supports real-time subscriptions.",
+      "source": "https://www.sanity.io/docs/content-lake/mutations-introduction",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "none",
+      "note": "No native ecommerce/checkout/cart functionality. Sanity offers an official 'Sanity Connect for Shopify' integration (syncs Shopify product data into Sanity content for editorial/merchandising use) and community plugins for other commerce platforms, but Sanity itself is not a commerce engine; the actual store/checkout logic lives in the connected commerce platform (Shopify, Stripe, etc.) or custom-built commerce code.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": null,
+      "note": "Not applicable; no native ecommerce product exists to have limits on. Any 'product' document count would just count against the standard document-count plan limit (10k Free / 25k Growth / custom Enterprise).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Not applicable; Sanity processes no payments and charges no transaction fees; any commerce transaction runs entirely through the connected commerce/payments platform (e.g., Shopify, Stripe), which sets its own fees.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "None native. Commerce is delegated entirely to a connected third-party platform (official Sanity Connect for Shopify integration is the most notable example); any gateway that platform supports can be used, but Sanity itself integrates with none directly for payments.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "No native commerce capability of any kind (see ecommerce.native); digital product delivery would require a separate commerce platform integration or fully custom build.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "No native subscriptions/recurring billing; would require a third-party commerce/payments platform integrated by the developer.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "No native commerce features of any kind; multi-currency selling would be handled entirely by a connected third-party commerce platform.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No native point-of-sale feature; not a commerce platform.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No native cart/checkout functionality exists to recover; would be a feature of whichever third-party commerce platform is integrated.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Not applicable; no native commerce engine; shipping and tax logic would live entirely in a connected commerce platform (e.g., Shopify) or custom-built checkout, not in Sanity.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Full dataset export via CLI (sanity dataset export) as NDJSON documents plus a separate assets folder; a complete, re-importable copy of all content and media, not a partial/collection-by-collection export.",
+      "source": "https://www.sanity.io/docs/content-lake/backups",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "NDJSON (newline-delimited JSON) for documents, plus original asset files (images/files) in a companion folder, packaged as a compressed tar.gz archive for backups/exports.",
+      "source": "https://www.sanity.io/docs/content-lake/backups",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Not applicable in the visual-builder sense (no design to export); scored full because the entire 'design'/presentation layer already lives in the developer's own frontend codebase (e.g., a Next.js repo you own outright), with zero platform lock-in on the presentation side. Sanity Studio's open-source (MIT) code and configuration are also fully yours to take elsewhere.",
+      "source": "https://github.com/sanity-io/sanity",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Not applicable in the typical sense (Sanity hosts no public website), but any domain used with a Sanity-backed frontend is registered/managed entirely outside Sanity, so there is no domain lock-in whatsoever.",
+      "source": "https://www.sanity.io/docs/content-lake",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "The frontend can be hosted anywhere (Vercel, Netlify, self-managed, etc.) with zero Sanity dependency for hosting. Sanity Studio itself is also self-hostable (static build). Only the Content Lake data store remains fixed to Sanity's infrastructure; there is no way to run that part off-platform, though its content is fully exportable (see ownership.content_export).",
+      "source": "https://www.sanity.io/docs/studio/deployment",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "GROQ query API and REST/Mutation/Actions APIs expose complete read/write access to all content in a dataset (subject to role permissions); no artificial API-level content restriction beyond plan usage quotas (request/document limits).",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "editorial": true,
+      "note": "Editorial judgment: content is fully exportable in an open format (NDJSON) via CLI at any time, the Studio editing app is open-source/MIT and self-hostable, and the frontend is 100% developer-owned code with no platform-specific markup or proprietary rendering. The one real lock-in point is Content Lake itself, which cannot be self-hosted or exported to a functionally equivalent open-source datastore; migrating means re-importing NDJSON into a different backend and re-wiring queries, real work but far short of the all-or-nothing lock-in of a closed page-builder SaaS.",
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "300+ tools/plugins on the Sanity Exchange (43 official Sanity-built, ~258 community-contributed), per Sanity's own plugin directory.",
+      "source": "https://www.sanity.io/plugins",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "GROQ API, REST/HTTP API, Mutation API, Actions API, read-only GraphQL API, and Live Content API for real-time subscriptions; an unusually rich public API surface even by headless-CMS standards.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native outgoing webhooks on dataset changes (configurable via sanity.io/manage, CLI, or API) with GROQ-based filtering/projections; no plan gating found documented.",
+      "source": "https://www.sanity.io/docs/webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Not applicable in the embed-widget sense; the entire frontend is custom code by definition (headless architecture), and Sanity Studio itself accepts custom React component/plugin code with no plan restriction.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Sanity Studio: React + Vite-based configuration framework (JS/TS), open source, deeply customizable/plugin-extensible. Frontend: framework-agnostic; official quickstarts and SDKs for Next.js, Astro, Remix/React Router, SvelteKit, Nuxt, and React Native, plus @sanity/client for any JS environment and community clients (PHP, Swift, Ruby, Rust, .NET, Go). Sanity also ships an App SDK, hosted serverless Functions, and an MCP server for AI-agent integration.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Full-featured official CLI: project init, local dev server, Studio build/deploy, dataset import/export, GraphQL API deploy, schema/TypeScript type generation, webhook management, API token management, CI/CD-friendly auth via SANITY_AUTH_TOKEN.",
+      "source": "https://www.sanity.io/docs/cli-reference",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": false,
+      "note": "No official native Zapier or Make app was confirmed in Sanity's own plugin/integration directory during this research pass (the Exchange lists developer/framework integrations like Vercel and Mux prominently, not Zapier/Make); webhook-based custom automation is the documented path to third-party workflow tools instead.",
+      "source": "https://www.sanity.io/plugins",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Official integrations/plugins highlighted on the Sanity Exchange include: Mux (video), Vercel (deploy triggers), Sirv (media source), Google Search Console (via community PageBridge plugin), Sanity Connect for Shopify (commerce), and official client SDKs for Next.js (next-sanity), plus AI Assist and Vision (GROQ playground) as first-party Studio plugins.",
+      "source": "https://www.sanity.io/plugins",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No AI website/page generation; there is no site-rendering layer for AI to generate into. AI features are scoped to content operations, not site building.",
+      "source": "https://www.sanity.io/content-agent",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "Sanity Canvas is a freeform AI writing surface that turns loose notes/briefs into structured content matching the project's schema. Separately, Agent Actions (Generate, Transform, Translate) are schema-aware AI APIs for drafting/rewriting content, validated against the Studio schema automatically. Both consume the plan's monthly AI credits (1,000/mo on Free and Growth, overage at $0.05–$1.00/unit).",
+      "source": "https://www.sanity.io/content-agent",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": null,
+      "note": "No definitive official statement found on native AI image generation/tagging within Sanity's own product (as opposed to third-party plugins like 'Lamina' for AI video/image generation listed on the Exchange, which is a community integration, not a native Sanity feature). Not verifying yes/no without a clearer first-party source.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No dedicated native AI SEO auditing/assistance feature found (unlike, e.g., Webflow's AEO agents); Sanity's AI focus is content generation/transformation/translation via Canvas and Agent Actions, not SEO-specific tooling. Any SEO use would be a developer building it on top of Agent Actions/Canvas primitives, not a shipped feature.",
+      "source": "https://www.sanity.io/content-agent",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Sanity positions itself as an 'AI Content Operating System.' Key pieces: Canvas (freeform AI editor that structures loose notes/briefs into schema-fitting content), Agent Actions (event-driven, schema-aware Generate/Transform/Translate APIs that validate LLM output against your content schema), hosted serverless Functions for automation, and a Sanity MCP Server for connecting AI agents/assistants (e.g., Claude, Cursor) directly to a project's structured content. All AI usage draws from a monthly AI-credit pool (1,000 credits/mo on Free and Growth; overages billed $0.05–$1.00/unit; Enterprise gets custom quota).",
+      "source": "https://www.sanity.io/content-agent",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Default roles: Administrator (full read/write + settings), Editor (edit existing datasets, limited settings), Contributor (draft-only, no publish), Viewer (read-only, doesn't count toward paid seats unless given another role), Developer (read/write + dev settings). Custom roles with GROQ-filtered, user-attribute-parameterized permissions are Enterprise-only. Free plan is restricted to Administrator/Viewer only; Growth unlocks the fuller role set.",
+      "source": "https://www.sanity.io/docs/roles",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Real-time multiplayer editing is a core, long-standing Sanity Studio feature; multiple editors can work in the same document simultaneously with live sync, not just locking/conflict warnings.",
+      "source": "https://www.sanity.io/docs/studio",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Content Releases (bundling changes for scheduled/reviewed publish) plus Comments and Tasks (assignable to-dos on documents) provide native editorial workflow tooling on Growth and above; not available on Free.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "No distinct 'staging environment' concept at the Content Lake level (drafts vs. published documents serve this role within a single dataset), but the Presentation tool provides a live, real-time preview of unpublished/draft content rendered on the actual frontend. Separate datasets can also be used to simulate staging/production splits as a custom pattern.",
+      "source": "https://www.sanity.io/docs/visual-editing/introduction-to-visual-editing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "Native in-document commenting (thread-style comments tied to specific fields), a Growth-plan-and-above feature.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Full audit trail/audit log and History API access to every revision is called out as an Enterprise-plan feature ('complete document histories,' 'audit logs, audit trail and history API'); not available at that depth on Free/Growth, which get only their tier's shorter History retention window.",
+      "source": "https://www.sanity.io/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Free/Growth: community support via Sanity's public Slack community and GitHub, plus documentation and 'Sanity Answers' knowledge base; a paid Dedicated Support add-on ($799/mo) is available on Growth. Enterprise: named/dedicated support contacts, onboarding program, dedicated Slack/Teams channel with engineers, and 24/7 incident response.",
+      "source": "https://www.sanity.io/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "24/7 incident response and monitoring is called out specifically as an Enterprise-plan benefit; not available on self-serve Free/Growth (even with the paid Dedicated Support add-on, which is not documented as 24/7).",
+      "source": "https://www.sanity.io/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "editorial": true,
+      "note": "Editorial judgment: Sanity's documentation is unusually deep and well-organized for a developer product; separate reference sections for Studio, Content Lake, APIs/SDKs, CLI, GROQ, migrations, and framework-specific visual-editing quickstarts, plus an active 'Sanity Answers' community Q&A corpus, all linked from a single docs hub.",
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "300+ plugins/tools on the Sanity Exchange (43 official, ~258 community); an active public Slack community and GitHub org (sanity-io) are the primary community hubs. No official total member/user count was found published.",
+      "source": "https://www.sanity.io/plugins",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2 Type II certified (Security Trust Services Criteria). GDPR and CCPA compliant. Underlying infrastructure (Google Cloud Platform) separately holds ISO 27001/27017/27018, SOC 2/3, CSA STAR, HIPAA, and PCI DSS certifications, which Sanity inherits at the infrastructure layer. Payment processing (Stripe) is PCI Service Provider Level 1.",
+      "source": "https://www.sanity.io/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Automatic daily backups are an Enterprise-plan feature (365-day daily retention, plus 2 additional years of weekly backups, stored in offsite third-party storage); restore is via CLI download + import. Free/Growth customers without this feature must self-manage backups via the CLI's manual dataset export command.",
+      "source": "https://www.sanity.io/docs/content-lake/backups",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No dedicated built-in accessibility-checker/audit tool was found in Sanity's official docs during this research pass. As a headless CMS with no rendering layer, page-level accessibility (alt text presence aside, which is schema-supported; see seo.image_alt_editable) is largely the responsibility of the developer-built frontend, not something Sanity itself audits.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "Not a single native toggle. Sanity documents two supported content-modeling patterns for multilingual content (field-level arrays or document-level per-language documents) plus two official plugins (@sanity/document-internationalization, sanity-plugin-internationalized-array) to streamline the authoring UI; genuinely well-supported, but requires schema design decisions and/or a plugin rather than a built-in 'add a language' switch.",
+      "source": "https://www.sanity.io/docs/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Multiple supported paths: manual translation via document duplication, AI-powered translation via the Agent Actions Translate action / AI Assist plugin (one-click), and professional-service integrations (Transifex, Smartling adapter plugins) plus webhook-based routing to external TMS platforms.",
+      "source": "https://www.sanity.io/docs/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "No native hreflang or locale-URL feature (Sanity has no URL routing layer at all; see seo.hreflang and seo.url_structure_constraints). Per-locale SEO is achievable only by the frontend developer building it from Sanity's localized content data.",
+      "source": "https://www.sanity.io/docs/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": false,
+      "note": "No official documentation found confirming native RTL handling for either Studio's editing UI or delivered content; the localization docs reviewed did not address RTL. Any RTL rendering (dir=\"rtl\" etc.) would be implemented by the frontend developer.",
+      "source": "https://www.sanity.io/docs/localization",
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Sanity's Dashboard Insights tracks CMS content operations (drafts, publishing velocity, document types), not visitor or traffic analytics for the published site; visitor analytics requires a third-party integration such as GA or Plausible in the developer-built frontend.",
+      "source": "https://www.sanity.io/docs/user-guides/dashboard-introduction",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "No built-in visitor analytics exists in Sanity, so there is no first-party privacy-first analytics claim to evaluate.",
+      "source": "https://www.sanity.io/docs/user-guides/dashboard-introduction",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "Not mentioned anywhere in Sanity's Dashboard or product documentation; Sanity has no rendered frontend of its own to record sessions on.",
+      "source": "https://www.sanity.io/docs/user-guides/dashboard-introduction",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "Not mentioned anywhere in Sanity's Dashboard or product documentation.",
+      "source": "https://www.sanity.io/docs/user-guides/dashboard-introduction",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Sanity's structured Portable Text and GROQ content model, paired with fully developer-controlled rendering (SSR or SSG in any framework), gives clean, queryable structured content with no CMS-imposed rendering constraint that would block AI crawlers or answer engines.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Sanity serves its own llms.txt at its marketing site root and has published guidance on implementing an /llms.txt route for content-driven sites built on the platform.",
+      "source": "https://www.sanity.io/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "Sanity itself serves no rendered frontend or robots.txt for customer sites, since the developer's separate host (Vercel, Next.js, etc.) controls that file entirely; the CMS provides no dedicated AI-crawler-control tooling as a platform feature.",
+      "source": "https://www.sanity.io/docs/apis-and-sdks",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Sanity operates an official, first-party hosted MCP server (installable via the Sanity CLI) that lets AI assistants like Claude Code and Cursor run GROQ queries, manage documents and releases, and explore schema; it is published to the official MCP Registry.",
+      "source": "https://www.sanity.io/docs/ai/mcp-server",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "no",
+      "note": "Sanity has no native rendered form builder; the community form-toolkit package (schema plus React render component) and developer-modeled form schemas both still require the developer to render the form in their own frontend.",
+      "source": "https://www.sanity.io/docs/developer-guides/forms-with-sanity",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "Sanity has no native members-only or gated-content system for site visitors; its roles and permissions govern Studio editors, not frontend visitors, so membership gating must be built in the developer's own frontend and auth layer.",
+      "source": "https://www.sanity.io/docs/developer-guides/forms-with-sanity",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "hybrid",
+      "note": "Content Lake is pure managed SaaS the developer cannot self-host or patch, but Sanity Studio is open-source code (a React/Vite app) that lives in the developer's own repo, which they must personally keep updated via npm dependency and Studio version upgrades.",
+      "source": "https://www.sanity.io/docs/ai/mcp-server",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Sanity imposes no cap on the number of Projects an organization can create, and each Project can back a fully separate site; Datasets per project are plan-limited (Free: 2 public; Growth: additional private/public datasets available), but the Projects themselves, the relevant multisite unit, are unlimited.",
+      "source": "https://www.sanity.io/pricing",
+      "verified": "2026-07-09"
+    }
+  }
+}

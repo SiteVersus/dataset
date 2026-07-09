@@ -1,0 +1,759 @@
+{
+  "slug": "squarespace",
+  "name": "Squarespace",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Squarespace, Inc.",
+      "note": "Founded by Anthony Casalena in 2004; HQ New York City. Previously public (NYSE: SQSP, 2021-2024), taken private by Permira in October 2024.",
+      "source": "https://en.wikipedia.org/wiki/Squarespace",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2004,
+      "note": "Founded January 2004 by Anthony Casalena.",
+      "source": "https://en.wikipedia.org/wiki/Squarespace",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Fully managed, proprietary hosted website builder; no self-hosting path.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Proprietary, closed-source SaaS platform.",
+      "source": "https://en.wikipedia.org/wiki/Squarespace",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (subscription SaaS)",
+      "note": "No source-available or open license; access is subscription-based.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Portfolios (photographers, designers, artists)",
+        "Creative and professional services",
+        "Small business and brochure sites",
+        "Blogs",
+        "Online stores (Basic through Advanced commerce plans)",
+        "Course and membership/digital-content sites",
+        "Invoicing and service-based freelancers"
+      ],
+      "note": "Reflects Squarespace's own site-category taxonomy (Creative Services, Professional Services, Beauty, Home Services, Events, Nonprofits, etc.) plus product lines (Portfolios, Online Stores, Blogs, Digital Products).",
+      "source": "https://www.squarespace.com/websites",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.squarespace.com/pricing",
+      "note": null,
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No permanent free plan; every site starts on a 14-day free trial and must convert to a paid plan to stay live.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable; no free plan exists.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "14 days, no credit card required, full feature access to build (site cannot be published/connected to a custom domain until a plan is purchased).",
+      "note": null,
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 19,
+      "note": "Basic plan, monthly-equivalent price on annual billing ($228/yr). Monthly billing (no annual commitment) is $25/mo instead. Verified directly from Squarespace's own JSON-LD structured pricing data (US/USD offers) embedded on the live pricing page.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 29,
+      "note": "Core plan, monthly-equivalent on annual billing ($348/yr; $39/mo if billed monthly). Squarespace's support docs position Core as the plan for \"most service-based entrepreneurs and small businesses,\" i.e. the popular/mainstream tier.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206536797-Choosing-the-right-Squarespace-plan",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 19,
+      "note": "Basic plan supports selling unlimited products starting at the entry tier (2% Squarespace commerce transaction fee applies; fee drops to 0% on Core and above).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "No plan injects visible \"Made with Squarespace\" watermarking on the live site by default; a small badge/footer credit is not part of the current Basic-Advanced lineup (that pattern is more typical of free tiers, which Squarespace doesn't offer).",
+      "note": "Could not find an official statement of a branding badge on any current paid tier; treat as effectively no forced branding on any plan since there's no free tier to begin with.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Annual-billing monthly-equivalent price is the ongoing rate, not a discounted intro rate that jumps at renewal (unlike many hosts). The main price differential is annual vs. monthly billing cadence, not year-1-vs-renewal.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 14,
+      "note": "Full refund automatically available for annual website subscriptions canceled within 14 days of purchase. Monthly-billed plans and renewal payments are not refundable; domain purchases have a separate ~5-day refund window.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360000623648-Refund-policies-for-your-Squarespace-subscriptions",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Core plan ($29/mo annual) is the realistic floor for a service business needing custom code/integrations. Add: Squarespace Payments processing 2.9%+$0.30 (Basic/Core) down to 2.5%+$0.30 (Advanced); Digital Product fee 7% (Basic) down to 0% (Advanced); premium/third-party extensions from the Squarespace Extensions marketplace (~47 apps, priced independently, e.g. multi-currency or advanced POS sync tools); custom font licensing is the site owner's responsibility even though upload is free; a paid Weglot subscription if the site needs more than 2,000 words of multilingual content.",
+      "note": null,
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Fluid Engine (default in 7.1) is a drag-and-drop, grid-based section editor; freer than classic template sections but still organized into page sections/blocks, not an unconstrained freeform canvas.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Fluid Engine allows pixel-level drag-and-drop placement of blocks within sections.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text and image blocks are click-to-edit directly on the page.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": false,
+      "note": "Squarespace explicitly states there is no autosave or revision-history feature; undo/redo only works within an active, unsaved-or-still-open editing session and is permanently lost once you click Exit. Deleted pages/posts can be restored, but only within 30 days.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/4403167416461-Using-undo-and-redo-in-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": false,
+      "note": "No autosave; changes are only persisted when the user manually clicks Save, and content can be permanently lost if the browser/session closes before saving.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/4403167416461-Using-undo-and-redo-in-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "Official Squarespace app (iOS and Android, not tablet-optimized on Android) supports editing 7.0 and 7.1 sites; all contributor permission levels can use it.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360002093708-Edit-your-site-with-the-Squarespace-app",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Squarespace's own help center states plainly: \"You can't switch templates in version 7.1.\" Design changes must be made via style/theme settings or by rebuilding sections; only legacy 7.0 sites supported true template switching with content preserved.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815378-Starting-over",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "low",
+      "note": "Editorial judgment: Fluid Engine's drag-and-drop, no-code section model and Blueprint AI onboarding make first-site setup fast; the ceiling is lower than code-first platforms but the floor is very approachable for non-technical users.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Squarespace's own template gallery page does not publish an exact count. Third-party trackers cite roughly 195-200 templates for 7.1 as of mid-2026, but this could not be confirmed against an official Squarespace figure, so left null per sourcing rules.",
+      "source": "https://www.squarespace.com/templates",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Direct custom font upload (OTF/TTF/WOFF/WOFF2) shipped in late 2025 via Design > Site Styles > Fonts, in addition to ~600 bundled Google Fonts and Adobe Fonts (Typekit) integration on 7.0. Exact plan-tier gating for the new upload feature was not confirmed in official docs.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/40181698210701-Uploading-custom-fonts",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Fluid Engine lets editors adjust layout per breakpoint (desktop/tablet/mobile) directly in the editor rather than fully automatic reflow or full CSS-level control.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "Code injection (custom CSS/JS panel) is excluded on Basic and available starting on Core and above, confirmed directly from the plan comparison table's feature matrix on the official pricing page.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Same Code Injection gate as custom CSS: unavailable on Basic, available on Core, Plus, and Advanced.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Fluid Engine includes native scroll and entrance animation controls per block/section without requiring custom code.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Site Styles panel provides global color palettes, typography scales, and \"Themes\" (preset style packs like Professional, Bold, Playful) applied site-wide.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815378-Starting-over",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial judgment: Fluid Engine's pixel-level block placement goes beyond rigid template-bound builders, but everything still renders inside Squarespace's own section/block model and CSS framework; real customization ceiling requires Core+ code injection, and even then there's no full template/theme replacement path like WordPress.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Fully managed hosting is bundled into every plan; there is no unmanaged/self-hosted tier.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "No option to run Squarespace software on your own infrastructure; it is SaaS-only.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Squarespace serves all sites through its own CDN as part of managed hosting (implied by \"unlimited bandwidth\" claims and global asset delivery); no separate CDN configuration is exposed or required.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "\"All domains correctly added to your Squarespace site are automatically protected with free SSL certificates.\"",
+      "source": "https://www.squarespace.com/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No formal, contractual uptime SLA (with guaranteed percentage and service credits) is published. Squarespace maintains a public status page (status.squarespace.com) showing real-time and historical incident status, and third-party trackers commonly cite ~99.9% observed uptime, but that figure is not an official contractual guarantee, so left null per sourcing rules.",
+      "source": "https://status.squarespace.com/uptime",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited bandwidth and unlimited general storage on every plan; per-file upload cap of 20MB for most files (300MB for digital-product files); video storage is separately tiered by plan (Basic 30 min, Core 5 hrs, Plus 50 hrs, Advanced unlimited).",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Squarespace's own export tool only produces a partial WordPress-oriented XML file (posts/pages/images), not a static HTML/CSS/JS site bundle. Full \"static export\" is only achievable via unofficial third-party page-scraping tools, not a native Squarespace feature.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 70.4,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 70.4% of 171,945 origins with good CWV (desktop 70.6%, mobile 70.2%). Report technology name: 'Squarespace'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Squarespace&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Every uploaded image is automatically compressed and converted to WebP (AVIF upload support also exists) through Squarespace's image CDN; no manual optimization plugin required, and this can be disabled per-image in Image Settings if needed.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206542517-Formatting-images-for-display-on-the-web",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Native lazy-loading of images/media below the fold is built into the platform's rendering, not a toggle the user configures.",
+      "source": "https://www.squarespace.com/websites",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Site owners cannot configure cache headers, CDN cache rules, or edge caching behavior; caching is entirely managed by Squarespace's infrastructure with no exposed controls.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206545717-Squarespace-Developer-Platform-FAQ",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO tab exposes an SEO Title field (100-character limit) and SEO Description field (400-character limit).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206016198-Adding-SEO-descriptions",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "URL slugs are editable per page/post via page settings.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Collection-type pages (blog, store, events, gallery) impose a fixed URL pattern under the collection's base slug (e.g. /blog/post-slug); there's no way to fully flatten or arbitrarily restructure URLs across collections without URL Mapping redirects.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native URL Mappings panel supports 301 and 302 redirects site-wide, syntax `/old-url -> /new-url 301`, capped at 400KB (~2,500 redirect lines). Requires the original page to be deleted/disabled to take effect. Available on all current plans.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": false,
+      "note": "Squarespace automatically sets a canonical URL per page, but there is no built-in settings field to edit it; changing it requires a code-injection workaround (Core plan and above), so direct owner control is not available out of the box.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206744067-What-Squarespace-does-for-SEO",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": false,
+      "note": "robots.txt cannot be directly edited or overridden; it's a system-generated route. Site owners can only toggle broad crawler-access switches in Settings > Crawlers, not edit raw robots.txt syntax or add per-path rules.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360022347072-Hiding-pages-from-search-engine-results",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "\"Squarespace automatically generates and links a proper sitemap.xml, which lists every URL and image metadata on your site.\" Pages marked \"hide from search results\" are automatically excluded.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206744067-What-Squarespace-does-for-SEO",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Automatically generates JSON-LD for Blog post, Event, Local business, Organization, Product, and Website schema types. This auto-generated markup cannot be edited or removed; additional/custom schema types (FAQ, Review, Recipe, etc.) require manual JSON-LD via code injection.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206744067-What-Squarespace-does-for-SEO",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "No native hreflang support for a single-language site model; hreflang tags are only generated automatically when using the third-party Weglot integration for multilingual sites (or added manually via code injection).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205809778-Creating-a-multilingual-site-with-Weglot",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Per-page and site-wide social sharing image/description fields (Open Graph/Twitter Card meta) are editable in SEO/social settings.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206016198-Adding-SEO-descriptions",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Per-page \"Hide this page from search results\" toggle in SEO settings applies a noindex directive and removes the URL from the sitemap. Applying it to a collection page also excludes all items within that collection.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360022347072-Hiding-pages-from-search-engine-results",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text fields are exposed on image blocks, gallery images, auto-layout section images, and product images; an SEO report tool flags images missing alt text.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206542357-Adding-alt-text-to-images",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native Blog Page collection type with posts, tags/categories, comments, and RSS built in.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206543727-Blogging-with-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "plugin",
+      "note": "Custom post types/content fields require the code-level Developer Platform (template.conf configuration, HTML/JSON-T, Git), which is itself only available on 7.0 sites on Core-and-above plans; not a no-code feature for typical site owners.",
+      "source": "https://developers.squarespace.com/custom-post-types",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Categories and tags are natively supported on blog posts and other collection items.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206543727-Blogging-with-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Blog posts (and podcast episodes) can be scheduled to auto-publish at a specific future date/time.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566677-Scheduling-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "No content revision/version history system exists; only session-scoped undo (lost on exit) and a 30-day window to restore an entirely deleted page/post; not a rollback-to-prior-version feature.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/4403167416461-Using-undo-and-redo-in-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "\"Basic authors\" can be attached to posts for byline attribution without needing a full contributor login, and don't count against plan contributor limits; full Contributor accounts can also be credited as post authors. There isn't a way to credit multiple distinct authors on a single post, though (workaround: combine names in one author's Display Name).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205810518-Basic-authors",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Built-in RSS feeds auto-generate for blog, calendar, store, gallery, and album collection pages; feed includes the 20 most recent items.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/215761717-Using-RSS-feeds",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-only",
+      "note": "Any page can be queried as JSON (content-as-API) for use by the Developer Platform's templating layer; this is a read path into the CMS content model, not a documented general read-write content API for external apps (separate Commerce APIs exist specifically for order/inventory data, with webhooks for notifications).",
+      "source": "https://developers.squarespace.com/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Commerce is built into the core platform on all four current plans (Basic through Advanced), not a bolt-on app.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Unlimited products on every plan (Basic through Advanced); differentiation between tiers is on transaction fees, shipping/discount sophistication, and video/file storage, not product count caps.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Online store: 2% (Basic), 0% (Core, Plus, Advanced). Digital Content/Memberships: 7% (Basic), 5% (Core), 1% (Plus), 0% (Advanced). Payment processing (Squarespace Payments) is separate and additive: 2.9%+$0.30 (Basic/Core), 2.7%+$0.30 (Plus), 2.5%+$0.30 (Advanced) on domestic cards.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Squarespace Payments (native), Stripe, PayPal, and Square (in-person via Squarespace POS). Stripe, PayPal, and Square can be connected simultaneously; Squarespace Payments can only run alongside PayPal.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/235161188-Connect-a-payment-processor",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Native Digital Products (files, courses, memberships) selling is included on Basic through Advanced with no separate add-on subscription required (legacy plans needed a standalone Digital Products add-on).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360050832771-Digital-Products-pricing-billing-and-invoices",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "yes",
+      "note": "Subscription/recurring product sales are included starting on the Basic plan per the official plan comparison table.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "A Squarespace store can only sell in one currency at a time natively; multi-currency checkout requires a third-party extension (e.g. TinyCurrency from Squarespace Extensions), and some of these extensions themselves require Core plan or higher.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205811248-Supported-countries-and-currencies-for-Squarespace-Commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Squarespace Point of Sale connects a Square account/reader for in-person Tap to Pay, card, and cash payments with automatic inventory sync; available via the iOS app, US only.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360035711431-Selling-in-person-with-Squarespace-point-of-sale",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Abandoned cart recovery is checked (included) across all four current plans in the official pricing comparison table; not gated to a higher tier.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Local/flat-rate and regional shipping on Basic; carrier-calculated shipping and automatic discount rules from Core up. Automatic sales tax calculation is built in for supported regions; advanced shipping/discount merchandising tools (e.g. tiered shipping, more discount types) increase with plan tier.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "One blog page (with all its posts, up to 1,000 comments/post) plus basic layout pages export to WordPress-compatible XML. Explicitly excluded: album/cover/index/info/calendar/portfolio/store pages, page-specific headers/footers/sidebars, additional blogs, drafts, and several block types (audio, product, video, dropdown).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "WordPress-compatible .xml only (via Settings > Import & Export > Export).",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Style settings and custom CSS are explicitly excluded from the export; there is no native way to take the visual design/template elsewhere. (Unofficial third-party HTML-scraping tools can capture a rendered static copy, but that is not a Squarespace feature.)",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains registered through Squarespace (or connected third-party domains) can be transferred/pointed elsewhere; standard domain-transfer rules apply.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The live, functioning site cannot run off Squarespace's infrastructure; there is no self-hosting or headless deployment option; only the partial content export can be migrated elsewhere and rebuilt.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": false,
+      "note": "The Developer Platform's page-as-JSON access is scoped to templating/rendering and Commerce APIs cover orders/inventory/webhooks; there is no documented general-purpose API for pulling the complete content model (all page types, settings, design) out of a site.",
+      "source": "https://developers.squarespace.com/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "high",
+      "note": "Editorial judgment: no self-hosting, no static/full-site export, design and most page types excluded from the one export path available, and 7.1 removed template switching; migrating off Squarespace typically means manually rebuilding the site elsewhere rather than exporting and re-platforming it.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "~47 apps/integrations listed in the official Squarespace Extensions marketplace as of mid-2026 (a curated, vetted directory; much smaller than WordPress/Shopify app ecosystems).",
+      "note": null,
+      "source": "https://www.squarespace.com/extensions/home",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Commerce APIs (orders, inventory, transactions) and a Webhook Subscriptions API are publicly documented at developers.squarespace.com; scope is centered on commerce/orders rather than full CMS content.",
+      "source": "https://developers.squarespace.com/commerce-apis/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native Webhook Subscriptions API lets external endpoints subscribe to events like order.create, order.update, and extension.uninstall.",
+      "source": "https://developers.squarespace.com/webhooks/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "note": "Code Injection (site-wide and per-page custom HTML/CSS/JS) is unavailable on Basic and included from Core upward, per the official pricing comparison table.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Proprietary Developer Platform (7.0 only): JSON-T (JSON Template, a proprietary HTML-embedded templating language), LESS for stylesheets, JSON config files, Git-based deployment via a local dev environment. No modern JS framework (React/Vue) support in the template layer itself.",
+      "note": null,
+      "source": "https://developers.squarespace.com/templating-basics",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Local development workflow with Git-based deployment is documented as part of the Developer Platform toolchain.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206545717-Squarespace-Developer-Platform-FAQ",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Zapier integration is available (commonly used to connect Squarespace forms/commerce events to other apps); referenced among Core-plan-and-up premium integrations.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206536797-Choosing-the-right-Squarespace-plan",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Mailchimp, Zapier, ChowNow, Google Shopping listed as native/premium integrations from Core plan up; Squarespace Payments, Stripe, PayPal, Square for payments; Acuity Scheduling under the same corporate umbrella; Weglot for multilingual.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/206536797-Choosing-the-right-Squarespace-plan",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Blueprint AI Builder generates a full starter site (copy, images, layout, structure) from a short questionnaire; free to use for building, requires a paid plan to publish. Also offers Blueprint AI Templates and a ChatGPT-integration path (Squarespace GPT).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "AI writing assistant available in text blocks, blog posts, product descriptions, email campaigns, and course excerpts; supports prompt-based generation and rewriting (simplify/shorten/lengthen), plus a \"Brand Identity\" setting for consistent tone.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI-generated image/pattern/gradient/video options are selectable when adding background media to page sections.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "The SEO/AI Visibility panel scans the site to flag missing alt text and page descriptions and generates keyword-optimized suggestions.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "AI usage is credit-metered: Basic gets 10 one-time credits, Core 20/month, Plus 40/month, Advanced 120/month (per the official pricing comparison table). Squarespace explicitly warns that AI-generated content \"may not always be accurate, appropriate, or right for your needs\" and should be reviewed.",
+      "note": null,
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Distinct roles beyond a simple admin/editor split: Owner, Administrator, Billing, Website Editor, Store Manager, Email Campaigns Editor, Comment Moderator, Analytics, Viewer, plus separate Enterprise/Acuity role tiers; permissions are individually toggleable per contributor.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206537297-Squarespace-permissions-explained",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Squarespace's own docs warn that content \"edited in multiple places at the same time\" can be lost/can't be restored; implying no real-time multi-user concurrent editing/conflict resolution like a Google-Docs-style co-editor.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206543417-Troubleshooting-lost-content",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native editorial approval/review-and-publish workflow was found in official documentation; permission levels gate what a contributor can touch, but there's no submit-for-review or content-approval pipeline built in.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206537297-Squarespace-permissions-explained",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Editors can preview unpublished/unsaved changes before publishing, and unpublished pages can be kept in draft, but there's no separate staging environment/URL distinct from the live site's own draft state.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/6421525446541-Edit-your-site-with-Fluid-Engine",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "Negative claim cited to the closest official page: Squarespace's contributor/collaboration docs cover inviting contributors and permission levels but list no in-editor commenting/annotation feature for internal collaboration (blog post comments are a public-facing content feature, not an editorial commenting tool).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/115010355107-Contributors-basics",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "Negative claim cited to the closest official page: the account Activity History panel logs only account-level events (logins, contributor permission changes, domain/website creation, account settings) for 90 days; there is no audit log of content/site edits (who changed which page and when); only legacy Squarespace 5 had a site change log.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/39499008751245-Manage-your-account-activity",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email support (24/7 intake, response times vary) and live chat (English: Mon-Fri 4am-8pm ET; also French/German and AU/NZ regional hours); no phone support by design. Plus Squarespace Forum (community) and self-serve Help Center.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/219648707-How-do-I-contact-Squarespace-Customer-Support",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "Live chat is restricted to weekday business-hours windows (e.g. English Mon-Fri 4am-8pm ET); only email intake is available around the clock, and there's no phone support at all, so real-time human support is not a 24/7 offering.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/219648707-How-do-I-contact-Squarespace-Customer-Support",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: Help Center articles are detailed, current, and cover most features with step-by-step instructions, but several important nuances (exact export exclusions, no-revision-history, no-template-switch-in-7.1) are easy to miss unless you read the specific article; not quite \"excellent\" reference-grade developer docs, but well above a thin/sparse knowledge base.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Active official Squarespace Forum (forum.squarespace.com) plus a large ecosystem of independent Squarespace designers/experts (Squarespace Circle partner program); exact member counts not published officially.",
+      "note": null,
+      "source": "https://forum.squarespace.com/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "PCI-DSS compliant payment processing (built-in processors); working toward GDPR readiness as a company and for customers. Squarespace's own security page does not explicitly claim SOC 2, ISO 27001, HIPAA, or FedRAMP certification; those claims appear only in third-party summaries and could not be verified against official Squarespace copy, so they are omitted here.",
+      "note": null,
+      "source": "https://www.squarespace.com/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "No automatic full-site backup/restore-to-point-in-time system for site owners; recovery is limited to a 30-day window to restore an individual deleted page/post, not a full-site snapshot restore.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206543417-Troubleshooting-lost-content",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Native alt-text fields, automatic Skip-to-Content link and keyboard-focus outlines, semantic HTML headings/ARIA landmarks, in-panel color-contrast adjustment, video caption/audio transcript support, labeled commerce/checkout form fields, and a VPAT (Voluntary Product Accessibility Template) export. Squarespace states responsibility for full legal compliance (e.g. ADA, European Accessibility Act) remains with the site owner.",
+      "note": null,
+      "source": "https://support.squarespace.com/hc/en-us/articles/215129127-Accessibility-resources-at-Squarespace",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "No native multilingual/multi-locale site system. Official path is the Weglot third-party integration (free tier: 1 language, 2,000 words; paid beyond that); alternatively a fully manual, labor-intensive duplicate-pages approach with no localized URL structure.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16552875658765-Manually-creating-a-multilingual-site",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "No native in-editor translation management workflow; Weglot (third-party) provides its own translation dashboard outside Squarespace, or content must be manually duplicated and translated page by page.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205809778-Creating-a-multilingual-site-with-Weglot",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "Per-locale URLs and hreflang tags are only generated automatically through the third-party Weglot integration, not natively; the manual multilingual approach explicitly cannot use separate domains/subdomains per language.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/16552875658765-Manually-creating-a-multilingual-site",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not find an official Squarespace statement confirming or denying native right-to-left language/layout support; left null rather than guess.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Squarespace auto-generates up to 7 responsive width variants (100 to 2500px) per uploaded image and serves the appropriate one via srcset based on the visitor's screen, plus automatic WebP conversion on upload. No official documentation confirms a blur-up/LQIP placeholder technique specifically; lazy-loading of below-fold images is separately covered under performance.lazy_loading.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206542517-Formatting-images-for-display-on-the-web",
+      "verified": "2026-07-09"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "Squarespace Analytics is a built-in dashboard covering Traffic, Sales, Purchase Funnel, Form and Button Conversions, Traffic Sources, and more. Scope varies by plan: Basic/Personal get Traffic, Geography, Site Content, and Search Keywords panels but not Sales or Conversion tracking; Core, Plus, Advanced, and Commerce plans unlock the full panel set including Sales and Purchase Funnel. Historical data becomes visible retroactively upon upgrading.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206544167-Squarespace-Analytics",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Squarespace Analytics uses first-party cookies (ss_cid, ss_cpvisit, ss_cvisit, etc.) that collect visitor data considered personal under GDPR; Squarespace's own docs state these are non-essential cookies and recommend site owners enable a cookie consent banner in regions requiring it, so it is not positioned as cookieless or consent-exempt by default.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360001264507-The-cookies-Squarespace-uses",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session-replay feature in Squarespace Analytics. Third-party tools (e.g. Lucky Orange, Mouseflow) can be added via the Code Injection panel (Core plan and up), but session replay is not a listed category in Squarespace's own Extensions marketplace; it's a self-installed script, not a vetted one-click app.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815908-Using-code-injection",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmap feature. Third-party heatmap tools connect via the same Code Injection mechanism as session replay; the official Squarespace Extensions marketplace has no dedicated analytics/heatmap category and does not list Lucky Orange, Hotjar, or Mouseflow as vetted extensions.",
+      "source": "https://www.squarespace.com/extensions/home",
+      "verified": "2026-07-09"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Squarespace 7.1 with Fluid Engine renders largely server-side (not a heavy client-side JS SPA), which helps AI crawlers extract page content, and structured data (JSON-LD for Blog post, Event, Local business, Organization, Product, Website) is generated automatically per seo.structured_data. But two gaps cap it below \"strong\": seo.canonical_control is false (no native canonical override without code injection, raising duplicate-content risk on crawled variants) and seo.robots_txt_editable is false, with only a single blanket \"block known AI crawlers\" switch and no per-bot or per-path allow/deny rules, so site owners can't selectively invite AEO-relevant crawlers while blocking others. Editorial judgment weighing these existing file findings together.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206744067-What-Squarespace-does-for-SEO",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No native way to serve a file at a custom root path with a custom content type, so llms.txt cannot be generated or hosted directly through Squarespace's own tools. Community workarounds exist (URL Mappings 301 redirect to a CDN-hosted text asset, or a third-party edge worker in front of the site), but there is no official Squarespace feature or announcement supporting llms.txt.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "Settings > Crawlers offers a single \"Block known artificial intelligence crawlers\" checkbox that toggles a whole bundled list at once (GPTBot, ClaudeBot, Google-Extended, CCBot, Amazonbot, and roughly two dozen others), not per-bot switches; Squarespace's own doc states it's \"currently not possible to request that AI crawlers only scan specific pages.\" Consistent with the existing seo.robots_txt_editable = false finding: no raw robots.txt editing or per-path/per-bot rules are exposed.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360022347072-Request-that-AI-models-exclude-your-site",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": false,
+      "note": "No official MCP server from Squarespace. Searches of developers.squarespace.com and Squarespace's own blog/changelog turned up no announcement; every MCP implementation found (e.g. community GitHub projects, Zapier's Squarespace Forms MCP, third-party bundle servers) is an unofficial, third-party wrapper around Squarespace's public Commerce/Forms APIs, not something Squarespace publishes or maintains.",
+      "source": "https://developers.squarespace.com/",
+      "verified": "2026-07-09"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Form Block is a native block type addable to any page on any current plan; submissions require connecting a storage destination (email, Google Sheets, Mailchimp, etc.) since submissions aren't stored in the block itself. Official docs specify a recommended 30-field cap per form for usability/Mailchimp compatibility but do not document a submission-count limit that varies by plan.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/206566737-Form-blocks",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "native",
+      "note": "Member Sites (formerly Member Areas) is a native, built-in gating system: pages added to a member site sit behind a paywall/login, with Free, Fixed-amount, and Subscription pricing-plan structures and support for gated video libraries and course pages. It's free to build on any plan; a paid website plan is required to actually sell memberships, with transaction fees on member payments tiered by plan (7% Basic down to 0% Advanced, matching ecommerce.platform_transaction_fee's digital-content figures).",
+      "source": "https://support.squarespace.com/hc/en-us/articles/360050832631-Member-Sites",
+      "verified": "2026-07-09"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully managed SaaS; Squarespace patches, updates, and maintains all underlying platform software, servers, and security with no site-owner action required or possible, consistent with hosting.managed_included and hosting.self_host_option = false elsewhere in this file.",
+      "source": "https://www.squarespace.com/pricing",
+      "verified": "2026-07-09"
+    },
+    "collaboration.multisite": {
+      "value": "single",
+      "note": "One account can log into and manage multiple separate sites, but each live site requires its own separate paid subscription; Squarespace's own words: \"Each website you create is paid for separately. We don't offer multi-site plans.\" A subscription also can't be moved from one site to another without canceling and starting a new one, so a single subscription does not run multiple separate sites.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/205810458-Managing-multiple-sites",
+      "verified": "2026-07-09"
+    }
+  }
+}

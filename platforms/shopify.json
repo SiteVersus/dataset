@@ -1,0 +1,756 @@
+{
+  "slug": "shopify",
+  "name": "Shopify",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Shopify Inc.",
+      "note": "Publicly traded (NYSE, TSX), headquartered in Ottawa, Ontario, Canada.",
+      "source": "https://en.wikipedia.org/wiki/Shopify",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2006,
+      "note": "Founded by Tobias Lütke, Daniel Weinand, and Scott Lake; originally built as internal software for the Snowdevil snowboard shop, spun out as a standalone platform in 2006.",
+      "source": "https://en.wikipedia.org/wiki/Shopify",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "ecommerce-platform",
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Core platform is proprietary SaaS. Shopify does maintain open-source projects (Liquid templating language, Hydrogen/Remix, Polaris) but the platform itself is closed and hosted.",
+      "source": "https://en.wikipedia.org/wiki/Shopify",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary SaaS",
+      "note": "Liquid (templating language) is open source (MIT); the Shopify platform itself is closed, hosted software.",
+      "source": "https://en.wikipedia.org/wiki/Shopify",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Online stores selling physical products",
+        "Merchants who want turnkey hosting, payments, and checkout without managing infrastructure",
+        "Multi-channel/omnichannel retail (online + POS)",
+        "Merchants needing a large app ecosystem to extend commerce features",
+        "Scaling DTC brands (Basic through Plus covers small to enterprise)"
+      ],
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.shopify.com/pricing",
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No free-forever tier. Cheapest paid entry is Basic; a low-cost Starter plan ($5/mo) exists for link-in-bio/social selling only, without a full storefront.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable; no free plan exists.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "3 days free, then $1/month for 3 months before standard plan pricing applies; no credit card required to start the 3-day trial.",
+      "note": null,
+      "source": "https://www.shopify.com/free-trial",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 29,
+      "note": "Basic plan, billed annually. Monthly (non-annual) billing is $39/mo. This is the cheapest plan with a custom domain and full storefront (Starter at $5/mo excludes a standalone website).",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 79,
+      "note": "Grow plan (formerly called \"Shopify\"), billed annually; $105/mo billed monthly. Positioned by Shopify as the plan for small teams.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 29,
+      "note": "Shopify is ecommerce-first; all paid plans include a full online store and checkout. Basic ($29/mo annual) is the cheapest plan with a complete storefront.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "No plan displays \"Powered by Shopify\" branding by default on the storefront; some free themes include a small footer credit that can be removed in the theme editor.",
+      "note": "Unlike some builders, Shopify does not gate removal of platform branding behind a paid tier.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "The advertised low intro rate is \"3 days free, then $1/month for 3 months\"; standard Basic/Grow/Advanced pricing applies after that promotional period ends.",
+      "source": "https://www.shopify.com/free-trial",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 0,
+      "note": "Shopify plan subscriptions are stated as non-refundable in its Terms of Service (section 5.10); Shopify Support may grant a discretionary one-time goodwill refund but this is not a policy guarantee.",
+      "source": "https://help.shopify.com/en/manual/your-account/manage-billing/refund-policy-subscriptions",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Total cost commonly exceeds the base plan: paid themes run roughly $100-$420 one-time; most merchants add paid apps (reviews, email/SMS marketing, subscriptions UI, upsell, etc.) billed monthly per app; POS Pro is a separate $89/mo/location add-on; transaction fees apply if not using Shopify Payments (0.2%-2% depending on plan); premium/expedited support and enhanced features are reserved for Advanced and Plus.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Online Store 2.0 themes use a section/block model (drag-and-drop sections and blocks within a fixed template structure); full custom layout requires editing Liquid/HTML/CSS/JS code directly.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Sections and blocks can be reordered via drag-and-drop in the theme editor.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text and content blocks within sections are editable via the theme editor's settings panel/preview.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Theme editor has undo/redo for unsaved changes; theme JSON template files retain a version history/timeline that can be restored. CSS and JS asset files do not have version history.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": false,
+      "note": "Changes in the theme editor require a manual Save; there is no autosave of in-progress edits.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "The Shopify mobile app supports store management, product/order editing, and some theme/content edits, though full theme customization is easiest on desktop.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Core store data (products, collections, pages, blogs, navigation) carries over when switching themes, but theme-level customizations (CSS tweaks, layout changes, section configuration) do not transfer and must be manually rebuilt.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/updating-themes",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial: basic store setup (products, checkout, theme selection) is approachable for non-technical merchants, but achieving custom designs, advanced SEO, or non-standard layouts requires Liquid/HTML/CSS knowledge, pushing real-world difficulty above a pure drag-and-drop builder.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "Shopify's Theme Store does not publish an exact total on its own listing page (uses \"hundreds of themes\" marketing language); third-party counts (~260-280, split roughly 20-25 free / rest paid) are not from an official Shopify source and were excluded per sourcing rules.",
+      "source": "https://themes.shopify.com/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Custom fonts can be uploaded via Content > Files and referenced with a @font-face CSS rule; not a one-click font-upload UI, requires minor code.",
+      "source": "https://shopify.dev/docs/storefronts/themes/architecture/settings/fonts",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Online Store 2.0 themes are responsive by default with limited per-breakpoint override; there is no native visual breakpoint editor comparable to freeform builders.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full theme code editor (HTML, CSS, JSON, Liquid, JS) is available on every plan via Online Store > Themes > Edit code; not gated by plan tier.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Same code editor as custom CSS provides JavaScript file access on every plan.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No dedicated native animation/interaction builder in the theme editor; some themes ship built-in scroll/hover effects, but custom animation requires custom CSS/JS.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Theme settings include global design tokens (color schemes, typography scale, spacing) applied store-wide via the theme editor's Theme Settings panel.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/theme-settings",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial: section/block model is more constrained than a freeform canvas builder, but full Liquid/CSS/JS code access on every plan allows near-unconstrained customization for merchants willing to code; ecommerce-specific templates (product/collection) are more rigid than content pages.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Fully managed hosting included in every subscription; no separate hosting purchase required.",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Standard Shopify storefronts cannot be self-hosted; Shopify is a closed managed SaaS. A headless setup (Hydrogen/Remix frontend against Shopify's Storefront API) allows the frontend to be self-hosted, but the commerce backend remains Shopify-hosted.",
+      "source": "https://shopify.dev/docs/storefronts/headless/hydrogen/deployments/self-hosting",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Global CDN included as part of managed hosting on every plan.",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Free SSL/TLS certificate included and auto-provisioned for all domains connected to a Shopify store.",
+      "source": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/basic-shopify-plan",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "No contractual SLA on Basic/Grow/Advanced plans. Shopify Plus is the only tier with a contractual uptime guarantee (99.99%).",
+      "note": "Standard plans have no financial-credit-backed SLA; Shopify publishes a public status page but that is not the same as a contractual guarantee.",
+      "source": "https://www.shopifystatus.com/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited bandwidth and unlimited product/file storage on every plan; no separate hosting limits to manage.",
+      "note": null,
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No native static HTML export of a live storefront. Theme code (Liquid/CSS/JS templates, not a static rendered site) can be downloaded as a ZIP, but it will not run outside Shopify's Liquid rendering environment.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/theme-support/troubleshooting",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Shopify is fully managed SaaS: hosting infrastructure, maintenance, security, and scalability are all included and managed by Shopify on every plan, including Starter.",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 79.5,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 79.5% of 718,603 origins with good CWV (desktop 79.8%, mobile 79.3%). Report technology name: 'Shopify'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Shopify&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "The image_url Liquid filter automatically detects which formats the client supports (WebP, AVIF, etc.) and selects the optimal format and size with no merchant configuration; manual override only exists for a small set of format params like jpg/pjpg.",
+      "source": "https://shopify.dev/docs/api/liquid/filters/image_url",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "The image_tag Liquid filter automatically generates a srcset with a smart default set of widths, and image_url auto-selects modern formats (WebP/AVIF) based on client support; no native LQIP/blur-up placeholder feature is documented.",
+      "source": "https://shopify.dev/changelog/make-images-responsive-with-the-new-image_tag-filter",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Modern Online Store 2.0 themes (e.g., Dawn) implement native lazy loading for images by default.",
+      "source": "https://shopify.dev/docs/storefronts/themes/best-practices/accessibility",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Caching is managed by Shopify's platform/CDN; merchants do not get direct cache-control configuration comparable to self-hosted setups.",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "All plans get an Overview dashboard, key financial/sales reports, and per Shopify's pricing copy '200+ real-time reports, plus custom analytics'; the Shopify plan tier and up unlocks filtering/editing reports (temporary), and Advanced/Plus add saving custom reports and building reports from scratch.",
+      "source": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/reports-overview",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "Shopify Analytics relies on cookies by default; Shopify offers an optional, merchant-enabled cookie banner for regions requiring opt-in consent (EEA/UK), implying default tracking is cookie-based, not cookieless.",
+      "source": "https://help.shopify.com/en/manual/your-account/privacy/cookies",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session-replay UI; Shopify exposes an Advanced DOM Events Web Pixels API scope specifically so App Store apps can build session recording, with checkout-page coverage limited to Shopify Plus stores.",
+      "source": "https://shopify.dev/docs/api/web-pixels-api/advanced-dom-events",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmap report in Shopify Analytics; built by App Store apps using the same Advanced DOM Events Web Pixels API scope as session replay.",
+      "source": "https://shopify.dev/docs/api/web-pixels-api/advanced-dom-events",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Title tag and meta description editable per product, collection, page, and blog post (up to ~70/160 characters respectively).",
+      "source": "https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "The handle (slug) at the end of each URL is editable; the prefix before it is not.",
+      "source": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Shopify forces fixed URL prefixes that cannot be changed or removed: /products/, /collections/, /pages/, /blogs/. Only the handle (slug) after the prefix is editable. Official docs confirm these are permanent, non-redirectable paths (e.g., /products, /collections, /collections/all cannot be redirected away from). This is a structural constraint of the platform, not a per-store setting.",
+      "note": "Meaningful SEO limitation versus platforms with free-form URL/permalink control; affects information architecture for content-heavy or non-ecommerce sections.",
+      "source": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native 301 redirect tool in admin; up to 100,000 redirects on standard plans (20,000,000 on Plus). Cannot redirect from Shopify's fixed paths themselves (e.g., /products, /collections/all).",
+      "source": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Shopify themes auto-generate a canonical tag by default (e.g., product variant URLs canonicalize to the base product URL); merchants can also manually set/override canonical tags via a one-line Liquid snippet in the theme layout file.",
+      "source": "https://www.shopify.com/blog/duplicate-content",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Shopify auto-generates a default robots.txt with sensible rules; merchants can override it by adding a robots.txt.liquid file to the theme's Templates folder. Shopify Support explicitly does not support edits to this file, and errors can affect crawlability.",
+      "source": "https://shopify.dev/docs/storefronts/themes/seo/robots-txt",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Sitemap.xml is auto-generated and auto-updated (roughly weekly) for every store; it is not configurable/editable by merchants, and does not include hreflang attributes within the sitemap file itself.",
+      "source": "https://www.shopify.com/blog/hreflang-sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "Themes auto-emit baseline Product JSON-LD (name, price, availability, URL, GTIN if barcode populated) on every product page out of the box via the structured_data Liquid filter. Richer schema types (Organization, FAQPage, Article, enhanced Review/AggregateRating) are not auto-emitted and require manual Liquid/JSON-LD or a schema app.",
+      "source": "https://shopify.dev/docs",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "When using Shopify Markets/multi-language, hreflang tags are automatically added to page headers and to the sitemap's included locale URLs (though not inside the sitemap.xml file's own markup); no app required for basic hreflang support.",
+      "source": "https://www.shopify.com/blog/hreflang-sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph/social preview meta tags are generated by theme templates by default and can be customized via theme code; social image can be set per product/page in some themes.",
+      "source": "https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable via a custom seo.hidden metafield set on individual pages/posts/products (native admin setting, no code), via marking a product \"Unlistedstatus,\" or via manual meta robots tags added in theme.liquid.",
+      "source": "https://help.shopify.com/en/manual/promoting-marketing/seo/hide-a-page-from-search-engines",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is editable for product images, collection featured images, and blog post featured images natively in admin.",
+      "source": "https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native blog engine included on every plan, but it is a secondary/lightweight feature relative to Shopify's ecommerce core; single-author posts, tag-based (not hierarchical category) organization, no native comment moderation UI beyond basic settings, and content sits under the fixed /blogs/ prefix.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Metaobjects (native, no app required) let merchants define custom structured content types/collections beyond products, pages, and blog posts.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Blog posts support tags (flat, not hierarchical categories); products support tags and collections; not a full nested category/taxonomy system like a dedicated CMS.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs/writing-blogs/working-with-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Blog posts and product publishing support scheduled future publish dates.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs/writing-blogs",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "No native version history/rollback for regular page or blog post content. Only theme template JSON files have a restorable version timeline; CSS/JS assets and page/blog content itself are not versioned natively.",
+      "source": "https://community.shopify.com/c/technical-q-a/how-can-i-revert-to-an-older-version-of-a-page-s-content/td-p/2025877",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": false,
+      "note": "Each blog post has a single author field, selected from store staff members; there is no multi-author byline or collaborative authorship feature.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs/writing-blogs/working-with-blog-posts",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Every blog automatically gets an Atom/RSS feed at /blogs/{blog-handle}.atom with no setup required.",
+      "source": "https://help.shopify.com/en/manual/online-store/blogs",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Admin GraphQL/REST API provides read-write access to products, pages, blog posts (articles), and metaobjects for custom content.",
+      "source": "https://shopify.dev/docs/api/admin-graphql",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "All Shopify themes ship with a built-in contact form, available via the page.contact page template or a dedicated Contact Form section that can be dropped onto any page (section support varies by theme); available on every plan.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/common-customizations/add-contact-page",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "app",
+      "note": "No native members-only gated content feature. Shopify's native gating mechanisms are narrower: B2B store gating (hide the storefront from non-logged-in wholesale customers, Plus-only) and Web3 tokengating apps; true members-only content areas require Customer Accounts extensibility combined with an App Store app, not a dedicated native membership feature.",
+      "source": "https://shopify.dev/docs/apps/build/customer-accounts",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Ecommerce is Shopify's core product, not an add-on.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Unlimited products on every plan, including Basic. Product variants are capped at 2,048 per product (raised from 100 in October 2025) on all plans; stores with 50,000+ total variants are limited to 1,000 new variant additions per day (Plus is exempt from this daily cap).",
+      "note": null,
+      "source": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/basic-shopify-plan",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Without Shopify Payments (using a third-party payment gateway): 2% (Basic), 1% (Grow), 0.6% (Advanced), 0.2% (Plus), charged by Shopify on top of the third-party processor's own fees. With Shopify Payments (Shopify's own processor): no additional Shopify transaction fee, only the payment processing rate applies; 2.9%+30c (Basic), 2.7%+30c (Grow), 2.5%+30c (Advanced) online card rates, improving further on Plus.",
+      "note": "This dual-fee structure (platform fee if you skip Shopify Payments; card-processing-only if you use it) is a distinctive and easy-to-miss Shopify cost lever.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Shopify Payments (native, Stripe-based, required to avoid the extra platform transaction fee) plus 100+ third-party gateways (PayPal, Amazon Pay, Klarna, Affirm, and others) available depending on region.",
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Shopify's free, first-party \"Digital Downloads\" app supports files up to 5GB or links to supported providers (Notion, Google Drive, Dropbox, Vimeo, etc.); not built into checkout natively without adding this free app.",
+      "source": "https://help.shopify.com/en/manual/products/digital-service-product/digital-downloads",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Shopify provides native Selling Plan / Subscription Contract APIs at the platform level, but merchants need a subscriptions app (Shopify's own free Shopify Subscriptions app, or a third-party app) to actually expose subscription purchase options in the storefront and checkout.",
+      "source": "https://shopify.dev/docs/apps/build/purchase-options/subscriptions",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Shopify Markets (multi-currency, local pricing, cross-border tools) is included at no extra cost on Basic, Grow, and Advanced plans when using Shopify Payments. Some advanced Markets features (retail/POS catalogs, business entities) are Plus-only.",
+      "source": "https://help.shopify.com/en/manual/markets",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Basic in-person/POS Lite functionality is included free with every paid online plan; POS Pro (multi-location, staff permissions, loyalty, omnichannel inventory) is a separate $89/month per location add-on.",
+      "source": "https://www.shopify.com/pos/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "yes",
+      "note": "Native abandoned checkout recovery (up to 3 automated emails with cart contents and a direct checkout link) is included on every plan; more advanced flows (SMS, multi-step sequences) typically require a marketing app.",
+      "source": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Native discounted shipping labels (up to ~87% off) and carrier-calculated shipping rates (Grow plan and above; not on Basic). Shopify Tax calculates sales tax at checkout natively based on registrations/nexus; approved third-party tax apps (e.g., Avalara Tax Compliance) provide additional filing/compliance/reporting on top, but as of 2025 can no longer replace Shopify's own checkout tax calculation engine.",
+      "note": null,
+      "source": "https://help.shopify.com/en/manual/taxes/tax-services",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Products, customers, and orders export via CSV; blog/page content is accessible via API but has no one-click bulk export tool; product image files are not included in the CSV export and must be separately downloaded.",
+      "source": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "CSV (UTF-8 encoded, 15MB file size limit per import/export) for products, customers, inventory, and orders; theme code exportable as a ZIP of Liquid/CSS/JS/JSON files; broader data accessible via Admin API (JSON).",
+      "note": null,
+      "source": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Theme code can be downloaded, but it is Liquid templating tied to Shopify's rendering engine; it will not run as a functioning site on another platform. There is no portable \"take the design elsewhere\" export.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/theme-support/troubleshooting",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains (whether registered through Shopify or externally) can be pointed elsewhere or transferred; standard domain portability applies.",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The standard Shopify storefront cannot run off Shopify's own hosting. A headless build (Hydrogen/Remix frontend via the Storefront API) allows the frontend layer to run elsewhere, but the commerce backend, checkout, and admin remain Shopify-hosted and cannot be moved.",
+      "source": "https://shopify.dev/docs/storefronts/headless/hydrogen/deployments/self-hosting",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Admin GraphQL/REST API exposes full read/write access to products, orders, customers, pages, blog articles, and metaobjects.",
+      "source": "https://shopify.dev/docs/api/admin-graphql",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial: core commerce data (products/customers/orders) is portable via CSV/API, and the domain is portable, but the storefront cannot be self-hosted, themes/apps are not portable to other platforms, and switching away means rebuilding the storefront and losing app-dependent functionality (subscriptions, reviews, etc.); meaningfully higher lock-in than a static-export site builder, but lower than platforms with no data export at all.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Over 16,000 apps in the Shopify App Store as of 2026.",
+      "note": null,
+      "source": "https://apps.shopify.com/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Admin GraphQL API (primary, REST is legacy as of Oct 2024/April 2025 for new public apps), Storefront API, and Partner API are all publicly documented.",
+      "source": "https://shopify.dev/docs/api/admin-graphql",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native webhook subscriptions for order, product, customer, and other events; up to 15 webhook subscriptions per topic, with automatic retry/backoff and auto-disable after 19 consecutive failures.",
+      "source": "https://shopify.dev/docs/api/admin-rest/latest/resources/webhook",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Custom HTML/CSS/JS embeds are possible via theme code (theme.liquid, custom Liquid sections) on every plan; not plan-gated. Checkout-specific script customization is more limited and is Plus-only for full checkout.liquid-level control (checkout extensibility via UI extensions is available more broadly).",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Liquid (proprietary templating language, MIT-licensed and open source) for themes; Shopify CLI for unified app/theme/Hydrogen development; Hydrogen (React/Remix-based) + Oxygen for headless/composable storefronts; GraphQL Admin API and Storefront API for custom integrations.",
+      "note": null,
+      "source": "https://shopify.dev/docs",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Shopify CLI (unified as of recent releases) supports initializing, developing, and deploying themes, apps, and Hydrogen storefronts from the command line, with live preview.",
+      "source": "https://github.com/shopify/cli",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Official first-party Zapier app listed in the Shopify App Store; Make.com also offers a native Shopify integration.",
+      "source": "https://apps.shopify.com/zapier",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Deep native integrations with Meta/Instagram, TikTok, Google (Shopping/Merchant Center), Pinterest, and Amazon for multichannel selling; native \"Agentic\" channel for AI shopping assistants (ChatGPT, Perplexity) at no monthly fee; Shopify Payments, Shopify Shipping, Shopify Markets, and Shopify Tax are all first-party.",
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Shopify Sidekick/Magic \"Designer\" generates a custom store layout/theme from a text description of the business.",
+      "source": "https://www.shopify.com/magic",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "Shopify Magic \"Writer\" generates product descriptions and marketing copy; also used for blog post drafting.",
+      "source": "https://www.shopify.com/magic",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "Shopify Magic \"Photo Editor\" upgrades/retouches product photos into studio-style images.",
+      "source": "https://www.shopify.com/magic",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "Shopify Magic's Writer tool includes SEO-oriented product copy generation; Sidekick can also surface store performance and optimization suggestions conversationally.",
+      "source": "https://www.shopify.com/magic",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: Liquid themes are server-side rendered (crawlable HTML with no JS execution required), a native structured_data Liquid filter auto-generates schema.org Product/ProductGroup JSON-LD on product pages, canonical_url and page_description are natively exposed and settable per-page, and every store gets an automatically generated, auto-updating sitemap.xml. Full technical SEO control plus automatic schema on a server-rendered foundation supports a strong rating for standard Liquid storefronts (headless Hydrogen storefronts would need to implement these manually).",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Shopify automatically generates default /agents.md, /llms.txt, and /llms-full.txt routes for every store with no setup required, containing store name, URL, sitemap link, policies, and discovery endpoints; merchants can optionally override via theme templates.",
+      "source": "https://shopify.dev/changelog/customize-llmstxt-llms-fulltxt-and-agentsmd",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "granular",
+      "note": "Full robots.txt.liquid theme-file customization allows targeting specific user-agents (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, etc.) individually via the user_agent, rule, robots, and sitemap Liquid objects; Shopify Support does not assist with edits, calling this an unsupported customization.",
+      "source": "https://shopify.dev/docs/storefronts/themes/seo/robots-txt",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Shopify officially runs a Storefront MCP server at https://{shop}.myshopify.com/api/mcp on every store, exposing tools like get_cart, update_cart, and search_shop_policies_and_faqs for AI agents; Shopify also documents a separate Catalog MCP server, a Checkout MCP server, and a local Dev MCP server for app/theme developers.",
+      "source": "https://shopify.dev/docs/apps/build/storefront-mcp",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Shopify Magic/Sidekick suite covers site design generation, product copywriting, photo editing, a conversational store-management assistant (analytics summaries, inventory/pricing insights, discount/email creation), and setup assistance (domain, shipping config). A native \"Agentic\" sales channel lets AI shopping assistants (ChatGPT, Perplexity, etc.) transact directly against the store at no monthly fee (pay only on sale).",
+      "note": null,
+      "source": "https://www.shopify.com/magic",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Custom staff roles with granular, assignable permissions (including a distinct \"Edit code\" permission separate from general theme access); multiple roles can be combined per user.",
+      "source": "https://help.shopify.com/en/manual/your-account/users/roles/permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Each Shopify store is its own independent subscription; running multiple stores requires a separate plan/subscription per store, and data (products, inventory, settings) is not shared/synced between stores by default. Shopify Plus organizations centralize billing/user management across multiple stores, but each store (expansion store) still requires its own separate Plus subscription.",
+      "source": "https://help.shopify.com/en/manual/organization-settings/expansion-stores",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No real-time multi-user concurrent editing of the same theme/page; staff can work in different areas simultaneously but there is no Google-Docs-style co-editing of a single page.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native editorial approval/review workflow for content or theme changes; would require a third-party app or manual process.",
+      "source": "https://help.shopify.com/en/manual/your-account/users/roles/permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "No built-in single-click staging environment. Merchants combine theme duplication (unpublished draft themes with preview links), separate development stores (via Shopify Partners), and optional GitHub/Bitbucket branch-based deployment for safe testing; functional but requires manual setup, not a native staging toggle.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/updating-themes",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/annotation feature for reviewing content or design changes.",
+      "source": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/theme-editor/features-overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Shopify provides logs for staff actions and order/customer edit history in admin; more comprehensive audit logging (e.g., full change history export) is more robust on Plus.",
+      "source": "https://help.shopify.com/en/manual/your-account/users/roles/permissions",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Live chat and email on Basic/Grow; \"enhanced\" chat support on Advanced; priority 24/7 support and a dedicated account team on Plus. Phone support is generally not self-serve/on-demand for standard plans. Extensive self-serve Help Center and Community forum.",
+      "note": null,
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "24/7 priority support is explicitly a Plus-tier benefit; Basic/Grow/Advanced get live chat support without a stated 24/7 guarantee at that tier.",
+      "source": "https://www.shopify.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial: Shopify Help Center and shopify.dev are extensive, well-organized, and cover both merchant-facing admin tasks and deep developer/API documentation, backed by an active, large community forum.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Millions of active merchants worldwide (Shopify's own stated scale is \"millions\" of businesses; precise current merchant counts are not published by Shopify itself). The official Community Forum (community.shopify.com) has well over 200,000 posts across its top discussion categories (e.g., Store Design: ~96,000, Shopify Discussion: ~59,000, Technical Q&A: ~45,000 posts).",
+      "note": "Third-party estimates of exact merchant counts (4.8M-6.9M) vary widely by methodology and were not used since they are not first-party Shopify figures.",
+      "source": "https://www.shopify.com/about",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "PCI DSS Level 1 certified (extends automatically to all stores using Shopify Payments/checkout); SOC 2 Type II report available under NDA; SOC 3 (public summary) available without NDA. No ISO certification listed on Shopify's official security page.",
+      "note": null,
+      "source": "https://www.shopify.com/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "Shopify states automatic backups are part of managed hosting for platform/infrastructure-level disaster recovery; this is not the same as merchant-facing granular content restore (see content.revisions; regular page/blog content has no native rollback UI for merchants).",
+      "source": "https://www.shopify.com/website/hosting",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Official WCAG 2.0-aligned best-practices documentation for theme developers (shopify.dev), a free Lighthouse CI GitHub Action to benchmark theme accessibility, and recommendations to use third-party tools (Accessibility Insights for Web, Lighthouse, WAVE). Shopify's free Dawn theme and its Checkout are built/audited toward WCAG 2.1 AA. No built-in accessibility overlay or automated remediation tool in the admin itself.",
+      "note": null,
+      "source": "https://shopify.dev/docs/storefronts/themes/best-practices/accessibility",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native multi-language support (up to 20 languages per store) on all plans except the limited Starter plan; no app required for basic setup, though Shopify's own Translate & Adapt app (free, first-party) is used for managing translations.",
+      "source": "https://help.shopify.com/en/manual/international/localization-and-translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Translate & Adapt (native, free Shopify app) provides an in-admin translation workflow; CSV export/import of translations is also supported for bulk work or external translators.",
+      "source": "https://help.shopify.com/en/manual/international/localization-and-translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-locale URLs (subfolder e.g. /de or subdomain e.g. de.example.com) and automatic hreflang tag generation are native to Shopify Markets/multi-language setup.",
+      "source": "https://help.shopify.com/en/manual/international/localization-and-translation",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": false,
+      "note": "RTL (e.g., Hebrew, Arabic) rendering depends on individual theme support; it is not guaranteed platform-wide; merchants must verify or customize their specific theme for RTL layout.",
+      "source": "https://help.shopify.com/en/manual/international/localization-and-translation",
+      "verified": "2026-07-08"
+    }
+  }
+}

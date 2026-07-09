@@ -1,0 +1,763 @@
+{
+  "slug": "storyblok",
+  "name": "Storyblok",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Storyblok GmbH",
+      "note": "Privately held, venture-backed company headquartered in Linz, Austria.",
+      "source": "https://www.storyblok.com/about",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2017,
+      "note": "Founded 2017 by Dominik Angerer and Alexander Feiglstorfer in Linz, Austria.",
+      "source": "https://www.storyblok.com/about",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "headless-cms",
+      "note": "Hosted headless CMS whose signature differentiator is a real-time Visual Editor (iframe live-preview with click-to-edit) layered on top of a standard headless content API. It still requires a developer-built frontend (Next.js, Astro, Nuxt, etc.) wired to the Storyblok Bridge to enable that visual editing; it is not a page builder that ships its own renderer.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "The core CMS platform is closed-source, proprietary SaaS with no self-hosted/on-premises option. Storyblok does publish MIT-licensed open-source SDKs, CLI tools, and field-plugin libraries on GitHub, but the product itself is not open source.",
+      "source": "https://github.com/storyblok/monoblok",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary (SaaS); companion SDKs/CLI/tooling on GitHub are MIT-licensed",
+      "note": "No license applies to the hosted product itself since it isn't distributed software; the license note covers the open developer tooling only.",
+      "source": "https://github.com/storyblok/storyblok-cli/blob/main/LICENSE",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "marketing teams who need to edit content visually without a developer for every change",
+        "developer-led composable/headless builds (Next.js, Astro, Nuxt, etc.)",
+        "multi-brand or multi-region sites needing component reuse across many frontends",
+        "content teams pairing a CMS with an existing ecommerce backend (Shopify, commercetools, BigCommerce)",
+        "enterprises needing granular roles, custom workflows, and compliance (ISO 27001, SOC 2)"
+      ],
+      "note": "Reflects Storyblok's stated positioning around its component-based Visual Editor bridging marketer and developer workflows.",
+      "source": "https://www.storyblok.com/why-storyblok",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.storyblok.com/pricing",
+      "note": null,
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "\"Starter\" free plan: 1 space, 1 user seat (up to 2 with a paid add-on seat), 100GB traffic/month, 100k API requests/month, 2 locales, 25k AI credits, no uptime SLA. Positioned for testing and personal projects, not production business use.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "1 space, 1 seat (max 2 with add-on), 100GB traffic/mo, 100,000 API requests/mo, 2 locales, 25,000 AI credits, no SLA, community-only support.",
+      "note": "Explicitly framed by Storyblok as for testing/personal projects rather than production business sites.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "45-day free trial of the Growth Plus plan, no credit card required; the Starter plan itself is free indefinitely rather than a time-limited trial.",
+      "note": null,
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 90.75,
+      "note": "Growth plan: $99/mo billed monthly, or $90.75/mo-equivalent billed annually ($1,089/yr). This is the cheapest paid tier with a custom domain and production-grade SLA (97%); the free Starter plan also supports a custom domain but has no SLA and is positioned for testing, not production.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 319.91,
+      "note": "Growth Plus plan: $349/mo billed monthly, or $319.91/mo-equivalent billed annually ($3,839/yr). Positioned by Storyblok as the plan for businesses needing custom workflows and release management, treated here as the most-popular self-serve tier since Premium/Elite are custom-quoted enterprise plans.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Not applicable as a distinct tier. Storyblok has no native ecommerce product; official commerce-platform integrations (Shopify, BigCommerce, commercetools, etc.) are field plugins gated to higher-tier plans, not a separate \"ecommerce plan\" with its own price.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable. Storyblok never places its own branding on the delivered frontend at any tier, since the rendered site is entirely custom-built by the developer.",
+      "note": "Unlike hosted site builders, there is no \"powered by Storyblok\" badge to remove because Storyblok only serves content via API; it does not render the public-facing site.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "Published pricing shows a standard monthly vs. annual-billing discount (annual roughly 8% cheaper per month), not an introductory-rate-that-jumps-at-renewal structure; no evidence of a distinct \"renewal price\" separate from the listed annual/monthly rates.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No money-back guarantee window is stated on the official pricing page; Storyblok instead offers a 45-day free trial (try-before-you-buy) rather than a post-purchase refund period.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Beyond the listed plan price: extra user seats are $15/mo each beyond the included allotment (capped per plan); traffic/API-request overages beyond plan limits incur additional charges; several official apps (e.g., the SEO app) require at least the Growth plan; custom workflows, SSO/SCIM, and higher uptime SLAs (99.9–99.99%) are reserved for custom-quoted Premium/Elite plans. As a headless CMS, total cost also always includes separately-hosted frontend infrastructure (e.g., Vercel/Netlify) and developer time to build and maintain the site, since Storyblok delivers content via API only.",
+      "note": "The 'per-seat plus overage' structure means realistic team cost is often meaningfully above the sticker price once seats and traffic scale.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Content is authored as nested, reusable Blocks/components (Bloks) assembled into Stories; the Visual Editor overlays this on a live iframe preview of the developer-built frontend. Categorized as section-based rather than freeform-canvas because layout is bounded by developer-defined component schemas, not free positioning.",
+      "source": "https://www.storyblok.com/docs/concepts/blocks",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Editors drag and drop Bloks/components into Stories to compose and reorder pages within the Visual Editor.",
+      "source": "https://www.storyblok.com/lp/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Marketers can click directly on rendered elements in the live preview to jump to and edit the corresponding field, via the Storyblok Bridge's click-to-navigate and context-menu behavior.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Every space includes page/version history showing a git-style diff of current and previous saved/published versions, with one-click restore to any prior version.",
+      "source": "https://www.storyblok.com/faq/how-can-i-restore-an-old-published-version",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": null,
+      "note": "Could not verify a specific continuous-autosave claim from official Storyblok documentation; the editor relies on an explicit save/publish action pattern per the Bridge docs (the bridge reacts to 'save' and 'publish' events), which suggests save is a deliberate action rather than confirmed silent autosave. Left null rather than guessed.",
+      "source": "https://www.storyblok.com/docs/packages/storyblok-preview-bridge",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No dedicated native iOS/Android app for content editing; the Visual Editor is web-based only, accessed through a browser (including on mobile browsers), though Storyblok is commonly used as the content backend powering separately-built native mobile apps.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Content lives inside component (Blok) schemas defined and maintained by developers; swapping to a differently-structured template/component library is not a safe, content-preserving operation without developer migration work, since rendering is entirely custom-built rather than tied to a platform-provided template system.",
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial judgment: for the content-editor role, the Visual Editor's live click-to-edit interface is genuinely close to a page builder's ease of use, better than most headless CMS editors. But the platform overall requires a developer to build and wire up the frontend, define every component schema, and connect the preview bridge before an editor can use it, which is real technical overhead compared to hosted builders like Wix or Squarespace where there's nothing to build. Rated moderate as a blend of editor-friendly UI with developer-dependent setup.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 0,
+      "note": "Storyblok ships no official pre-built site templates/themes. It is a content backend, not a site builder; \"design\" is entirely the responsibility of the developer building the frontend. Set to 0 rather than null since this is a confirmed structural fact, not an unknown.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Fonts are controlled entirely in the developer-built frontend's code/CSS; no platform restriction exists since Storyblok does not render the site.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Responsive behavior is fully determined by the custom-coded frontend framework (Next.js/Astro/Nuxt/etc.); Storyblok imposes no responsive constraints of its own since it only supplies content via API.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS is standard since the frontend is entirely developer-built code; not a platform toggle or plan-gated feature.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript is standard for the same reason: the frontend is custom application code, not a hosted renderer.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native no-code animation/interaction authoring tool ships in Storyblok itself; any animation is implemented by the developer in frontend code (e.g., with Framer Motion, GSAP), not configured inside the CMS.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": false,
+      "note": "Storyblok has no built-in design-token/global-styles system of its own; any design tokens live in the developer's frontend codebase (e.g., a Tailwind config or CSS variables), not as a CMS-native feature. Distinct from Storyblok's content-modeling \"component groups,\" which organize component schemas rather than visual styling.",
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: because the rendered frontend is fully custom code with no platform-imposed theme or renderer, design has no structural ceiling. The tradeoff, as with any headless CMS, is that this flexibility requires a developer to build and maintain the frontend rather than being available to a non-technical user out of the box.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Storyblok hosts the CMS backend/API itself, but the public-facing frontend site is not hosted by Storyblok; developers deploy it separately (e.g., Vercel, Netlify, AWS). Distinct from page-builder platforms where the whole site is hosted end-to-end.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Storyblok is SaaS-only for the CMS backend. There is no on-premises deployment or Docker image for self-hosting the CMS itself. (The separately-built frontend, being ordinary application code, can of course be hosted anywhere.)",
+      "source": "https://github.com/storyblok/storyblok",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Content Delivery API responses and the Image Service are served through a CDN (AWS CloudFront) for cached/asset delivery, at up to 1000 cached requests/second on paid plans.",
+      "source": "https://www.storyblok.com/docs/api/content-delivery/v2",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "The Storyblok-hosted API and admin app are served over HTTPS; SSL for the separately-hosted frontend is provided by whichever hosting platform the developer chooses (typically free via Vercel/Netlify/Cloudflare).",
+      "source": "https://www.storyblok.com/trust-center/security",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "97% (Growth / Growth Plus plans); 99.9-99.99% on custom-quoted Premium/Elite plans; no SLA on the free Starter plan",
+      "note": null,
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Traffic (API bandwidth) limits by plan: Starter 100GB/mo, Growth 400GB/mo, Growth Plus 1TB/mo, custom on Premium/Elite. API request limits: Starter 100k/mo, Growth 1M/mo, Growth Plus 4M/mo. Asset storage is not separately capped by these published tiers.",
+      "note": "These are API traffic/request limits for the headless backend, not disk storage caps like a traditional web host.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Not applicable in the traditional sense (Storyblok has no 'site' of its own to export), but because content is delivered via API, the developer-built frontend can freely use static-site generation (Astro, Next.js SSG/ISR, Gatsby, etc.) to pre-render fully static output at build time.",
+      "source": "https://www.storyblok.com/faq/can-i-use-storyblok-for-static-sites",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 55.2,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 55.2% combined pass rate across 2,205 desktop and 1,995 mobile origins tagged 'Storyblok' (desktop 59.3%, mobile 51.2%). Caveat: as a headless CMS, this reflects real-world sites' full custom frontend stack (framework, hosting, developer implementation choices), not a Storyblok-controlled rendering layer. Unlike page builders, Storyblok itself does not determine the site's runtime performance.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Storyblok&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "The Image Service requires developers to hand-append filter parameters (resize, format, quality, etc.) to asset URLs; there is no zero-config automatic mode described in the docs, so optimization only happens if the developer constructs the parameterized URLs.",
+      "source": "https://www.storyblok.com/docs/api/image-service",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "manual",
+      "note": "Storyblok's Image Service docs cover URL-parameter filters (resize, crop, focal point, format, quality, blur, rotate) with no mention of automatic srcset/sizes generation or LQIP/blur-up placeholders; any srcset helper comes from a third-party community package, not an official Storyblok SDK.",
+      "source": "https://www.storyblok.com/docs/api/image-service",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Lazy loading of images is standard practice in Storyblok frontend tutorials and framework integrations, but this is implemented by the developer in the frontend code (e.g., native loading=\"lazy\" or framework image components) rather than a feature the Storyblok platform itself ships or enforces. Could not verify a platform-level automatic lazy-loading guarantee from official docs, so left null rather than asserting it as a CMS feature.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Content Delivery API responses are CDN-cached with configurable cache-busting on publish; developers additionally control caching at the frontend/hosting layer (ISR, CDN headers, etc.) since the frontend is self-hosted.",
+      "source": "https://www.storyblok.com/docs/api/content-delivery/v2",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Every Story has built-in SEO metafields (title/description) plus the official SEO app for structured meta-tag fields; rendering them into HTML is a frontend implementation task.",
+      "source": "https://www.storyblok.com/apps/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Story slugs are directly editable per-entry in the content editor.",
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by the CMS itself. URLs/routing are entirely determined by how the developer builds the frontend's routing logic from the folder/slug structure in Storyblok; Storyblok stores hierarchical folders and slugs but does not force a URL pattern on the rendered site.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "No built-in redirect-management app ships by default; the standard pattern is storing redirect rules as content entries (a Story/datasource) and having the developer implement the actual 301/302 response in the frontend or hosting layer (e.g., a Netlify _redirects file or framework middleware). There is also a community-built app in the App Directory but no first-party redirects app confirmed in official docs.",
+      "source": "https://www.storyblok.com/tp/managing-redirects-with-a-headless-cms",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Canonical URLs are fully controllable since the developer renders all <head> tags in the frontend from CMS field data; no platform restriction.",
+      "source": "https://www.storyblok.com/faq/storyblok-headless-cms-and-seo",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt is served by the frontend/hosting layer (a static file or route the developer controls), fully editable since Storyblok imposes no restriction on it. It is simply not a CMS-managed asset at all.",
+      "source": "https://www.storyblok.com/faq/storyblok-headless-cms-and-seo",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "none",
+      "note": "Storyblok has no automatic or built-in sitemap generator. Because the CMS doesn't know which URLs exist on the developer-built frontend, sitemap generation is a frontend implementation task (e.g., via framework sitemap packages querying the Content Delivery API), not a CMS feature.",
+      "source": "https://www.storyblok.com/mp/best-cms-for-seo",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No automatic schema.org generation; JSON-LD structured data is added by the developer in frontend templates using CMS field data as input.",
+      "source": "https://www.storyblok.com/mp/structured-content",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Storyblok's internationalization model (field-level, folder-level, or space-level translation) stores per-locale content, but hreflang tag output is implemented by the developer in the frontend head, not automatically generated by the CMS.",
+      "source": "https://www.storyblok.com/docs/concepts/internationalization",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "The official SEO app (requires Growth plan) provides dedicated Open Graph fields (title, description, OG image) plus a Google snippet preview; free-tier spaces can still add equivalent custom fields manually.",
+      "source": "https://www.storyblok.com/apps/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable via a custom robots-meta field on the Story schema, rendered into a <meta name=\"robots\"> tag by the developer; not a built-in one-click toggle in the base product but fully controllable.",
+      "source": "https://www.storyblok.com/faq/storyblok-headless-cms-and-seo",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is a standard field on Storyblok's Asset object; the platform additionally offers an AI Alt Text feature that auto-suggests descriptions on upload, including in configured non-English locales.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": false,
+      "note": "No pre-built blog engine ships out of the box. A blog is built by the developer defining an \"Article\" content type/component schema and building the corresponding listing/detail frontend templates, per Storyblok's own blog-setup tutorials.",
+      "source": "https://www.storyblok.com/tp/how-to-create-a-blog-content-structure",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Custom content types (\"Content Type\" Blocks) with arbitrary field schemas and nestable component composition are Storyblok's foundational, signature capability.",
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Tags and folder-based organization are native; category-like taxonomies are typically modeled via Datasources (reusable key-value option sets) or reference fields to other Stories, both native mechanisms.",
+      "source": "https://www.storyblok.com/docs/concepts/content-modeling",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Native scheduled publishing lets editors set a future publish date/time for a Story; the Releases app extends this to scheduling coordinated batches of content changes together.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native version history with git-style diffs and one-click restore to any prior saved or published version.",
+      "source": "https://www.storyblok.com/faq/how-can-i-restore-an-old-published-version",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Multiple collaborators per space with role-based permissions are core to Storyblok's collaboration model; seat count is plan-gated (1 on Starter up to custom on Premium/Elite) but multi-author support itself is native.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No built-in RSS feed generator; Storyblok's own tutorials show RSS feeds implemented by the developer in the frontend framework (Astro, Nuxt, etc.) using the Content Delivery API, not a CMS-native feature.",
+      "source": "https://www.storyblok.com/tp/how-to-generate-an-rss-feed-with-a-headless-cms",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Two APIs: the Content Delivery API is read-only (for the live frontend to fetch published/draft content), while the separate Management API provides full read-write CRUD over stories, components, assets, and space configuration. Counted as read-write overall since full programmatic write access exists.",
+      "source": "https://www.storyblok.com/docs/api/content-delivery/v2",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "app-addon",
+      "note": "Storyblok has no native product catalog, cart, or checkout. It offers official field-plugin integrations (BigCommerce, Shopify, commercetools, Salesforce Commerce Cloud, SAP Commerce Cloud, Shopware, Spryker, Sylius, Vendure, Saleor, CommerceLayer, Centra) that let editors reference products/categories from an existing external commerce backend inside the Visual Editor; actual commerce data and transactions remain on the connected platform.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Not applicable. Storyblok does not store a product catalog itself, so it imposes no product-count limit; any such limit would come from the connected commerce platform (Shopify, BigCommerce, etc.), not Storyblok.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None. Storyblok does not process payments or transactions at all; any transaction fees are set entirely by the connected commerce platform and payment processor.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Not applicable directly. Storyblok has no payment layer; whatever gateways the connected commerce backend (Shopify, commercetools, BigCommerce, etc.) supports are available, entirely outside Storyblok.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": false,
+      "note": "No native digital-product/download delivery mechanism; this would be handled entirely by the connected commerce platform, not Storyblok.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "Storyblok has no billing/subscription engine of its own; recurring payments are entirely a function of the connected commerce backend.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Not a Storyblok capability. Currency handling belongs to the connected commerce platform; Storyblok only stores content references, not pricing logic.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale capability; entirely out of scope for a headless content layer.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "No cart functionality exists in Storyblok at all, so there is nothing to recover from; this lives entirely in the connected commerce platform.",
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Not applicable. Shipping and tax calculation are handled entirely by the connected commerce backend (e.g., Shopify, commercetools); Storyblok only stores lightweight references to products/categories for editorial purposes.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/concepts/e-commerce",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Full content export via the Management API (all stories, components, assets references, datasources) or the official S3 backup app; no artificial export cap.",
+      "source": "https://www.storyblok.com/docs/concepts/backups",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "JSON via the Management API (stories, components, datasources, roles); automated backups to a customer-owned AWS S3 bucket (daily/weekly depending on plan); community CLI tools (storyblok-backup, storyblok-restore) build on the same APIs for full-space export/import.",
+      "note": "Note that the official S3 Backups app does not include story version history, presets, or actual asset binaries (only asset references); the Management API is needed for full version-history export.",
+      "source": "https://www.storyblok.com/docs/api/management/spaces/backup-a-space",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "The \"design\" (frontend site) is entirely developer-owned application code living outside Storyblok from day one. There is no platform-side design/theme to export because Storyblok never held it.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains are managed independently via standard DNS at the frontend-hosting layer (Vercel, Netlify, etc.), entirely outside Storyblok's control.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "The frontend can be hosted anywhere and moved freely since it's ordinary application code; only the content backend (API) remains on Storyblok's SaaS infrastructure, which has no self-hosted alternative.",
+      "source": "https://github.com/storyblok/storyblok",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The Management API exposes complete read-write access to all content, components, assets, and configuration; the Content Delivery API separately provides full read access to published/draft content for the live site.",
+      "source": "https://www.storyblok.com/docs/api/content-delivery/v2",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment: content itself exports cleanly via a full-access API with no proprietary rendering to unwind (a structural advantage over page builders). But the component-schema/Blok data model, workflows, and roles are Storyblok-specific constructs that require remapping to migrate to another CMS, and the backend itself is SaaS-only with no self-host escape hatch, landing this between Drupal/WordPress's low lock-in and closed hosted builders' high lock-in.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Roughly 60-70 apps/integrations listed in the official App Directory (spanning categories including SEO, Commerce, Translation, AI-Powered, Asset Management, Personalization, Developer Experience, and PIM), plus separate documented integrations with 500+ third-party tools via Zapier/Make and native connectors.",
+      "note": "The App Directory count is an approximation from browsing the live storefront (pagination showed roughly 3 pages); no official single published total was found.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Both a REST-style Content Delivery API (read) and Management API (read-write), plus a GraphQL API alternative for content queries.",
+      "source": "https://www.storyblok.com/docs/api/content-delivery/v2",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native webhooks trigger on story publish/unpublish, asset upload, workflow changes, user management, datasource changes, discussions, and more; paid plans can add a signing secret for payload verification.",
+      "source": "https://www.storyblok.com/docs/concepts/webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Not applicable as a plan-gated CMS toggle. Since the entire frontend is custom-built code, arbitrary embedded scripts/widgets are simply part of normal development, with no platform restriction at any tier.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Framework-agnostic headless backend; official SDKs and guides for Next.js, Nuxt, Astro, React, Vue, SvelteKit, Remix, and more, plus a Storyblok CLI and field-plugin SDK for building custom editor field types.",
+      "note": null,
+      "source": "https://www.storyblok.com/docs/guides",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "The official Storyblok CLI supports space management, component/schema sync, migrations, and login/scaffolding tasks; open source and MIT-licensed.",
+      "source": "https://github.com/storyblok/storyblok-cli",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Native Zapier integration is listed among Storyblok's documented integrations, alongside webhook-based connections to Make and similar automation tools.",
+      "source": "https://www.storyblok.com/mp/storyblok-expands-ecosystem",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Official first-party field-plugin integrations for major ecommerce platforms (Shopify, BigCommerce, commercetools, Salesforce Commerce Cloud, SAP Commerce Cloud, and more), a Figma-to-Storyblok design import tool, and AI provider connectors (OpenAI, Google Gemini, Anthropic Claude) for the AI Suite using a customer-supplied API key.",
+      "note": null,
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No feature generates a full site or page layout from a prompt; Storyblok's AI Suite (Ideation Room, AI Translations, AI Alt Text, AI SEO) assists with content within an existing developer-built component structure, not site/page scaffolding.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "The Ideation Room lets editors draft, extend, shorten, improve, and brainstorm article copy and headlines with AI directly in the editor.",
+      "source": "https://www.storyblok.com/docs/editor-guides/ideation-room",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI Alt Text automatically generates accessibility image descriptions on upload, including in configured non-English locales; this is accessibility-description generation, not AI image creation/editing.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "The AI SEO app/field (requires at least Growth plan) auto-generates SEO meta tags from page content analysis.",
+      "source": "https://www.storyblok.com/mp/ai-features",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Storyblok's AI Suite includes: Ideation Room (AI drafting/brainstorming co-pilot for content), AI Translations (35+ languages, currently a Labs/beta feature), AI Alt Text (image accessibility descriptions), and an AI SEO app (auto-generated meta tags). Usage is metered via an AI-credits system (credits are a multiple of underlying token cost) with an allotment per plan (25k on Starter up to 200k on Growth Plus); organizations can alternatively bring their own API key for OpenAI, Google Gemini, or Anthropic Claude with custom model/style controls (\"AI Branding\").",
+      "note": "AI features are opt-in and credit-metered rather than unlimited; several (AI SEO, custom workflows-adjacent AI) require at least the Growth plan.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Default roles (Owner, Admin, Editor) plus fully custom roles with fine-grained permissions across stories, components, fields, assets, languages, datasources, tags, and apps.",
+      "source": "https://www.storyblok.com/docs/guide/in-depth/roles-and-permissions",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Real-time collaborative editing lets multiple users work on the same content simultaneously, with component-level comments for contextual feedback.",
+      "source": "https://www.storyblok.com/tp/how-to-collaborate-in-realtime-in-storyblok",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "A default 3-stage workflow (drafting, reviewing, ready-to-publish) ships out of the box; custom workflow stages with per-content-type rules and assignable approvers/due dates are a premium feature on higher tiers.",
+      "source": "https://www.storyblok.com/docs/manuals/workflows",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "Pipeline Stages let teams define named environments (e.g., Preview to Staging to Production) each with its own API token, with content frozen outside the editable Preview stage until explicitly deployed forward: a full staging-environment model, not just a preview link.",
+      "source": "https://www.storyblok.com/cl/branches-and-releases",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "Component-level discussions/comments let editors leave contextual feedback directly within the editor.",
+      "source": "https://www.storyblok.com/tp/how-to-collaborate-in-realtime-in-storyblok",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Activity/version history tracks changes with a git-style diff per story; broader organization-wide audit logging (e.g., AI usage history filterable by provider/feature/user/space) is available in organization settings.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "In-app \"Help & Inspiration\" widget, Discord community, official documentation, and tiered plan-based support: community-only on Starter/Growth, email with SLAs on Growth Plus/Business tiers, dedicated support with live chat on Premium/Elite.",
+      "note": null,
+      "source": "https://www.storyblok.com/trust-center/service-support",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": null,
+      "note": "Could not verify a specific 24/7 support commitment from official documentation; support is described as tiered by plan (community, email-with-SLA, dedicated live chat) without a stated round-the-clock guarantee at any tier. An optional paid \"Extended Support Package\" exists for Enterprise customers but its hours were not confirmed.",
+      "source": "https://www.storyblok.com/trust-center/service-support",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Storyblok's documentation is unusually deep for a headless CMS, with framework-specific guides (Next.js, Astro, Nuxt, React, Vue, Remix, SvelteKit), a dedicated API reference, tutorials, and an active Discord/community layer supplementing official docs, comparable to best-in-class developer-tool documentation rather than typical CMS help centers.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "Could not find an official, current published figure for Discord/community member count or registered developer accounts; Storyblok references an active Discord community but no authoritative size metric was located in official sources.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "ISO 27001 certified; SOC 2 Type II compliant; GDPR compliant and self-certified under the EU-U.S. Data Privacy Framework. Infrastructure runs on AWS data centers in North America, Europe (Germany), and Australia.",
+      "note": null,
+      "source": "https://www.storyblok.com/trust-center/security",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "Not automatic by default across all plans. The official S3 Backups app configures daily or weekly automated backups to a customer-owned AWS S3 bucket (depending on plan), covering stories, releases, component schemas, roles, and asset references (not story version history, presets, or asset binaries themselves, which require the Management API). Manual restore via the app or Management API/community CLI tools.",
+      "source": "https://www.storyblok.com/docs/concepts/backups",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Storyblok targets WCAG 2.2 AA for its own admin/editor UI and has a dedicated Accessibility Engineer role. Editor-facing accessibility aids include a Palette app to constrain color choices to WCAG-compliant swatches, rich-text editor controls that can restrict inaccessible formatting options (e.g., disabling text color/highlight), and field-level description text to guide editors on writing good alt text. Does not include automated accessibility auditing of the rendered frontend itself, which remains the developer's responsibility.",
+      "note": null,
+      "source": "https://www.storyblok.com/lp/accessibility",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Multilingual content is a core, native capability with three configurable approaches (field-level, folder-level, or space-level translation) that can be combined; locale count is plan-gated (2 on Starter, unlimited on Growth+).",
+      "source": "https://www.storyblok.com/docs/concepts/internationalization",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "AI Translations (Labs/beta) can auto-translate content into 35+ languages; translation also integrates with third-party localization platforms (Lokalise, Localazy) via official connectors, and folder/field-level structures support human translation workflows.",
+      "source": "https://www.storyblok.com/docs/manuals/ai-assistance",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Per-locale content and URL structure is natively supported (folder- or field-level translation with locale-specific slugs); hreflang tag output itself must be implemented by the developer in the frontend rather than auto-generated, but the underlying localized-URL data model is native.",
+      "source": "https://www.storyblok.com/docs/concepts/internationalization",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "Could not verify a specific statement about right-to-left language rendering support (in the admin editor UI or as a documented frontend consideration) from official Storyblok documentation. Since the rendered frontend is fully custom-built, RTL display would ultimately depend on developer implementation regardless, but no official confirmation of editor-side RTL support was found.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Storyblok's docs and App Store show no native visitor or traffic analytics dashboard; a Google Analytics integration exists only as a third-party community app in the App Store, not a built-in Storyblok feature.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "No built-in analytics exists in Storyblok at all, so there is no first-party privacy-focused analytics claim to evaluate.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No mention of native or App Store session replay functionality found on Storyblok's app directory or in its docs.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No mention of native or App Store heatmap functionality found on Storyblok's app directory or in its docs.",
+      "source": "https://www.storyblok.com/app-store",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Storyblok is fully headless with a developer-owned frontend and structured content delivered via API, imposing no CMS-side rendering constraint, so teams can implement SSR/SSG, JSON-LD, and llms.txt generation as needed; Storyblok itself publishes GEO/AEO guidance for its Astro integration.",
+      "editorial": true,
+      "source": "https://www.storyblok.com/tp/geo-ready-website-storyblok-astro",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "Storyblok's own marketing site serves an llms.txt for itself, but this is not a CMS feature offered to customer sites; official guidance instead shows developers how to hand-build an llms.txt endpoint themselves in Astro, so it is not a platform capability.",
+      "source": "https://www.storyblok.com/tp/geo-ready-website-storyblok-astro",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "no",
+      "note": "Storyblok serves no rendered frontend or robots.txt for customer sites itself, since the developer's chosen host and framework controls that file entirely; the CMS provides no dedicated AI-crawler-control tooling as a platform feature.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Storyblok operates an official, company-branded MCP server for the Management API, hosted at mcp.labs.storyblok.com under the Storyblok Labs program, superseding the earlier self-hosted GitHub repo.",
+      "source": "https://www.storyblok.com/lp/mcp-server",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "no",
+      "note": "Storyblok has no native form builder that renders or hosts forms; official tutorials show developers building custom form components and wiring them to third-party services rather than a built-in forms product.",
+      "source": "https://www.storyblok.com/tp/simple-dynamic-form-builder",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "no",
+      "note": "No native members-only or gated-content system; Storyblok's official approach is private assets (asset-level access tokens via the Content Delivery API) combined with a developer-built auth layer, documented via a tutorial using an external database for user and session management.",
+      "source": "https://www.storyblok.com/tp/how-to-serve-gated-content-with-storyblok-private-assets",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Storyblok is SaaS-only with no self-hosted option; the CMS backend, editor, and API infrastructure are fully managed by Storyblok.",
+      "source": "https://www.storyblok.com/docs/concepts/visual-editor",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "One account can create multiple Spaces, but each self-service plan (Starter, Growth, Growth Plus) includes only one Space by default; additional Spaces beyond that must each be added on their own paid plan rather than being bundled unlimited under one subscription.",
+      "source": "https://www.storyblok.com/pricing",
+      "verified": "2026-07-09"
+    }
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "slug": "woocommerce",
+  "name": "WooCommerce",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Automattic Inc. (plugin maintainer); open-source project under the WordPress ecosystem",
+      "note": "WooCommerce was originally built by WooThemes (2011) and acquired by Automattic in 2015; it is developed as a free WordPress plugin, not a standalone company product.",
+      "source": "https://woocommerce.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2011,
+      "note": "First released September 27, 2011 by WooThemes (Mike Jolley and James Koster), forked from the Jigoshop plugin; acquired by Automattic in 2015.",
+      "source": "https://en.wikipedia.org/wiki/WooCommerce",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "ecommerce-platform",
+      "note": "WooCommerce is not a standalone platform: it is a free plugin that turns a self-hosted WordPress.org site into an online store. Every attribute below describes a WooCommerce store running on self-hosted WordPress, since that is the only way WooCommerce runs (no separate WooCommerce.com hosted product).",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "Core plugin is GPL-licensed and open source; its extensions/themes sold on the WooCommerce Marketplace are commercial add-ons (many are also GPL for the PHP code, per WordPress plugin licensing norms) but are paid products, not the core software.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "GPLv3",
+      "note": "Core WooCommerce plugin is released under the GNU General Public License v3.0, as declared in its readme/plugin header on the WordPress.org plugin directory.",
+      "source": "https://wordpress.org/plugins/woocommerce/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "WordPress site owners who want to add ecommerce without leaving WordPress",
+        "Merchants wanting full control over hosting, payment gateways, and data",
+        "Stores needing deep customization via the WordPress plugin/theme ecosystem",
+        "Content-commerce hybrids (blog + store on one WordPress install)",
+        "Selling physical products, digital downloads, subscriptions, and bookings"
+      ],
+      "note": "Editorial synthesis of WooCommerce's own positioning (\"Choose any payments, any features, any host\") plus its structural role as a WordPress plugin.",
+      "source": "https://woocommerce.com/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://woocommerce.com/pricing/",
+      "note": null,
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "The core WooCommerce plugin is free to download and use, with no platform fees or revenue share on the software itself. \"Free\" does not include hosting, which is required separately (WooCommerce is not hosted).",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No limits imposed by WooCommerce itself (unlimited products, orders, and API access are included free). Real-world limits come entirely from the self-hosted server/hosting plan chosen.",
+      "note": "Same structural pattern as WordPress core: no platform-imposed feature gating since there is no platform tier, only the hosting layer underneath.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Not applicable to the plugin itself; there is no trial because the core software is free and open source. Individual paid extensions carry a 30-day money-back guarantee instead of a trial.",
+      "note": "No universal vendor trial exists since WooCommerce is a free download, not a subscription product.",
+      "source": "https://woocommerce.com/products/woocommerce-subscriptions/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 3.99,
+      "note": "Market-typical figure, not a WooCommerce price (the plugin is free). Cheapest widely-used managed-WordPress entry hosting plan with a custom domain: Bluehost Starter at $3.99/mo intro (renews $9.99/mo), the same representative host used for WordPress in this dataset. WooCommerce runs on any such host.",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 30,
+      "note": "Market-typical figure, not a WooCommerce price. Used WP Engine Startup plan ($30/mo, annual billing) as a representative \"popular\" managed-WordPress tier; this is the same reference host used for WordPress in this dataset since WooCommerce inherits WordPress hosting economics.",
+      "source": "https://wpengine.com/plans/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 25,
+      "note": "Market-typical figure for WooCommerce-ready shared hosting (low end of the commonly cited $25-$350/mo range for WooCommerce store hosting). The plugin itself is free; this reflects the cheapest realistic hosting tier capable of running a store reliably, before extensions or a payment processor's own transaction fees.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "None; WooCommerce core injects no platform branding into the storefront at any tier",
+      "note": "As a self-hosted plugin, WooCommerce has no vendor watermark to remove; any branding present depends entirely on the chosen theme, not WooCommerce itself.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": true,
+      "note": "Not applicable to the free plugin itself, but true of the hosting layer virtually every store depends on: e.g., Bluehost Starter renews at $9.99/mo after a $3.99/mo intro rate. WooCommerce Marketplace extensions also auto-renew annually at full price after the first term.",
+      "source": "https://www.bluehost.com/hosting/wordpress",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 30,
+      "note": "WooCommerce Marketplace extensions (e.g., WooCommerce Subscriptions, Abandoned Cart) carry a stated 30-day money-back guarantee; this is a Marketplace/extension policy, not a policy for the free core plugin (which has no purchase to refund).",
+      "source": "https://woocommerce.com/products/woocommerce-subscriptions/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Real total cost is driven entirely by choices outside the free core plugin: WooCommerce-ready hosting ($25-$350/mo depending on traffic and performance tier), premium extensions from the official Marketplace ($29-$299/yr each, e.g., WooCommerce Subscriptions $279/yr, Product Bundles, Table Rate Shipping), a premium theme, and WooPayments/gateway processing fees (~2.5-2.9% + $0.30/transaction). A modest store commonly runs $50-$150/mo all-in once hosting and 2-3 extensions are added; high-traffic or multi-extension stores can run several hundred dollars per month.",
+      "note": "Same variability pattern as WordPress core, since WooCommerce is built on it; the extension marketplace adds a second layer of a la carte cost beyond WordPress's plugin ecosystem.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "Storefront pages/posts use the WordPress Block Editor (Gutenberg), and Cart/Checkout use native WooCommerce Blocks fully editable in Gutenberg. Product editing itself, however, remains the classic meta-box form UI: WooCommerce's block-based Product Editor beta (introduced 8.9, 2024) is being deprecated starting in version 10.9 (June 2026) and removed in 11.0, with Woo directing stores back to the classic product editor while it builds a new experience on WordPress DataViews/DataForms.",
+      "source": "https://developer.woocommerce.com/2026/06/09/woocommerce-10-9-beta/",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Cart/Checkout Blocks and page content blocks support drag-and-drop reordering in the WordPress block editor, same as any WordPress site; product-specific fields in the classic product editor are form-based, not drag-and-drop.",
+      "source": "https://woocommerce.com/checkout-blocks/",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Page/post content is click-to-edit via the WordPress block editor; Cart and Checkout blocks are editable in place via Gutenberg. Product data fields (price, SKU, inventory) are edited through the classic product editor's form panels, not inline on a live preview.",
+      "source": "https://woocommerce.com/checkout-blocks/",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Inherits WordPress's native post/page revision history and in-editor undo/redo for content pages; products are a custom post type and also get WordPress's native revisions system.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Inherits WordPress core's periodic autosave for posts, pages, and products (all are WordPress post types).",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": true,
+      "note": "The free official WooCommerce mobile app (iOS/Android, plus watchOS/Wear OS) lets merchants create and publish products, manage orders, take payments via Tap to Pay, and view real-time stats from a phone.",
+      "source": "https://woocommerce.com/mobile/",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Same constraint as WordPress generally: switching WordPress themes can break custom layouts and page-builder content. WooCommerce-specific data (products, orders, customers) is stored independently of the theme and survives a theme switch, but storefront design/layout customizations do not transfer automatically.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: WooCommerce adds ecommerce-specific complexity (payment gateway setup, tax configuration, shipping zones, extension compatibility, PCI considerations) on top of WordPress's own moderate learning curve. Getting a fully functional, secure store live requires more decisions and technical judgment than a hosted builder or even publishing-only WordPress, even though the plugin install itself is one click.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "WooCommerce Marketplace's official themes category page does not publish a running total theme count, and its content is JavaScript-rendered so it cannot be reliably scraped for an exact figure. Unlike WordPress.org's free theme directory (which lists an exact count), WooCommerce-compatible themes are spread across the official Marketplace, WordPress.org (any theme with WooCommerce support), and third-party marketplaces, with no single official aggregate number.",
+      "source": "https://woocommerce.com/product-category/themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Inherits WordPress's native Font Library (6.5+, block themes) for uploading custom font files directly in the Site Editor, same as any WordPress site running WooCommerce.",
+      "source": "https://make.wordpress.org/core/2024/03/14/new-feature-font-library/",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Inherits WordPress's full theme/CSS control; WooCommerce templates (product, cart, checkout, shop archive) are standard theme template files/blocks that can be styled and restructured like any other WordPress template.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Inherits WordPress's native \"Additional CSS\" panel and unrestricted theme/child-theme CSS editing; WooCommerce ships its own stylesheet that can be overridden the same way.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Inherits WordPress's unrestricted custom JavaScript support via theme files, plugins, or code injection for administrators; no WooCommerce-specific restriction.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No native visual animation/interaction builder in WooCommerce or WordPress core; achieved via theme features, plugins, or custom CSS/JS, same as WordPress generally.",
+      "source": "https://wordpress.org/plugins/tags/animation/",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Inherits WordPress's theme.json-powered Global Styles (colors, typography, spacing) on block themes; WooCommerce Blocks (Cart, Checkout, product blocks) respect and render within these global styles.",
+      "source": "https://developer.wordpress.org/themes/global-settings-and-styles/settings/typography/",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: full theme/template/CSS access plus the combined WordPress and WooCommerce plugin ecosystems make design flexibility effectively unconstrained for anyone with developer skill or an existing WooCommerce-compatible theme, mirroring WordPress's own rating.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "WooCommerce is not itself a hosting service; every store requires separately-provisioned hosting (shared, VPS, managed-WordPress, or self-managed server). WooCommerce.com maintains a partner directory of recommended third-party hosts rather than offering its own hosting product.",
+      "source": "https://woocommerce.com/hosting-solutions/",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Self-hosting is the entire premise of WooCommerce; it only runs as a plugin on a self-hosted WordPress.org installation.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "Not included with the plugin itself; depends entirely on the hosting provider chosen. Many WooCommerce-recommended managed hosts bundle a CDN as part of their plan.",
+      "source": "https://woocommerce.com/hosting-solutions/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Not a plugin feature; depends on the host. Most WooCommerce-recommended hosts include free Let's Encrypt SSL, making it typical in practice even though not guaranteed by WooCommerce itself.",
+      "source": "https://woocommerce.com/hosting-solutions/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable; no vendor SLA from WooCommerce itself; uptime is entirely dependent on the chosen hosting provider's SLA",
+      "note": "There is no WooCommerce uptime commitment since it is not a hosting service, mirroring WordPress core.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable to the plugin; entirely a function of the hosting plan chosen. Market-typical WooCommerce-ready hosting spans roughly $25-$350/mo, with bandwidth/storage/traffic caps set by the individual host, not WooCommerce.",
+      "note": "No platform-wide limit exists since WooCommerce runs on infrastructure the store owner chooses.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Not applicable/practical for a WooCommerce store: static-export tools exist for WordPress content pages, but WooCommerce's core functionality (cart, checkout, inventory, customer accounts, payment processing) is inherently dynamic/server-rendered and cannot be reduced to a static export.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 39.6,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API, split by device: desktop 38.9% good CWV (142,100/365,748 origins tested), mobile 40.1% (232,597/579,968). Combined pass rate 39.6% (374,697/945,716 origins). Report technology name: 'WooCommerce'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=WooCommerce&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "WordPress core has allowed uploading and serving WebP images natively since WP 5.8, but automatic modern-format conversion of existing JPEG/PNG uploads and aggressive compression are not built into core or WooCommerce; that still requires a plugin (Jetpack Boost, ShortPixel, etc.) or a host-level feature.",
+      "source": "https://make.wordpress.org/core/2021/06/07/wordpress-5-8-adds-webp-support/",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "WordPress core, which WooCommerce runs on, has generated automatic srcset/sizes responsive images for all images, including product images, since WP 4.4; this is native sizing only, no automatic LQIP/blur-up placeholder is provided by core.",
+      "source": "https://make.wordpress.org/core/2015/11/10/responsive-images-in-wordpress-4-4/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Inherits WordPress core's native lazy-loading (loading=\"lazy\" attribute), default since WordPress 5.5, applied to product images along with other content images.",
+      "source": "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Store owners have full server/application-level caching control, same as any self-hosted WordPress site; WooCommerce-specific care is needed to exclude dynamic pages (cart, checkout, my-account) from page caching, which is a documented configuration step rather than a platform limitation.",
+      "source": "https://developer.wordpress.org/advanced-administration/performance/optimization/",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Editable via SEO plugins (Yoast, Rank Math) on product, category, and content pages alike, same mechanism as WordPress generally since WooCommerce core has no dedicated meta title/description UI of its own.",
+      "source": "https://wordpress.org/plugins/wordpress-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Native permalink/slug editing for products (a WordPress custom post type) as well as pages and posts.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "Fully configurable via WooCommerce Settings > Advanced > Permalinks, including custom base slugs for the shop page, product category/tag archives, and individual products (options include plain, /product/, or a custom base, with optional category-in-URL structure). Inherits WordPress's general permalink flexibility rather than imposing Shopify-style fixed prefixes.",
+      "note": "Materially more flexible than closed ecommerce platforms like Shopify, which force permanent /products/ and /collections/ prefixes.",
+      "source": "https://wordpress.org/documentation/article/customize-permalinks/",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "No native redirect manager in WooCommerce or WordPress core; requires a plugin (e.g., Redirection) or server-level configuration, same as WordPress generally.",
+      "source": "https://wordpress.org/plugins/redirection/",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Inherits WordPress core's self-referencing canonical tag output on all singular content, including WooCommerce product pages; SEO plugins allow per-page overrides.",
+      "source": "https://developer.wordpress.org/reference/functions/rel_canonical/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Inherits WordPress core's virtual robots.txt, editable via the Settings > Reading toggle and the robots_txt filter hook, or overridden entirely with a physical robots.txt file.",
+      "source": "https://developer.wordpress.org/reference/hooks/robots_txt/",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "WooCommerce products are a standard WordPress custom post type, so they are automatically included in WordPress core's native XML sitemap (/wp-sitemap.xml, default since WordPress 5.5). A known core limitation: products marked \"hidden\" in WooCommerce's catalog visibility setting can still appear in the sitemap unless an SEO plugin (Yoast, Rank Math) is used for finer WooCommerce-aware control.",
+      "source": "https://github.com/woocommerce/woocommerce/issues/27954",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "automatic",
+      "note": "WooCommerce core automatically outputs Product schema.org JSON-LD (name, image, SKU, price/currency, availability, URL) on every single product page via the woocommerce_structured_data_product hook, no plugin required. Limited to single product pages, not category/archive pages; richer schema types are commonly layered on with an SEO plugin.",
+      "source": "https://github.com/woocommerce/woocommerce/wiki/Structured-data-for-products",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "plugin",
+      "note": "No native hreflang support in WooCommerce or WordPress core; requires a multilingual plugin. WPML's WooCommerce Multilingual & Multicurrency (WCML) is the dominant option (100,000+ active WooCommerce sites) and generates hreflang tags automatically once installed, translating products, variations, cart, checkout, and emails.",
+      "source": "https://wordpress.org/plugins/woocommerce-multilingual/",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Not in bare WooCommerce core, but universally available via SEO plugins (Yoast, Rank Math) that ship Open Graph/Twitter Card control for product and content pages alike, same mechanism as WordPress generally.",
+      "source": "https://wordpress.org/plugins/wordpress-seo/",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable per product/page via an SEO plugin (Yoast, Rank Math), which is near-universal on production WooCommerce sites; WordPress core only offers a site-wide \"discourage search engines\" toggle, not true per-page noindex, same limitation as WordPress generally.",
+      "source": "https://wordpress.org/documentation/article/settings-reading-screen/",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Native alt text field in the Media Library and block editor's image block, applicable to product images the same as any other media; the native CSV product importer notably does not support setting alt text in bulk, requiring manual entry or a plugin for that specific workflow.",
+      "source": "https://wordpress.org/about/accessibility/",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Full WordPress Posts functionality is available on every WooCommerce install since WooCommerce is a plugin added to WordPress, not a replacement for it; giving WooCommerce stores the same native blogging capability as any WordPress site.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Inherits WordPress's native register_post_type() API for custom post types/taxonomies; WooCommerce itself registers \"Product\" as a custom post type with custom taxonomies (category, tag, attributes) using this same native mechanism.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Products have native category, tag, and custom attribute taxonomies; blog posts retain WordPress's native categories/tags; both are fully hierarchical/native taxonomies, not a plugin add-on.",
+      "source": "https://woocommerce.com/document/managing-product-taxonomies/",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Inherits WordPress's native \"Publish\" date/time scheduling, applicable to products as well as posts and pages.",
+      "source": "https://wordpress.org/documentation/article/wordpress-block-editor/",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Products are a WordPress post type and inherit native revisions (restorable diff/compare history) the same as posts and pages.",
+      "source": "https://wordpress.org/documentation/article/what-is-post-type/",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Inherits WordPress's native role system (Administrator, Editor, Author, Contributor, Subscriber) plus WooCommerce-specific \"Shop Manager\" role, supporting multi-author/multi-staff workflows out of the box.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "Inherits WordPress core's native RSS/Atom feeds for posts, categories, and tags; no WooCommerce-specific product RSS feed is generated by default.",
+      "source": "https://make.wordpress.org/core/components/feeds-api/",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "WooCommerce ships its own REST API (built on top of the WordPress REST API) with full read-write access to products, orders, customers, coupons, and shipping zones; a separate unauthenticated Store API serves customer-facing cart/checkout functionality.",
+      "source": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Ecommerce is WooCommerce's entire purpose; scored as \"native\" within the scope of this listing (a WooCommerce-powered store), though structurally it is itself a plugin added onto WordPress rather than a built-in CMS feature.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "No product, variant, or order limits imposed by WooCommerce itself (unlimited products, orders, and API access included free on every install). Practical ceiling is determined by hosting server resources and database performance at very large catalog sizes.",
+      "note": "Unlike hosted ecommerce platforms with plan-based product/variant caps, there is no WooCommerce-imposed limit.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "0% platform fee from WooCommerce itself on any payment gateway; WooPayments (WooCommerce's own Stripe-based processor) charges standard card-processing rates of approximately 2.5-2.9% + $0.30/transaction, the same rate structure applies to any third-party gateway used instead",
+      "note": "No WooCommerce-imposed transaction cut regardless of which payment gateway is used, unlike platforms that charge extra for not using their in-house processor.",
+      "source": "https://woocommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "140+ region-specific gateways via official and third-party extensions, including WooPayments, Stripe, PayPal, Square, Klarna, Amazon Pay, Apple Pay, and Google Pay; merchants can use any gateway without a platform penalty.",
+      "note": "Among the widest gateway choices of any platform compared, consistent with WooCommerce's plugin-based architecture.",
+      "source": "https://woocommerce.com/features/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Native support for downloadable/virtual products in core WooCommerce, no extension required.",
+      "source": "https://woocommerce.com/document/managing-products/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Requires the paid official WooCommerce Subscriptions extension ($279/yr for 1 year, or $446.40/2yr with 20% multi-year discount), not included in free WooCommerce core; supports weekly/monthly/annual billing, 25+ gateways for automatic recurring charges, customer self-management, and failed-payment recovery.",
+      "source": "https://woocommerce.com/products/woocommerce-subscriptions/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "app",
+      "note": "Not native to WooCommerce core; requires a currency-switcher extension. Representative official Marketplace option (TIV Multi-Currency) runs $149/yr for 1 year ($238.40/2yr with discount); WooPayments and other plugins offer alternative multi-currency approaches.",
+      "source": "https://woocommerce.com/products/multi-currency/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Via the free, official Square for WooCommerce extension (Woo's named preferred POS partner as of May 2025), syncing inventory/catalog/orders between the online store and in-person Square POS hardware; available in US, Canada, Australia, Japan, Ireland, France, Spain, and the UK. Transaction fees are Square's standard per-country card-processing rates, not a separate WooCommerce fee.",
+      "source": "https://woocommerce.com/products/square/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Not tracked by WooCommerce core by default; requires a plugin. Representative official Marketplace option (Abandoned Cart) runs $49/yr for 1 year ($78.40/2yr with discount) and includes automated email reminders, discount coupons, and optional SMS via Twilio.",
+      "source": "https://woocommerce.com/products/abandoned-cart/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Core includes basic flat-rate/free/local-pickup shipping zones and manual tax rate tables, same baseline as noted for WordPress+WooCommerce generally. Beyond that, official free tools add real capability: WooCommerce Shipping (discounted USPS/UPS/DHL labels, printable at home) and WooCommerce Tax (automated sales tax calculation) are both free first-party features, while live carrier rate extensions and advanced tax/filing integrations (e.g., Avalara) are separate paid extensions.",
+      "note": "Baseline tools are native; live-rate shipping and advanced automated tax filing are extension-gated, though core automated tax calculation is free via WooCommerce Tax.",
+      "source": "https://woocommerce.com/features/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Native WordPress Exporter (WXR) covers posts/pages/comments/terms; WooCommerce adds its own native Product CSV Importer/Exporter (Products > All Products > Export) covering products, attributes, categories, and inventory data. Between the two, all store content and catalog data is natively exportable without a plugin.",
+      "source": "https://woocommerce.com/document/product-csv-importer-exporter/",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "WXR (WordPress eXtended RSS/XML) for posts/pages/comments; native CSV export (UTF-8) for products, including attributes, categories, and price/inventory fields, via Products > Export; orders and customers accessible via CSV export or the REST API (JSON). Product images are referenced by URL in the CSV, not bundled as binary files, and must be transferred separately.",
+      "note": "Two separate native export mechanisms (WXR for content, CSV for catalog) rather than one unified export, reflecting WooCommerce's layering on top of WordPress.",
+      "source": "https://woocommerce.com/document/product-csv-importer-exporter/",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Because the store owner has full source-code and database access on self-hosted infrastructure, the entire site including theme, WooCommerce configuration, and database can be migrated wholesale to any other host running PHP/MySQL, same as WordPress generally.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "No domain lock-in; inherits WordPress's standard domain portability since WooCommerce runs on self-hosted WordPress.",
+      "source": "https://developer.wordpress.org/advanced-administration/upgrade/migrating/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Definitionally portable; a WooCommerce store can run on any host supporting PHP and MySQL/MariaDB, the same as WordPress.org software generally, since WooCommerce is just a plugin on top of it.",
+      "source": "https://wordpress.org/download/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "The native WooCommerce REST API (built on the WordPress REST API) exposes full read/write access to products, orders, customers, coupons, and shipping zones, with authentication for write operations; WordPress's own REST API and WP-CLI provide additional full-fidelity access.",
+      "source": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: self-hosted, GPL-licensed, standard PHP/MySQL stack with full database/file access and native export tools for both content (WXR) and catalog data (CSV) makes lock-in risk low, mirroring WordPress. The main risk vector is accumulated paid-extension dependencies (e.g., a store built around WooCommerce Subscriptions) rather than the core platform itself, which is a notch higher than plain WordPress content sites but still low relative to closed SaaS ecommerce platforms.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "300+ extensions on the official WooCommerce Marketplace (per WooCommerce's own \"Features\" page), plus the full WordPress.org plugin directory (60,000+ free plugins) and third-party marketplaces (CodeCanyon, individual vendors) that are also WooCommerce-compatible.",
+      "note": "WooCommerce's own curated Marketplace is far smaller than WordPress's overall plugin count, but any general WordPress plugin can also extend a WooCommerce store, giving effectively the same ecosystem depth as WordPress itself.",
+      "source": "https://woocommerce.com/features/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Native WooCommerce REST API (v3, built on the WordPress REST API) plus a separate unauthenticated Store API for customer-facing cart/checkout integrations.",
+      "source": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native webhook system configurable via wp-admin or the REST API, covering order/product/customer/coupon topics; payloads are HMAC-SHA256 signed, with automatic disabling after 5 consecutive delivery failures.",
+      "source": "https://developer.woocommerce.com/docs/apis/rest-api/v2/webhooks/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Unrestricted custom code embedding via theme files, plugins, code blocks, or header/footer injection, same as WordPress generally; no WooCommerce-specific gating.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "PHP 7.4+ (8.0+ recommended), MySQL 5.5.5+/MariaDB 10.1+, requires WordPress 6.9+; storefront blocks (Cart, Checkout, product blocks) built in JavaScript/React on the Gutenberg block framework; extension development follows standard WordPress plugin architecture (hooks/filters) plus WooCommerce-specific APIs (CRUD classes, Data Stores).",
+      "note": "Requirements per the current WordPress.org plugin listing (version 10.9.4 as of July 2026).",
+      "source": "https://wordpress.org/plugins/woocommerce/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Full WP-CLI support inherited from WordPress, plus WooCommerce-specific WP-CLI commands (wc product, wc order, wc shop_coupon, etc.) documented in WooCommerce's own developer docs.",
+      "source": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "WooCommerce has dedicated Zapier support for order/customer/product events (triggers and actions), and Make.com connects via the REST API; same integration path noted for WordPress generally but with WooCommerce-specific triggers.",
+      "source": "https://wordpress.org/plugins/zapier/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Google Shopping/Merchant Center product feed integration, Meta/Facebook promotion tools, Mailchimp email marketing, and Google Analytics support are documented native or first-party-extension integrations. Jetpack (Automattic's companion plugin) adds stats, security, and CDN features. WooPayments, WooCommerce Shipping, and WooCommerce Tax are Automattic's own first-party payment/shipping/tax integrations bundled as free official extensions rather than third-party plugins.",
+      "note": "WooCommerce's extensibility model is plugin-based like WordPress, but it curates a stronger set of first-party commerce integrations (payments, shipping, tax) than bare WordPress core does.",
+      "source": "https://woocommerce.com/features/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No first-party AI store/site generation feature from WooCommerce or Automattic as of July 2026; WordPress 7.0's AI Client/Abilities API provides infrastructure other plugins can build on, but WooCommerce itself has not shipped a store-generation feature on it. AI store-building tools exist only as third-party plugins.",
+      "source": "https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": false,
+      "note": "No first-party WooCommerce AI writing assistant for product descriptions as of July 2026 (unlike Shopify Magic's native Writer tool). AI product-description generation is available only via third-party plugins on the WordPress.org/Marketplace ecosystem (e.g., AI Product Tools, AI Content Generator for WooCommerce), which connect to external AI providers and are not built or maintained by Automattic/WooCommerce.",
+      "source": "https://wordpress.org/plugins/ai-content-generator-for-woocommerce/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": false,
+      "note": "No first-party WooCommerce AI image generation/editing feature as of July 2026. Third-party plugins provide this (e.g., product image generation via connected OpenAI/Gemini accounts), but it is not a built-in WooCommerce capability.",
+      "source": "https://wordpress.org/plugins/ai-content-generator-for-woocommerce/",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "No first-party WooCommerce AI SEO assistance as of July 2026; SEO plugins (Yoast, Rank Math) that have added AI features serve this role for WooCommerce sites the same as for WordPress generally, and the official \"AI Product Recommendations\" Marketplace extension (a paid, OpenAI-key-based third-party-style listing) adds an AI shopping assistant and product recommendations rather than SEO assistance specifically.",
+      "source": "https://woocommerce.com/document/ai-product-recommendations/",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "WooCommerce itself ships no first-party AI copywriting, image generation, or site-generation tools, unlike vertically-integrated competitors such as Shopify Magic. AI capability comes entirely through the surrounding ecosystem: WordPress 7.0's new AI Client/Abilities API (infrastructure other plugins can build on) and a large field of third-party Marketplace/WordPress.org plugins (AI Product Tools, AI Content Generator for WooCommerce, StoreAgent) that connect to external providers (OpenAI, Gemini, Anthropic) for descriptions, images, and chat. The one Woo Marketplace listing branded around AI, \"AI Product Recommendations,\" is a paid extension requiring the merchant's own OpenAI API key for its shopping-assistant and recommendation features, structurally closer to a bring-your-own-AI plugin than a native platform capability.",
+      "note": "This is an architecturally significant gap versus Shopify/Wix, which bundle first-party AI directly into the core product.",
+      "source": "https://woocommerce.com/document/ai-product-recommendations/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Inherits WordPress's native capability-based role system and adds a WooCommerce-specific \"Shop Manager\" role (full store management access without full site-admin rights), plus dozens of individually assignable capabilities.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "Inherits WordPress core's native post-locking (prevents two users editing the same post/product simultaneously, shows a \"someone else is editing\" notice) rather than true real-time simultaneous co-editing.",
+      "source": "https://developer.wordpress.org/reference/functions/wp_check_post_lock/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "plugin",
+      "note": "Inherits WordPress core's basic \"Pending Review\" status; structured multi-step editorial/product approval workflows require a plugin (e.g., PublishPress, Edit Flow), same as WordPress generally.",
+      "source": "https://wordpress.org/documentation/article/roles-and-capabilities/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Inherits WordPress core's native content Preview; a true staging environment (full store clone for testing, including orders/inventory) is not a core WooCommerce feature and requires a hosting-provider tool (e.g., WP Engine, Kinsta one-click staging) or a plugin (WP Staging).",
+      "source": "https://wordpress.org/documentation/article/how-to-use-the-preview-function/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/annotation on drafts or products; inherits the same gap as WordPress core (Gutenberg Phase 3 collaboration work is on the roadmap but not shipped).",
+      "source": "https://wordpress.org/about/roadmap/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "No native audit/activity log of admin or store actions in WooCommerce or WordPress core; requires a plugin (e.g., WP Activity Log, Simple History) or host-level logging.",
+      "source": "https://wordpress.org/plugins/simple-history/",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "For the free core plugin: community support forums at wordpress.org/support (volunteer-staffed, no guaranteed response time). For paid Marketplace purchases (extensions/themes): official WooCommerce Helpdesk via live chat or email only (explicitly not via phone, Facebook, or X/Twitter), scoped to installation, configuration, and use of the purchased product, plus an AI documentation assistant embedded in help pages. Hosting providers offer their own separate support at their own SLA.",
+      "note": "Support model mirrors WordPress's split between free community support and paid-product support, but WooCommerce adds its own Marketplace Helpdesk tier for extension/theme purchasers.",
+      "source": "https://woocommerce.com/support-policy/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "WooCommerce's official support policy makes no 24/7 availability claim for its Helpdesk (chat/email only); free-plugin users rely on volunteer community forums with no guaranteed response time at all.",
+      "source": "https://woocommerce.com/support-policy/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: woocommerce.com/document and developer.woocommerce.com provide extensive, actively maintained official documentation (merchant guides, developer handbooks, REST API reference, extension docs) on top of WordPress's own extensive documentation, backed by an active developer blog with detailed per-release notes (e.g., documented, dated deprecation notices for the Product Editor beta).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "7+ million active installations of the WooCommerce plugin (WordPress.org plugin directory), 4 million+ stores built with WooCommerce and 31% of the top 1 million ecommerce sites per WooCommerce's own stated figures; benefits from WordPress's overall community scale (largest CMS community, ~43% of the web per commonly cited W3Techs figures) plus a dedicated Woo Community Slack and 4,809 WordPress.org plugin reviews (4.5/5 average) as of July 2026.",
+      "note": "Active-install and market-share figures are WooCommerce's/WordPress.org's own published numbers; the 43% WordPress web-share figure is a third-party (W3Techs) statistic, treat as approximate.",
+      "source": "https://wordpress.org/plugins/woocommerce/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "Not applicable to the WooCommerce plugin itself; free, self-hosted software carries no security certification since it is not a hosted service. Certifications apply to individual hosting vendors (e.g., WordPress VIP holds SOC 2 Type I and FedRAMP Moderate; WP Engine holds SOC 2 Type II and ISO/IEC 27001:2013) and to payment processors used (e.g., WooPayments/Stripe maintain PCI DSS compliance for the transactions they process).",
+      "note": "Same structural pattern as WordPress: the plugin's own security posture depends on the chosen host, the payment gateway, and the site owner's practices, not a WooCommerce-issued certification.",
+      "source": "https://wpvip.com/blog/soc2-type1-attestation/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "No automatic backups in WooCommerce or WordPress core; requires a plugin (e.g., UpdraftPlus, which explicitly supports WooCommerce order/customer/product data and offers selective database table restoration) or a host-provided backup feature. WooCommerce's transactional data (orders, inventory) changing minute-to-minute makes backup frequency a more acute concern than for a static content site, per third-party guidance, but this remains a plugin/host responsibility, not a native WooCommerce feature.",
+      "source": "https://developer.wordpress.org/advanced-administration/security/backup/",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Inherits WordPress core's accessibility prompts (alt-text nudges, color-contrast warnings) and \"Accessibility Ready\" theme tagging; WooCommerce Blocks (Cart, Checkout) are developed against WordPress's accessibility coding standards, but WooCommerce publishes no dedicated WCAG-certification program or built-in accessibility audit tool of its own. Full compliance auditing/remediation requires third-party plugins or manual development work, same as WordPress generally.",
+      "note": "No WooCommerce-specific accessibility tooling beyond what WordPress core and standard theme conventions already provide.",
+      "source": "https://wordpress.org/about/accessibility/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "WordPress core ships translated in 70+ languages (admin UI) and WooCommerce itself is localized into 71 locales per its own plugin listing, but multi-language store content (products, cart, checkout translated per-language) is not native; requires a plugin, dominantly WPML's WooCommerce Multilingual & Multicurrency (WCML) add-on, used by 100,000+ WooCommerce sites.",
+      "source": "https://wordpress.org/plugins/woocommerce-multilingual/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Not native to WooCommerce core, but standard once WCML (WPML's WooCommerce add-on) is installed; provides a structured translation-management workflow for products, variations, cart, checkout, emails, and reviews, including AI-assisted translation.",
+      "source": "https://wpml.org/documentation/related-projects/woocommerce-multilingual/",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Not native to WooCommerce core; WCML automatically generates hreflang tags and per-locale URL structures once installed, and integrates with major SEO plugins, mirroring the WordPress-wide pattern (WPML/Polylang).",
+      "source": "https://wpml.org/documentation/related-projects/woocommerce-multilingual/",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Inherits WordPress core's native RTL (right-to-left) language support built into core and the block editor; theme-level RTL stylesheet support (rtl.css) is a documented core convention that WooCommerce-compatible themes follow.",
+      "source": "https://codex.wordpress.org/Right-to-Left_Language_Support",
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "WooCommerce Analytics covers reports on orders, revenue, products, customers, coupons, downloads, taxes, stock, and order attribution; it contains no visitor traffic metrics such as sessions, page views, or traffic sources, so there is no native site-traffic analytics dashboard.",
+      "source": "https://woocommerce.com/document/woocommerce-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "There is no built-in traffic analytics to speak of a privacy-first design for; visitor analytics requires a third-party integration such as Google Analytics via a plugin, outside WooCommerce/WordPress core's control.",
+      "source": "https://woocommerce.com/document/woocommerce-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "Neither WooCommerce.com nor Automattic offers an official session-replay product; session-replay tools used with WooCommerce stores are third-party, non-official integrations.",
+      "source": "https://woocommerce.com/document/woocommerce-analytics/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No official WooCommerce or Automattic heatmap feature or extension exists; heatmap tools used with WooCommerce stores are third-party plugins or services.",
+      "source": "https://woocommerce.com/document/woocommerce-analytics/",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Self-hosted WordPress and WooCommerce render pages server-side (PHP) by default, which is favorable for crawlers and AI bots, but structured data such as Product/Offer schema, llms.txt, and other AEO-specific signals are not automatic and require an SEO plugin like Yoast or RankMath or manual implementation.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "As of mid-2026, WordPress core and WooCommerce have no built-in llms.txt generation; the capability exists only via third-party plugins such as Yoast SEO's llms.txt toggle or dedicated llms.txt plugins, none of which are official WooCommerce or Automattic products.",
+      "source": "https://wordpress.org/plugins/tags/llms-txt/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "WordPress core provides a virtual, editable robots.txt and a Settings, Reading, Discourage search engines from indexing this site toggle, but that toggle blocks all bots uniformly via a noindex meta tag; there is no dedicated per-bot UI control in WordPress or WooCommerce core, only manual robots.txt editing.",
+      "source": "https://wordpress.org/documentation/article/settings-reading-screen/",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "WooCommerce shipped an official Model Context Protocol integration, first as beta in WooCommerce 10.3 (October 2025) exposing canonical abilities for products and orders, documented as developer-preview status as of WooCommerce 10.9 (June 2026).",
+      "source": "https://developer.woocommerce.com/docs/features/mcp/",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "app",
+      "note": "Neither WordPress core nor WooCommerce core includes a native lead or contact form builder; Automattic's official Jetpack plugin, a separate companion plugin rather than WooCommerce or core itself, provides a Form block with contact and lead-capture patterns.",
+      "source": "https://jetpack.com/support/jetpack-blocks/contact-form/",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "WooCommerce Memberships is an official but separate paid extension, not built into WooCommerce core; it must be purchased and installed to restrict content or products and manage member-only access.",
+      "source": "https://woocommerce.com/products/woocommerce-memberships/",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "WooCommerce runs on self-hosted WordPress; the site owner is solely responsible for patching WordPress core, the WooCommerce plugin itself, the active theme, and every installed extension, with no managed update layer provided by WooCommerce.com for the storefront itself.",
+      "source": "https://woocommerce.com/document/installing-uninstalling-woocommerce/",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "WordPress core's native Multisite network feature lets one WordPress installation run multiple sites, and WooCommerce can be network-activated across that network so each site runs its own independent WooCommerce store, though product data and user accounts are not shared automatically across sites.",
+      "source": "https://woocommerce.com/document/installing-uninstalling-woocommerce/",
+      "verified": "2026-07-09"
+    }
+  }
+}

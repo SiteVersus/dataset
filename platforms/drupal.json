@@ -1,0 +1,757 @@
+{
+  "slug": "drupal",
+  "name": "Drupal",
+  "updated": "2026-07-09",
+  "data": {
+    "overview.vendor": {
+      "value": "Drupal Association / open-source community",
+      "note": "Stewarded by the nonprofit Drupal Association; core and contrib code written by a volunteer/vendor community, not a single company.",
+      "source": "https://www.drupal.org/about",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2001,
+      "note": "Drupal 1.0.0 released January 15, 2001.",
+      "source": "https://en.wikipedia.org/wiki/Drupal",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "self-hosted-cms",
+      "note": "Core Drupal is self-hosted; Drupal CMS (2025 distribution) is the same self-hosted software with a guided installer and curated defaults, not a hosted SaaS product.",
+      "source": "https://new.drupal.org/drupal-cms",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "Drupal core and all Drupal.org-hosted contributed modules/themes are open source.",
+      "source": "https://www.drupal.org/about/licensing",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "GPL-2.0-or-later",
+      "note": "GNU General Public License, version 2 or later; all Drupal.org-hosted code must be GPLv2+ compatible.",
+      "source": "https://www.drupal.org/about/licensing",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "complex/structured content sites",
+        "government and higher-ed sites",
+        "large multi-site or multilingual deployments",
+        "sites needing granular access control",
+        "developer-led custom builds"
+      ],
+      "note": "Positioning reflects Drupal's traditional strength (structured content, access control, scale) plus Drupal CMS's 2025 push into marketer-friendly site building.",
+      "source": "https://new.drupal.org/drupal-cms",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://new.drupal.org/pricing",
+      "note": "Drupal software itself is free; this page (and its 404 at time of check) reflects that there is no vendor pricing page for the software; costs come from hosting/support vendors.",
+      "source": "https://new.drupal.org/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "The software is free open-source; \"free plan\" isn't a vendor tier since there is no vendor selling Drupal itself.",
+      "source": "https://www.drupal.org/about/licensing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "No feature limits in the software; cost is hosting/maintenance, not a capped free tier.",
+      "note": "Unlike SaaS builders, Drupal has no artificial free-tier caps; you pay for hosting, a domain, and (usually) developer time.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "Not applicable; download and run at no cost indefinitely (self-hosted); some managed-hosting partners (e.g., Pantheon, Acquia) offer time-limited trials of their hosting.",
+      "note": "Trial concept applies to hosting vendors, not to Drupal itself.",
+      "source": "https://new.drupal.org/drupal-cms",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 10,
+      "note": "Market-typical figure, not a vendor price: budget shared/VPS hosting capable of running Drupal (e.g., Hostinger, DreamHost Drupal-compatible plans) starts around $10/mo. Software itself is free.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 41,
+      "note": "Market-typical figure: Pantheon's entry-level managed Drupal hosting plan (Basic) starts at $41/mo, a common reference point for small-business managed Drupal hosting.",
+      "source": "https://pantheon.io/plans/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Drupal Commerce is free and has no vendor pricing tiers; a realistic ecommerce-capable hosting cost would need a dedicated hosting quote (e.g., Acquia/Pantheon commerce-tier hosting) not available from official docs alone. Left null rather than guessed.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Not applicable; Drupal never adds vendor branding to sites.",
+      "note": "Self-hosted open-source software has no \"powered by\" branding requirement at any tier.",
+      "source": "https://www.drupal.org/about/licensing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No vendor subscription for the software itself, so there is no introductory-vs-renewal price gap; hosting-vendor pricing varies by provider and is out of scope for the core platform.",
+      "source": "https://www.drupal.org/about/licensing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "Not applicable; no purchase of the software occurs, so there is no money-back window. Hosting vendors set their own refund policies.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Real cost drivers: managed hosting ($10-40/mo budget, $40-160+/mo for managed platforms like Pantheon/Acquia, more at enterprise scale), a developer/agency for build and upkeep (Drupal is code-first and generally needs technical skill), and optional paid contrib-module support or Acquia/Pantheon platform fees. Core software, modules, and themes on Drupal.org are free.",
+      "note": "Drupal's total cost of ownership is driven far more by hosting and developer time than by any licensing fee.",
+      "source": "https://pantheon.io/plans/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "block-based",
+      "note": "Drupal CMS 2.0 (2026) ships Drupal Canvas as the default visual editor; a drag-and-drop, component-based page builder replacing the older Layout Builder as the primary experience. Classic Drupal (non-CMS core install) still centers on CKEditor 5 field editing plus optional Layout Builder.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Drupal Canvas (Drupal CMS 2.0) and core Layout Builder both provide drag-and-drop placement of components/blocks.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Drupal Canvas supports building/editing directly on the live page preview rather than switching to separate admin forms.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Content revisioning (view/revert/delete revisions) is a core Drupal capability, exposed as configurable permissions.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-moderation/overview",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": null,
+      "note": "Could not verify a specific autosave claim for Drupal Canvas or core content forms from official docs; core historically relies on manual save plus revisions rather than confirmed continuous autosave.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native mobile app for content editing; Drupal CMS ships a desktop launcher app for installation/setup, not a mobile content-editing app. Admin UI is responsive in-browser.",
+      "source": "https://new.drupal.org/drupal-cms",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Switching themes/templates in Drupal is not guaranteed content-safe by default; content is structured independently of theme, but page-builder layouts (Layout Builder overrides, Canvas component placement) are generally theme- and component-library-specific and can require rework on a template switch.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: classic Drupal core has a well-known steep learning curve (concepts like entities, fields, permissions, contrib module management); Drupal CMS 2.0's Canvas builder and AI chatbot meaningfully lower this for basic site building, but the platform as a whole; especially anything beyond a template site; still requires more technical fluency than hosted builders like Wix or Squarespace.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 2,
+      "note": "Drupal CMS 2.0 ships with 2 official site templates at launch (Byte; a SaaS/marketing template; and Starter, a minimal Canvas-ready base). Separately, Drupal.org lists thousands of community contributed themes (see extensibility/theme ecosystem), which is a different thing from CMS-native \"site templates.\"",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Custom fonts can be added via theme CSS/webfonts; no platform restriction on font uploads since you control the theme's code.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "breakpoint-editing",
+      "note": "Core ships a Breakpoint module and Responsive Image module; themes define breakpoints in YAML and site builders map image styles to them; configurable but not a full freeform visual control panel.",
+      "source": "https://www.drupal.org/docs/8/core/modules/responsive-image",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS via themes; no plan gating since there are no plans.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript via themes/modules; no plan gating.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": null,
+      "note": "Could not verify a native, no-code animation/interaction authoring tool in core or Drupal CMS from official docs; animation is typically implemented via custom theme CSS/JS rather than a built-in visual tool.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Drupal Canvas's Mercury component library and theme-level design tokens (via the active theme's CSS/config) provide global style control; classic Drupal achieves this through theme settings and base theme variables.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: as self-hosted, code-accessible software, Drupal places no ceiling on design; any HTML/CSS/JS is possible via custom theming; though achieving that flexibility requires developer skill rather than being available to a no-code end user.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": false,
+      "note": "Drupal ships no hosting of its own; you must bring your own server or a hosting partner (Pantheon, Acquia, Platform.sh, shared hosts, etc.).",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Self-hosted Drupal requires the site owner to apply core and contrib module updates themselves via Composer/Drush or manual file replacement; core has no managed auto-update path.",
+      "source": "https://www.drupal.org/docs/updating-drupal",
+      "verified": "2026-07-09"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Drupal is inherently self-hosted software; this is the default mode, not an option layered on top.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "No CDN ships with core Drupal; CDN is provided by hosting choice (e.g., Pantheon and Acquia bundle a CDN, generic shared hosts typically do not).",
+      "source": "https://pantheon.io/plans/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": false,
+      "note": "Not provided by Drupal itself; official docs cover enabling HTTPS at the web-server layer, and certificate provisioning depends entirely on the chosen host (most modern hosts include free SSL via Let's Encrypt, but this is a hosting-layer feature, not a Drupal one).",
+      "source": "https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/enabling-http-secure-https",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Not applicable to the software; SLA is set by whichever host you choose (e.g., Pantheon's Performance plans include a 99.9% uptime SLA).",
+      "note": "No platform-wide SLA exists since Drupal is not a hosted service.",
+      "source": "https://pantheon.io/plans/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Not applicable to the software; entirely dependent on chosen hosting plan/server resources.",
+      "note": "Drupal core has no built-in bandwidth or storage cap.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Drupal is a dynamic PHP application backed by a database; it is not natively a static-site generator. Static caching layers and headless/decoupled front ends exist but full static export of a traditional Drupal site is not a core capability.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements/web-server-requirements",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 65.0,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 65.0% of 189,014 origins with good CWV (desktop 65.1%, mobile 64.8%). Report technology name: 'Drupal'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Drupal&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "manual",
+      "note": "Image Styles and Responsive Image are native core features, but producing optimized/responsive output requires site-builder configuration (defining image styles, adding a WebP conversion effect); core auto-adds WebP conversion only to its own shipped image styles, not to styles a builder creates, so this is not automatic by default.",
+      "source": "https://www.drupal.org/project/drupal/issues/3406267",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "manual",
+      "note": "Core ships the Breakpoint and Responsive Image modules, but they require site-builder configuration: defining breakpoints in theme YAML, creating image styles per breakpoint, then building a responsive image mapping before srcset/sizes output is produced; not zero-config. No native LQIP/blur-up placeholder support.",
+      "source": "https://www.drupal.org/docs/8/core/modules/responsive-image",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Drupal core adds native browser lazy-loading (loading=\"lazy\") to image and iframe fields by default since Drupal 9.3+.",
+      "source": "https://www.drupal.org/docs/8/core/modules/responsive-image",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "Core provides configurable page cache, dynamic page cache, and cache-tag-based invalidation; site owners/developers have granular cache control.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "basic",
+      "note": "The optional core Statistics module (not enabled by default) logs simple content page-view/hit counts only; there is no visitor/session/referrer analytics dashboard in core.",
+      "source": "https://www.drupal.org/docs/8/core/modules/statistics",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "The core Statistics module is basic hit-counting, not a privacy-focused analytics product; no cookieless/consent-free design claim exists for it.",
+      "source": "https://www.drupal.org/docs/8/core/modules/statistics",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No core session-replay capability; only third-party tracking-integration contrib modules exist (e.g., a Hotjar module that embeds the external Hotjar script), which is a script embed rather than a Drupal-native or marketplace-app feature.",
+      "source": "https://www.drupal.org/project/hotjar",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No core heatmap feature; contrib modules provide this, either by embedding a third-party tool (Hotjar module) or a dedicated click/scroll heatmap module, installed the same way as any other contrib add-on.",
+      "source": "https://www.drupal.org/project/heatmap",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Native via core Metatag-adjacent fields is contrib (Metatag module), but page titles are core; full title/meta description control is standard practice via the widely-used Metatag contrib module.",
+      "source": "https://www.drupal.org/project/metatag",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "URL aliases are editable per-page in core; the Pathauto contrib module automates pattern-based slug generation.",
+      "source": "https://www.drupal.org/project/pathauto",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by core; URL alias patterns are fully configurable (via core path aliasing or the Pathauto module); default unaliased URLs follow a /node/{id} pattern until aliased.",
+      "note": "Flexibility is high but requires configuration; nothing is forced.",
+      "source": "https://www.drupal.org/project/pathauto",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plugin",
+      "note": "Handled by the widely-used contrib Redirect module (301/302, canonical URL enforcement); not shipped in core.",
+      "source": "https://www.drupal.org/project/redirect",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Core outputs canonical link tags by default; the Redirect module adds enforcement of canonical URLs.",
+      "source": "https://www.drupal.org/project/redirect",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt ships as an editable file at the site root in a standard Drupal install.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "plugin",
+      "note": "Not in core; the Simple XML Sitemap contrib module (multilingual, hreflang-aware) is the standard solution.",
+      "source": "https://www.drupal.org/project/simple_sitemap",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "Core ships a basic RDF/RDFa mapping module (limited, no GUI); the standard approach is the contrib Schema.org Metatag module, which outputs JSON-LD but requires manual field-to-schema mapping, not automatic generation.",
+      "source": "https://www.drupal.org/project/schema_metatag",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "Core's Content Translation module outputs hreflang tags on translated entity pages; the contrib Hreflang module extends this to all page types. Treated as native since the base capability ships in core for content entities.",
+      "source": "https://www.drupal.org/project/hreflang",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Standard via the Metatag contrib module (near-universal on Drupal SEO installs), which covers Open Graph and Twitter Card tags.",
+      "source": "https://www.drupal.org/project/metatag",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable per-page via the Metatag module's robots meta tag field.",
+      "source": "https://www.drupal.org/project/metatag",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is a standard, required-by-default field on core Image fields; Drupal CMS 2.0 additionally adds an AI-assisted \"Generate with AI\" alt-text suggestion feature.",
+      "source": "https://new.drupal.org/drupal-cms/features/ai-support",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "A Basic Page/Article content type ships in core (Standard install profile) suitable for blogging; Drupal CMS's Byte template includes a preconfigured blog out of the box.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Custom content types with custom fields are a foundational, native core capability (Field API + content type UI); one of Drupal's signature strengths.",
+      "source": "https://www.drupal.org/docs/user_guide/en/planning-content-types.html",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Taxonomy vocabularies/terms with hierarchical parent-child support are native to core.",
+      "source": "https://www.drupal.org/docs/8/core/modules/taxonomy",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Core Content Moderation/Workflows modules support scheduled publish states; core also includes a Scheduler-type publish-on-date capability via contrib (Scheduler module) commonly paired with core moderation.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-moderation/overview",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native core capability across content entities, with granular per-role permissions for view/revert/delete.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-moderation/overview",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Core's user/role system supports unlimited authors with granular per-content-type permissions.",
+      "source": "https://www.drupal.org/docs/user_guide/en/understanding-gpl.html",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "RSS feed generation is native via core's Views module (default RSS feed displays ship with the Standard install profile).",
+      "source": "https://www.drupal.org/docs/7/modules/advanced-views-rss-feed/setting-up-core-elements",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Core JSON:API module (enabled by default, zero-config) exposes full read-write CRUD on entities; core REST module offers a more configurable but more complex alternative.",
+      "source": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "app",
+      "note": "Core's Contact module is a lightweight sitewide/personal contact form only, with no multi-page flow, conditional logic, or drag-drop builder. A real native-feeling form-builder experience requires the contrib Webform module (drag-drop, conditional logic, multi-page, submission storage/export), so the real capability sits in the contrib ecosystem, not core.",
+      "source": "https://www.drupal.org/docs/8/modules/webform/webform-frequently-asked-questions/differences-between-the-webform-module-and",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "No core membership or paywall system; achieved via contrib modules (Group module for access-controlled membership collections, or Drupal Commerce for paid recurring memberships) installed directly into the self-hosted codebase.",
+      "source": "https://www.drupal.org/project/group",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Ecommerce is not in Drupal core; Drupal Commerce is a separate, free, open-source module suite that is the de facto standard.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "None imposed by the software; Drupal Commerce has no product-count caps; limits would come only from hosting/database capacity.",
+      "note": "Unlike SaaS ecommerce platforms, there is no plan-tiered product ceiling.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None; Drupal Commerce charges no transaction fees; fees are set solely by the connected payment gateway (Stripe, PayPal, etc.).",
+      "note": "No platform cut, unlike hosted ecommerce SaaS.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Integrates with major gateways via contrib modules, including Stripe, PayPal, and Authorize.net, through the Commerce Payment module ecosystem.",
+      "note": "Gateway support depends on installing the matching contrib payment module.",
+      "source": "https://docs.drupalcommerce.org/v2/developer-guide/payments/gateways/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Drupal Commerce supports digital/downloadable products via standard product-type configuration and contrib add-ons.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "Recurring billing/subscriptions require the separate Commerce Recurring Framework contrib module, not core Commerce functionality.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Multi-currency is a native Drupal Commerce capability (Store > Configuration > Currency), with a Commerce Multicurrency contrib module available for more advanced conversion scenarios.",
+      "source": "https://drupalcommerce.org/user-guide/shopping-cart-and-multicurrency",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": true,
+      "note": "Commerce Point of Sale (POS) is an official contrib module maintained for Drupal Commerce 2, supporting in-person cash/card transactions, registers, and receipts.",
+      "source": "https://www.drupal.org/project/commerce_pos",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Not native to Commerce core; achieved via contrib modules (e.g., Commerce Abandoned Carts).",
+      "source": "https://www.drupal.org/project/issues/commerce_abandoned_carts",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Commerce Shipping and Commerce Tax are official contrib modules providing rate calculation, shipping method configuration, and tax computation; third-party integrations (e.g., Avalara) are also available via contrib.",
+      "note": "Modular, not bundled into a single core checkout like some SaaS platforms.",
+      "source": "https://drupalcommerce.org/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Full database/content export is possible at any time (direct DB access, core Migrate API, or JSON:API entity export) since you control the hosting environment.",
+      "source": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Full SQL database dump, JSON (via core JSON:API), XML/CSV (via contrib Migrate/Backup and Migrate modules), and direct file-system access to all media/assets.",
+      "note": "Because you control the server, export is not mediated or limited by a vendor.",
+      "source": "https://www.drupal.org/project/backup_migrate",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "Themes are plain code (Twig templates, CSS, JS) fully owned by the site operator and portable to any Drupal instance or, with rework, another platform.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Domains are managed independently of the platform (standard DNS/registrar), as with any self-hosted software; official docs confirm Drupal runs on any compatible web server the owner controls, so the domain points wherever the owner chooses.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements/web-server-requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Core design principle; Drupal runs on any PHP/MySQL-or-equivalent-compatible server; moving hosts requires only a standard code+database migration.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Core JSON:API module exposes full, zero-configuration read-write access to all entity types by default.",
+      "source": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "note": "Editorial judgment: as free, GPL-licensed, self-hosted software with full database and code ownership, Drupal has structurally low platform lock-in; the tradeoff is that avoiding practical lock-in (to a specific developer's customizations or contrib module choices) still requires technical expertise to actually execute a migration.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "55,937 modules and roughly 3,300 themes listed on Drupal.org (July 2026 project-page counts).",
+      "note": "This total includes all historical/unmaintained/abandoned projects as well as actively maintained ones; not a curated \"active and current\" count; a smaller subset is in wide current use.",
+      "source": "https://www.drupal.org/project/project_module",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "Core ships JSON:API (zero-config, entity-based) and a configurable REST module.",
+      "source": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Not built into core JSON:API/REST, but standard via well-established contrib modules (e.g., REST Hooks for outbound webhooks to Zapier-like services, Webhook Receiver for inbound).",
+      "source": "https://www.drupal.org/project/rest_hooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Full custom code (PHP modules, JS, CSS, Twig templates) with no plan restriction, since Drupal is self-hosted software you control.",
+      "source": "https://www.drupal.org/docs/develop/theming-drupal",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "PHP (Symfony components) with Twig templating; Composer-based dependency management; MySQL/MariaDB/PostgreSQL/SQLite database support.",
+      "note": "Drupal core has used Symfony components since Drupal 8.",
+      "source": "https://www.drupal.org/docs/getting-started/system-requirements",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Drush is the de facto standard CLI/scripting tool for Drupal (install, config, cron, migrations); maintained as a companion project, installed via Composer, not part of core itself but universally used.",
+      "source": "https://www.drupal.org/docs/develop/development-tools/drush",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Achieved via JSON:API/REST endpoints plus contrib modules (e.g., a community Zapier integration built on JSON:API) or Zapier's generic Webhooks connector; not a single official first-party Zapier app on drupal.org, but a well-documented pattern.",
+      "source": "https://zapier.com/apps/drupal/integrations",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "No bundled first-party SaaS integrations ship in core; integrations (CRM, email marketing, analytics, payment gateways, AI providers) are added via contrib modules or the AI module's provider connectors (OpenAI, Anthropic, amazee.ai).",
+      "note": "Reflects Drupal's build-your-own-stack philosophy versus platforms with native bundled integrations.",
+      "source": "https://www.drupal.org/project/drupal_cms_ai",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "Drupal CMS 2.0's AI features generate individual pages from a prompt (using existing Canvas components) and assist with content-type/site-structure setup via chatbot; this is page/content-model generation, not full autonomous \"generate an entire site\" scaffolding. Marked false to avoid overstating vs. tools built specifically for full-site AI generation.",
+      "source": "https://www.drupal.org/blog/drupal-cms-20-is-here-visual-building-ai-and-site-templates-transform-drupal",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "The Drupal Agent Chatbot in Drupal CMS assists with site-building/content-structure tasks conversationally; combined with the AI module's broader text-generation tool integrations, this covers AI writing assistance, though it is opt-in and requires a connected OpenAI or Anthropic API key.",
+      "source": "https://new.drupal.org/drupal-cms/features/ai-support",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "AI-assisted alt-text generation for images ships as a Drupal CMS AI feature (\"Generate with AI\" button); this is accessibility-focused alt text, not AI image creation/editing.",
+      "source": "https://new.drupal.org/drupal-cms/features/ai-support",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": false,
+      "note": "Could not verify a dedicated AI SEO-assistance feature (e.g., AI-generated meta descriptions or keyword suggestions) in official Drupal CMS AI documentation; current confirmed AI features are page generation, chatbot site-building help, and alt-text generation.",
+      "source": "https://new.drupal.org/drupal-cms/features/ai-support",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: self-hosted Drupal renders full server-side HTML via Twig with complete control over head, meta, and robots directives, plus structured data via the Schema Metatag contrib module; no JS-rendering barrier for crawlers, a strong technical foundation for AI answer-engine parsing even though structured data still requires manual field-to-schema mapping.",
+      "source": "https://www.drupal.org/project/schema_metatag",
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "No core or Drupal-Association-endorsed feature generates llms.txt. Community contrib modules exist (llms_txt, llms_txt_generator) but none are official core or Association projects.",
+      "source": "https://www.drupal.org/project/llms_txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "Core ships a static robots.txt file at the site root with no database-driven admin UI and no per-bot granular toggles; editing requires direct file access or the contrib RobotsTxt module for a web UI.",
+      "source": "https://www.drupal.org/project/robotstxt",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "MCP Server and MCP contrib modules on drupal.org, built on the official PHP MCP SDK by core-adjacent contributors sponsored by Lullabot, Omedia, and Acquia, provide an MCP endpoint for AI-agent site interaction. Not a Drupal Association core project and still in alpha with no stable release, so this is community rather than officially blessed core functionality.",
+      "source": "https://www.drupal.org/project/mcp_server",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "Drupal CMS ships an opt-in AI module suite (AI Core, AI Agents, AI Dashboard) requiring a customer-supplied API key from OpenAI or Anthropic (or amazee.ai's private AI provider). Features: page generation from prompts using existing Canvas components, a site-building chatbot, and AI-assisted image alt text. The separate AI Agents contrib framework lets developers build custom text-to-action agents (e.g., a Field Type Agent, Content Type Agent) that can create/edit Drupal configuration from natural-language instructions. None of this is enabled by default without the site owner supplying and paying for their own AI provider API key.",
+      "note": "AI is opt-in and bring-your-own-API-key, not a bundled/metered vendor AI feature.",
+      "source": "https://www.drupal.org/project/drupal_cms_ai",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Drupal's role/permission system is a signature strength; granular per-content-type, per-transition, and per-entity permissions are natively configurable.",
+      "source": "https://www.drupal.org/docs/user_guide/en/user-concept.html",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Core native multi-site support (via sites/sites.php plus a per-site sites/{dir}) lets one codebase serve unlimited independent sites, each with its own database, configuration, and files; no core-imposed cap on the number of sites.",
+      "source": "https://www.drupal.org/docs/getting-started/multisite-drupal",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "No real-time concurrent (Google-Docs-style) multi-user editing in core or Drupal CMS; the contrib Content Lock module exists specifically to block simultaneous edits, and its docs confirm core provides no concurrent-edit protection by default.",
+      "source": "https://www.drupal.org/project/content_lock",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Core Content Moderation + Workflows modules provide configurable multi-state editorial approval workflows (e.g., draft → review → published) with per-transition permissions.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-moderation/overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "Core Workspaces module supports full-site content staging beyond simple draft/published states, letting editors build up changes in a workspace and preview/publish them together.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-moderation/overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "Core ships a public-facing Comment module (for site visitors commenting on published content), not in-editor internal collaboration comments/annotations for editorial staff; no native in-editor commenting feature exists for internal review.",
+      "source": "https://www.drupal.org/docs/8/core/modules/comment",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": false,
+      "note": "Not in core; audit logging (tracking entity views/inserts/updates/deletes) requires the contrib Audit Log module or hosting-vendor-level logging (e.g., Acquia).",
+      "source": "https://www.drupal.org/project/audit_log",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Community forums on Drupal.org, Drupal Slack (800+ channels), Drupal Answers on Stack Exchange, DrupalChat, extensive official documentation, and paid support from hosting/agency partners (Acquia, Pantheon, etc.); no official vendor support line since there is no single vendor.",
+      "note": "Support is community- and partner-driven rather than centralized.",
+      "source": "https://www.drupal.org/community/contributor-guide/reference-information/talk/tools/support-channels",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "No official 24/7 support exists for the open-source project itself; 24/7 support is only available by contracting a paid hosting/support partner (e.g., Acquia Enterprise).",
+      "source": "https://www.drupal.org/community",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial judgment: Drupal.org's official documentation and User Guide are extensive and well-maintained, covering both core and major contrib modules, but the volume and technical depth can be hard for non-developers to navigate compared to consumer-focused SaaS help centers; not rated \"excellent\" for approachability.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "Roughly 1.3M+ registered Drupal.org accounts (includes inactive/spam), with an actively engaged core of well over 100,000 contributors; 50,000+ contributed modules and 3,000+ themes have been published by the community.",
+      "note": "Figures come from Drupal.org community statistics discussions rather than a single authoritative current dashboard; treat as an order-of-magnitude figure.",
+      "source": "https://www.drupal.org/community",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "Not applicable to Drupal core itself (no company to certify); leading hosting partners hold their own certifications, e.g., Acquia Cloud Platform is SOC 1 Type 2, SOC 2 Type 2, and ISO 27001:2022 certified.",
+      "note": "Certification lives at the hosting-vendor layer, not the software layer.",
+      "source": "https://docs.acquia.com/acquia-cloud-platform/compliance-standards-and-regulations",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "plugin",
+      "note": "Not automatic in core; handled via the contrib Backup and Migrate module (manual or scheduled database/file backups) or at the hosting-platform level (e.g., Acquia/Pantheon automated backups).",
+      "source": "https://www.drupal.org/project/backup_migrate",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "Core commits to WCAG 2.2 AA conformance and ATAG 2.0 (Authoring Tool Accessibility Guidelines, Parts A & B) for the admin/editing interface; ships the accessibility-audited Olivero front-end theme and CKEditor 5; the Accessibility Team tests against Deque's axe-core aiming for \"axe clean\" status.",
+      "note": "Accessibility is a formal, documented core commitment, not just a contrib add-on.",
+      "source": "https://www.drupal.org/about/features/accessibility",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Multilingual support (Language, Content Translation, Interface Translation, Configuration Translation modules) is built into Drupal core since Drupal 8; a widely cited core strength.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-translation/overview",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Core Content Translation integrates with Content Moderation, allowing per-language moderation states and editorial review workflow for translations.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-translation/overview",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Core supports per-language URL paths/prefixes and hreflang tags on translated content pages (extendable site-wide via the contrib Hreflang module).",
+      "source": "https://www.drupal.org/project/hreflang",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Core has built-in RTL (right-to-left) language rendering support, including RTL-aware core themes.",
+      "source": "https://www.drupal.org/docs/8/core/modules/content-translation/overview",
+      "verified": "2026-07-08"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "updated": "2026-07-08",
+  "description": "Platforms tracked by SiteVersus. launch_10 shipped first; wave_2 followed. Full sourced data lives in platforms/{slug}.json.",
+  "launch_10": [
+    {
+      "slug": "wordpress",
+      "name": "WordPress"
+    },
+    {
+      "slug": "wix",
+      "name": "Wix"
+    },
+    {
+      "slug": "squarespace",
+      "name": "Squarespace"
+    },
+    {
+      "slug": "webflow",
+      "name": "Webflow"
+    },
+    {
+      "slug": "shopify",
+      "name": "Shopify"
+    },
+    {
+      "slug": "godaddy",
+      "name": "GoDaddy Website Builder"
+    },
+    {
+      "slug": "drupal",
+      "name": "Drupal"
+    },
+    {
+      "slug": "joomla",
+      "name": "Joomla"
+    },
+    {
+      "slug": "weebly",
+      "name": "Weebly"
+    },
+    {
+      "slug": "framer",
+      "name": "Framer"
+    }
+  ],
+  "wave_2": [
+    {
+      "slug": "ghost",
+      "name": "Ghost"
+    },
+    {
+      "slug": "craft-cms",
+      "name": "Craft CMS"
+    },
+    {
+      "slug": "statamic",
+      "name": "Statamic"
+    },
+    {
+      "slug": "duda",
+      "name": "Duda"
+    },
+    {
+      "slug": "hostinger",
+      "name": "Hostinger Website Builder"
+    },
+    {
+      "slug": "wordpress-com",
+      "name": "WordPress.com"
+    },
+    {
+      "slug": "contentful",
+      "name": "Contentful"
+    },
+    {
+      "slug": "sanity",
+      "name": "Sanity"
+    },
+    {
+      "slug": "strapi",
+      "name": "Strapi"
+    },
+    {
+      "slug": "storyblok",
+      "name": "Storyblok"
+    },
+    {
+      "slug": "payload",
+      "name": "Payload"
+    },
+    {
+      "slug": "bigcommerce",
+      "name": "BigCommerce"
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce"
+    },
+    {
+      "slug": "square-online",
+      "name": "Square Online"
+    },
+    {
+      "slug": "showit",
+      "name": "Showit"
+    },
+    {
+      "slug": "carrd",
+      "name": "Carrd"
+    },
+    {
+      "slug": "unicorn-platform",
+      "name": "Unicorn Platform"
+    },
+    {
+      "slug": "durable",
+      "name": "Durable"
+    }
+  ]
+}

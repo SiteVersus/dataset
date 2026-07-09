@@ -1,0 +1,756 @@
+{
+  "slug": "bigcommerce",
+  "name": "BigCommerce",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "BigCommerce Holdings, Inc.",
+      "note": "Publicly traded (NASDAQ: BIGC), headquartered in Austin, Texas; founded in Sydney, Australia.",
+      "source": "https://en.wikipedia.org/wiki/BigCommerce",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2009,
+      "note": "Founded by Eddie Machaalani and Mitchell Harper in Sydney, Australia, launching as a SaaS ecommerce platform in August 2009 (the founders had run a prior company, Interspire, since 2004).",
+      "source": "https://en.wikipedia.org/wiki/BigCommerce",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "ecommerce-platform",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "note": "Core SaaS platform is proprietary, closed-source, hosted software. BigCommerce does maintain open-source developer tooling (Stencil CLI, and the Catalyst headless framework built on Next.js/React) on GitHub, but the commerce backend and admin are not open source.",
+      "source": "https://github.com/bigcommerce/catalyst",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary SaaS",
+      "note": "The BigCommerce platform itself is closed, hosted software available only by subscription. Catalyst (headless storefront framework) and Stencil CLI are open-source developer tools on GitHub, but Catalyst still requires an active BigCommerce store/account to connect to.",
+      "source": "https://www.bigcommerce.com/product/catalyst/",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Mid-market to enterprise online stores that have outgrown a simpler builder",
+        "Merchants who want to avoid payment-processor lock-in (open SaaS architecture, no requirement to use a first-party checkout processor)",
+        "B2B and wholesale sellers (native B2B Edition / Buyer Portal features)",
+        "High-GMV or high-order-volume merchants who want lower percentage-based fees at scale",
+        "Brands planning a headless/composable storefront build via Catalyst (Next.js/React)"
+      ],
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://www.bigcommerce.com/pricing/",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": false,
+      "note": "No free-forever tier. Cheapest paid entry is Core at $29/mo (annual billing).",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": null,
+      "note": "Not applicable - no free plan exists.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "15-day fully-functional free trial, no credit card required.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/faq/",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 29,
+      "note": "Core plan, billed annually. Month-to-month billing is $39/mo. Core includes a full storefront and custom domain, capped at $30,000 in trailing-twelve-month GMV before BigCommerce auto-upgrades the store to Growth.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 299,
+      "note": "Scale plan (billed annually; $399/mo month-to-month) is marketed by BigCommerce as its 'Most Popular' tier. Growth ($79/mo annual) is the mid-tier immediately above Core, but Scale is the one BigCommerce itself flags as most popular on the pricing page.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 29,
+      "note": "BigCommerce is ecommerce-only; every plan (starting with Core at $29/mo annual) includes a full storefront, catalog, and checkout.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "No plan displays mandatory 'Powered by BigCommerce' branding on the live storefront by default.",
+      "note": "Unlike some website builders, BigCommerce does not gate removal of platform branding behind a paid tier; the free 15-day trial store itself is not branding-restricted either.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No teaser/renewal price gap of the kind seen on some builders. The advertised annual-billing price ($29/$79/$299 for Core/Growth/Scale) is the ongoing subscription rate for as long a merchant stays on that plan and under its GMV threshold; the higher figure shown alongside it is simply the month-to-month (non-annual) rate, not a post-promotional renewal increase.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 0,
+      "note": "BigCommerce explicitly states it does not offer refunds on subscriptions; it offers the 15-day free trial instead as the way to evaluate the platform before paying.",
+      "source": "https://www.bigcommerce.com/pricing/faq/",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Effective June 1, 2026, BigCommerce added an 'Open Payment Provider Fee' (2.0% Core / 1.0% Growth / 0.6% Scale / none on contracted Performance) that applies per-order only when the transaction is processed by a payment gateway outside BigCommerce's approved 'Embedded Payment Provider' list (e.g., Stripe, PayPal Braintree, Adyen, Checkout.com, BigCommerce Payments); orders processed by an embedded provider carry a $0 platform fee regardless of plan. The fee is assessed by which processor actually handled each order, not which options are displayed at checkout, and it also applies to offline/manual and B2B purchase-order transactions. Beyond that, typical added costs include paid Stencil themes, paid apps from the 1,000+ app marketplace (reviews, marketing, subscriptions, POS connectors), and Scale-plan overage (0.9% on monthly GMV above the $33,333/mo cap) before an automatic upgrade to Performance.",
+      "source": "https://www.bigcommerce.com/dm/plan-pricing-updates-2026/",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "section-based",
+      "note": "Storefront theming uses BigCommerce's Stencil framework with Page Builder, a widget/section drag-and-drop editor layered on top of fixed page templates (home, category, product, etc.); full custom layout/markup requires editing Handlebars/SCSS/JS theme files directly via the Stencil CLI.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "note": "Page Builder widgets (text, image, banner, video, carousel, custom HTML, etc.) are dragged from a side panel and dropped into preset page regions; a Layers tool allows reordering by drag-and-drop.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Text widgets support editing content directly on the page/preview inside Page Builder.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Page Builder has an Undo button and a Save-vs-Publish flow within a single editing session; this is session-level undo, not a persistent, browsable version-history timeline for page content (separate from theme-file version control available via Stencil CLI/git for developers).",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": false,
+      "note": "Page Builder requires an explicit Save action; documentation does not describe autosave of in-progress edits, and warns against multiple simultaneous editors/tabs, which is consistent with a manual-save model.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official BigCommerce mobile app for editing storefront design/Page Builder content was found; BigCommerce's mobile presence is oriented toward store management (orders, products) rather than a mobile theme/Page Builder editor.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Core catalog data (products, categories, customers, orders) is independent of theme and carries over when switching themes, but Page Builder customizations and theme-specific settings are tied to the active theme and are not guaranteed to transfer automatically to a newly applied theme.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "moderate",
+      "note": "Editorial: catalog setup, checkout configuration, and basic Page Builder edits are approachable for non-developers, but BigCommerce's plan structure (GMV thresholds, Open Payment Provider Fee logic), theme file editing via Stencil CLI, and B2B/headless capabilities add real complexity that pushes typical merchant experience above a pure drag-and-drop site builder.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": null,
+      "note": "BigCommerce's official theme marketplace pages (bigcommerce.com/themes/, /theme-store/) do not publish an exact total theme count on-page; third-party estimates (roughly 100+ Stencil themes, ~12-15 free) are not first-party figures and were excluded per sourcing rules.",
+      "source": "https://www.bigcommerce.com/themes/",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "Custom fonts can be added via theme font settings (Google Fonts picker built into most Stencil themes) or by uploading font files and referencing them with custom CSS in the theme's Advanced/Custom CSS panel; not a universal one-click uploader across every theme.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "automatic",
+      "note": "Stencil themes and Page Builder widgets are responsive by default; Page Builder offers desktop/tablet/mobile preview and limited per-device overrides (e.g., text color) rather than a full visual breakpoint editor.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Every plan has access to a theme CSS editor in the control panel (Storefront > Themes > Advanced/Edit CSS) plus full Stencil theme file access (SCSS/CSS) via Stencil CLI for local development; not gated by plan tier.",
+      "source": "https://developer.bigcommerce.com/docs/storefront/stencil",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Custom JavaScript can be added via Script Manager (header/footer script injection, available on every plan, with per-page targeting and cookie-consent categorization) or directly in Stencil theme JS files; not plan-gated.",
+      "source": "https://support.bigcommerce.com/s/article/Using-Script-Manager?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "No dedicated native animation/interaction builder in Page Builder; any scroll/hover/transition effects come from the theme's own built-in CSS or require custom CSS/JS added by the merchant or a developer.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Theme-level style settings (colors, typography, layout options) are configurable store-wide through the theme editor/Page Builder's global theme settings panel.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "moderate",
+      "note": "Editorial: Page Builder's section/widget model constrains no-code design to preset regions within a theme's layout, similar to Shopify's model, but full Stencil theme code access (Handlebars/SCSS/JS) on every plan, plus the Catalyst headless option for a fully custom React/Next.js frontend, gives developers a path to near-unconstrained design at the cost of needing code.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Fully managed, PCI-compliant hosting is included in every subscription plan; no separate hosting purchase required.",
+      "source": "https://www.bigcommerce.com/product/site-performance/",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "The standard BigCommerce storefront cannot be self-hosted; it is a closed managed SaaS backend. A headless build via Catalyst (Next.js/React frontend against the GraphQL Storefront API) lets the frontend layer be hosted elsewhere, but the commerce backend, admin, and checkout remain BigCommerce-hosted and are not self-hostable.",
+      "source": "https://www.bigcommerce.com/product/catalyst/",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Global CDN (Akamai) is included as part of managed hosting on every plan; image optimization is additionally handled via Cloudflare Polish and Akamai Image Manager.",
+      "source": "https://www.bigcommerce.com/product/site-performance/",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "note": "Free SSL certificate is included and auto-provisioned for storefronts on every plan.",
+      "source": "https://security.bigcommerce.com/",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "99.99% uptime advertised by BigCommerce, with a stated historical track record of 100% uptime during every Cyber Week since 2016 and 99.98%+ overall since 2009.",
+      "note": "This is BigCommerce's own marketing claim on its site-performance page; it is not confirmed as a contractual, financial-credit-backed SLA for self-serve (Core/Growth/Scale) plans versus a formal Performance/Enterprise contract term.",
+      "source": "https://www.bigcommerce.com/product/site-performance/",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Unlimited products, file storage, and bandwidth stated across all self-serve plans (Core, Growth, Scale); digital product (downloadable file) storage is separately capped at 512MB per file.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "No native static HTML export of a live storefront. Stencil theme code (Handlebars/SCSS/JS templates) can be bundled/downloaded as a ZIP via Stencil CLI, but it is not a static rendered site and will not run outside BigCommerce's Stencil rendering engine and API connection.",
+      "source": "https://github.com/bigcommerce/stencil-cli",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "BigCommerce is fully managed SaaS: platform updates, security, and infrastructure are handled entirely by BigCommerce ('we handle the updates, you handle running your business'), explicitly contrasted against open-source platforms where merchants are responsible for security, maintenance, and support.",
+      "source": "https://www.bigcommerce.com/articles/ecommerce/saas-ecommerce/",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 60.0,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 60.0% combined pass rate across 23,888 tested origin-device combinations (desktop 55.7% of 11,618 origins; mobile 64.1% of 12,270 origins). Report technology name: 'BigCommerce'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=BigCommerce&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Akamai Image Manager is built into BigCommerce's CDN for all Stencil stores and automatically detects browser support and converts/serves next-gen formats (WebP, JPEG-XR, JPEG 2000) plus device-appropriate resizing with zero manual configuration; BigCommerce reported up to 70% load-time improvement in its own beta.",
+      "source": "https://www.businesswire.com/news/home/20180130005224/en/BigCommerce-Introduces-Akamai-Image-Manager-to-Enhance-Shopping-Experiences-for-55000-Stores",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Stencil themes (built on Cornerstone) automatically emit srcset for responsive image delivery, and the built-in Akamai-powered CDN automatically resizes images per device with no merchant configuration required; no evidence of native LQIP/blur-up placeholders.",
+      "source": "https://www.bigcommerce.com/blog/automatic-image-optimization/",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Modern Stencil themes (e.g., Cornerstone) implement lazy loading for images as part of standard performance/accessibility best practices in the default theme.",
+      "source": "https://developer.bigcommerce.com/stencil-docs/accessibility/implementing-WCAG-guidelines",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "Caching and CDN behavior are managed by BigCommerce's platform (Akamai); merchants do not get direct, general-purpose cache-control configuration comparable to a self-hosted setup. Some cache-related behavior can be influenced indirectly through Script Manager page targeting or theme-level settings, but there is no dedicated merchant-facing cache-control panel.",
+      "source": "https://www.bigcommerce.com/product/site-performance/",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "native",
+      "note": "BigCommerce ships native Ecommerce Analytics as part of the subscription: an 11-report suite (store overview, real-time revenue/orders, merchandising, marketing/email impact, traffic, abandoned carts, customer segments, etc.), available on Core, Growth, and Scale plans; Performance (Enterprise) merchants get equivalent access via sales-negotiated terms.",
+      "source": "https://www.bigcommerce.com/product/insights/",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "No official BigCommerce source claims the native Insights analytics are cookieless or consent-free by default; the product tracks sessions, traffic, and conversion funnels in the conventional cookie-based model typical of ecommerce platforms.",
+      "source": "https://www.bigcommerce.com/product/insights/",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session replay in BigCommerce's Insights/Analytics suite; delivered exclusively through App Marketplace apps like Lucky Orange and Hotjar via one-click install or script injection.",
+      "source": "https://www.bigcommerce.com/apps/lucky-orange/",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "Same as session replay: not part of the native Insights suite, only available via App Marketplace integrations (Lucky Orange, Hotjar).",
+      "source": "https://www.bigcommerce.com/apps/lucky-orange/",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Page title and meta description are editable per product, category, brand, web page, and blog post in the admin's SEO/search engine listing preview fields.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Custom URLs (slugs) are editable per product, category, page, and blog post via the storefront URL field in the admin.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "BigCommerce generally allows more flexible, editable URL paths per content item than some competing platforms (no universally fixed prefix folder forced on every content type the way Shopify forces /products/, /collections/, /pages/, /blogs/); however, category/brand filter and sort parameters generate additional URL variants at scale, and default URL conventions still follow platform patterns unless manually overridden per item.",
+      "note": "Precise platform-wide URL prefix rules were not confirmed from a single official BigCommerce doc; this reflects the general consensus across BigCommerce SEO documentation and community sources describing customizable per-item URLs.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "Native 301 redirect tool built into the admin (Storefront > 301 Redirects), including bulk CSV import of redirects.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "BigCommerce automatically generates canonical tags for many page types (e.g., pointing duplicate category/filter URLs and multi-category product listings back to a preferred URL) and canonical tags can also be customized/overridden via theme code for edge cases.",
+      "source": "https://www.bigcommerce.com/glossary/canonical-url/",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt is editable natively in the admin under Storefront/Settings > Website, allowing merchants to add custom disallow rules (e.g., blocking filtered/sorted category URL variants) without a theme file edit.",
+      "source": "https://support.bigcommerce.com/s/topic/0TO130000008qV6GAI/robotstxt?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "sitemap.xml is auto-generated and kept up to date as products and pages are added; it is not manually editable/configurable by merchants through the admin.",
+      "source": "https://support.bigcommerce.com/s/question/0D54O000066L5KiSAK/updating-sitemapxml-and-robotstxt-file-to-a-bigcommerce-store?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "Default Stencil themes include some baseline structured data (e.g., basic Product/Organization schema), but coverage is limited; richer schema (FAQ, enhanced Review/AggregateRating, Article) is not comprehensively auto-emitted and typically requires manual JSON-LD theme customization or a dedicated schema app.",
+      "source": "https://support.bigcommerce.com/s/question/0D51B000046NxPcSAK/best-way-to-associate-schema-markup-with-products?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "BigCommerce does not automatically generate hreflang tags for multi-storefront or multi-language configurations; hreflang must be implemented manually via Script Manager, custom Stencil theme code, or a third-party app/solution.",
+      "source": "https://support.bigcommerce.com/s/question/0D54O00007MZpFRSA1/hreflang-tags-multilanguage-seo-duplicate-content?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph/social preview meta tags are generated by Stencil theme templates and can be customized via theme code; social share image typically defaults to the primary product/page image.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Individual web pages can be set to 'unpublished' or hidden from search via visibility/search-engine settings, and meta robots noindex tags can be added per page/product via custom fields or theme code for finer control.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Alt text is editable natively for product images and other uploaded media in the admin.",
+      "source": "https://support.bigcommerce.com/s/article/Web-Pages?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Native blog engine included on every plan (Storefront > Blog), but it is a lightweight, secondary feature relative to BigCommerce's ecommerce core: limited design control, and third-party sources consistently note it lacks the SEO tooling (schema, analyzer) and content depth of a dedicated blogging/CMS platform, leading many merchants to pair BigCommerce with a specialized blog app like DropInBlog.",
+      "source": "https://support.bigcommerce.com/s/article/Using-the-Built-In-Blog?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Metafields (native, no app required) let developers attach custom key-value structured data (up to 65,535 characters) to products, categories, and other store objects; custom resources/fields provide additional native ways to extend content beyond standard product/page fields, though managing metafields in the admin UI typically requires a metafields-editor app rather than a built-in admin screen.",
+      "source": "https://developer.bigcommerce.com/docs/integrations/metafields",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Products support nested categories and brands; the native blog supports tags. Blog Tags are exposed via the REST Content API.",
+      "source": "https://developer.bigcommerce.com/docs/rest-content/store-content/blog-tags",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Blog posts support scheduled future publish dates in the native blog editor, and this is also exposed via the Blogs API.",
+      "source": "https://support.bigcommerce.com/s/question/0D5TS00000AZcCj0AL/how-to-schedule-a-blog-post-using-bigcommerce-blogs-api?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": false,
+      "note": "No native version history/rollback UI for regular web page or blog post content was found in BigCommerce documentation. Theme-level version control exists for developers via Stencil CLI combined with external git usage, but that is a developer workflow, not a merchant-facing content revision/rollback feature.",
+      "source": "https://developer.bigcommerce.com/docs/storefront/stencil/deployment/updates-and-version-control",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": false,
+      "note": "The native blog's author field is a single text/name field per post rather than a multi-author collaborative byline system with per-user accounts and profiles; documentation and community support threads describe it as a simple author-name field, not a role-based multi-author system.",
+      "source": "https://support.bigcommerce.com/s/question/0D51B00005WNfqzSAD/add-a-blog-author-?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "BigCommerce provides a native RSS feed for the built-in blog.",
+      "source": "https://support.bigcommerce.com/s/topic/0TO13000000U1OSGA0/rss?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "REST Content API and GraphQL Admin API provide read-write access to products, pages, blog posts, categories, and metafields for custom content management and integrations.",
+      "source": "https://developer.bigcommerce.com/docs/rest-content/store-content/blog-tags",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "native",
+      "note": "Native, built-in contact form via Web Pages (Channel Manager > Web Pages > Create a Web Page > allow a contact form); the native builder is limited (fields cannot be relabeled or added), pushing merchants toward third-party form-builder apps for anything beyond a basic contact form. No plan gating found.",
+      "source": "https://support.bigcommerce.com/s/article/Creating-a-Contact-Form?language=en_US",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "app",
+      "note": "Native Customer Groups (Plus/Growth plan and above) can restrict visibility of products, categories, homepage, and static pages to specific groups, enabling basic content-gating via manual Stencil template code, but a polished members-only content experience typically relies on a marketplace add-on rather than an out-of-box gating UI.",
+      "source": "https://support.bigcommerce.com/s/article/Customer-Groups?language=en_US",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Ecommerce is BigCommerce's core product, not an add-on; every plan includes full catalog, cart, and checkout.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Unlimited products stated across all self-serve plans (Core, Growth, Scale, Performance); no published SKU/variant cap comparable to competitors' stated numeric limits was found in official pricing documentation.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "$0 platform fee when an order is processed through one of BigCommerce's approved 'Embedded Payment Providers' (e.g., Stripe, PayPal Braintree, Adyen, Checkout.com, BigCommerce Payments), on every plan. If an order is processed through a non-embedded ('Open') payment gateway, BigCommerce charges an 'Open Payment Provider Fee' of 2.0% (Core), 1.0% (Growth), 0.6% (Scale), or none under Performance's custom contract terms - on top of that processor's own card-processing rate. This fee (introduced June 1, 2026) is assessed per order based on which processor actually handled the transaction, and also applies to offline/manual and B2B purchase-order transactions.",
+      "note": "This is a materially different mechanic than 'always-zero' platform fees: it is zero only when using an embedded/approved processor, not an unconditional zero across every possible payment gateway choice.",
+      "source": "https://www.bigcommerce.com/dm/plan-pricing-updates-2026/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "BigCommerce Payments (native, Stripe-based) plus a broad list of third-party 'Embedded' gateways that avoid the Open Payment Provider Fee (including Stripe direct, PayPal Braintree, Adyen, Checkout.com) and additional 'Open' gateways available but subject to the per-order platform fee; BigCommerce advertises an open, non-exclusive payment architecture (no requirement to use a single proprietary checkout processor).",
+      "note": null,
+      "source": "https://www.bigcommerce.com/dm/plan-pricing-updates-2026/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Native support for digital/downloadable products: files can be attached directly to a product listing, with configurable download-count and expiration-window limits; digital file storage is capped at 512MB. No separate app required, unlike Shopify's approach.",
+      "source": "https://support.bigcommerce.com/s/article/Creating-Downloadable-Products?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "app",
+      "note": "BigCommerce does not ship a first-party native subscriptions/recurring-billing product; merchants add a subscriptions app from the App Marketplace (e.g., PayWhirl, Recharge, MINIBC, Rebillia, Sticky.io) that integrates with supported payment gateways to expose recurring billing at checkout.",
+      "source": "https://www.bigcommerce.com/apps/categories/payments-security/recurring-billing-subscriptions/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "Native multi-currency selling (100+ currencies) is available across all plan types at no additional cost, via pre-built integrations with supported payment providers (e.g., Adyen, Elavon, Klarna, PayPal Express Checkout, Stripe); requires a Stencil theme and BigCommerce's Optimized One-Page Checkout. Enterprise/Performance adds Price Lists for per-market fixed pricing beyond simple exchange-rate conversion.",
+      "source": "https://www.bigcommerce.com/press/releases/bigcommerce-equips-merchants-for-international-growth-with-launch-of-comprehensive-multi-currency-features/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "BigCommerce does not offer its own first-party point-of-sale product (unlike Shopify POS). It instead advertises native/pre-built integrations with third-party POS platforms of the merchant's choice (e.g., ConnectPOS, Lightspeed, Square), so in-person selling requires connecting an external POS system rather than a BigCommerce-owned one.",
+      "source": "https://www.bigcommerce.com/product/pos/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "plan-gated",
+      "note": "Native Abandoned Cart Saver (up to 3 automated recovery emails with cart contents and a direct checkout link) is included on Growth, Scale, and Performance plans, but is NOT available on the entry-level Core plan.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Native real-time carrier-calculated shipping rates, discounted shipping labels, and multi-location/inventory-aware shipping rules are built into the admin; tax calculation is handled via native tax provider integrations (e.g., Avalara AvaTax) configurable per plan, with more advanced tax automation and price-list-based regional pricing reserved for higher tiers.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Products, customers, and orders export via native CSV export tools in the admin (Products > Export); blog/page content and broader store data are accessible via the REST/GraphQL APIs but do not have a single one-click full-site export tool. BigCommerce documentation itself notes native import/export is not sufficient to export an entire store, pointing merchants toward third-party migration apps for a complete data pull.",
+      "source": "https://support.bigcommerce.com/s/article/Modern-Import-Export-Overview?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "CSV for product, customer, and order data via the native admin export tools; theme code (Handlebars/SCSS/JS) bundled as a ZIP via Stencil CLI; broader data accessible in JSON via the REST and GraphQL APIs.",
+      "note": null,
+      "source": "https://support.bigcommerce.com/s/article/Modern-Import-Export-Overview?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "none",
+      "note": "Stencil theme files can be bundled/downloaded as a ZIP, but the theme is written against BigCommerce's proprietary Handlebars-based Stencil rendering engine and API data model - it will not run as a functioning site on another platform. Marketplace-purchased themes are additionally license-locked to the store they were purchased for.",
+      "source": "https://github.com/bigcommerce/stencil-cli",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains (registered through BigCommerce or externally) follow standard domain portability; DNS can be repointed elsewhere at any time.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": false,
+      "note": "The standard BigCommerce storefront cannot run off BigCommerce's own hosting. A Catalyst headless build allows the frontend presentation layer to be hosted elsewhere (e.g., Vercel), but the commerce backend, checkout, and admin remain BigCommerce-hosted SaaS and cannot be self-hosted or moved.",
+      "source": "https://www.bigcommerce.com/product/catalyst/",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "REST Content/Catalog/Management APIs and the GraphQL Admin/Storefront APIs expose broad read/write access to products, categories, pages, blog posts, metafields, and customer/order data.",
+      "source": "https://developer.bigcommerce.com/docs/rest-content/store-content/blog-tags",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial: core commerce data (products/customers/orders) is exportable via CSV/API and the domain is portable, and BigCommerce's payment architecture is deliberately more open than processor-exclusive competitors, but the storefront itself cannot be self-hosted, Stencil themes and marketplace-purchased themes are not portable to other platforms, and switching away means rebuilding the storefront - broadly comparable lock-in profile to Shopify, moderated somewhat by more portable payment-provider choice.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "Over 1,000 apps and integrations in the BigCommerce App Marketplace as of 2026 (third-party aggregators cite figures around 1,200+; BigCommerce's own marketplace does not publish a single definitive on-page total count).",
+      "note": "Exact figure not confirmed from a single official BigCommerce page with a stated total; range reflects the most consistent estimate across sources.",
+      "source": "https://www.bigcommerce.com/apps/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "REST Management/Content/Catalog APIs and GraphQL Admin and Storefront APIs are all publicly documented at developer.bigcommerce.com.",
+      "source": "https://developer.bigcommerce.com/docs/rest-content/store-content/blog-tags",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Native webhook subscriptions (V2 and V3 REST, plus GraphQL Admin API mutations) for order, product, customer, and other store events; a webhook subscription auto-deactivates after 90 days of inactivity.",
+      "source": "https://developer.bigcommerce.com/docs/integrations/webhooks",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Script Manager (header/footer script injection with per-page targeting, including checkout) is available on every plan, not plan-gated; full theme-level HTML/CSS/JS embedding is also available via Stencil theme code on every plan.",
+      "source": "https://support.bigcommerce.com/s/article/Using-Script-Manager?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Stencil (Handlebars-based templating framework, open-source Stencil CLI for local development) for traditional storefronts; Catalyst (open-source, Next.js/React, GraphQL Storefront API, includes a Makeswift-powered visual editor) for headless/composable storefronts; REST and GraphQL Admin/Storefront APIs for custom integrations.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/product/catalyst/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Stencil CLI (official, open-source, Node.js-based, npm package @bigcommerce/stencil-cli) supports local theme development, live preview via Browsersync, and bundling/pushing themes to a live store from the command line.",
+      "source": "https://github.com/bigcommerce/stencil-cli",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Official BigCommerce app on Zapier connects to 9,000+ other apps; requires a paid BigCommerce plan and Store Owner-level API credentials to configure. Make.com also offers a BigCommerce integration.",
+      "source": "https://www.bigcommerce.com/apps/zapier/",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Native/pre-built integrations span payment gateways (Stripe, PayPal Braintree, Adyen, Klarna, and more), tax (Avalara AvaTax), POS platforms (via partner integrations rather than a first-party BigCommerce POS), and marketplace/channel selling (Amazon, eBay, Walmart via BigCommerce's Channel Manager); B2B Edition provides native wholesale/buyer-portal functionality without a separate app.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/apps/",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "Store Builder is an AI assistant that generates a functional BigCommerce store (product pages, collections, basic design, checkout/shipping setup) from a merchant's text description of their business.",
+      "source": "https://www.numinix.com/blog/mastering-bigcommerces-new-ai-tools-a-developers-guide-to-store-builder-and-copilot/",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "BigAI Copywriter (built on Google Gemini) generates SEO-oriented, brand-voice-adjustable product descriptions and content.",
+      "source": "https://www.klizer.com/blog/bigcommerce-ai-features/",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": null,
+      "note": "Third-party sources reference AI product-recommendation and merchandising tools, but a first-party, officially documented AI image-generation/editing tool (comparable to Shopify Magic's Photo Editor) was not confirmed from an official BigCommerce source.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "BigAI Copywriter's SEO-focused content generation functions as AI SEO assistance for product/content copy; BigCommerce also promotes AI-catalog-feed tooling to optimize product data for discovery across AI shopping surfaces (ChatGPT, Google AI, Perplexity, Copilot, Amazon).",
+      "source": "https://www.klizer.com/blog/bigcommerce-ai-features/",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Editorial judgment: Stencil (Cornerstone) is server-side rendered by default (Handlebars templating, not client-side JS), giving crawlers/LLMs fully-formed HTML; Stencil includes built-in Product/Offer JSON-LD schema.org markup out of the box; merchants get full technical SEO control (custom URL structure, canonical tags, meta fields, customizable robots.txt); BigCommerce also supports fully headless frontends (Catalyst, Next.js) for merchants wanting more control. Default Stencil schema is basic and may need supplementing for advanced AEO, but the combination of SSR, built-in schema, and full SEO control supports a strong rating.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "BigCommerce does not natively generate or auto-serve an llms.txt file; BigCommerce's own blog frames llms.txt creation as a manual, merchant-driven DIY process, with BigCommerce providing only supportive infrastructure (e.g., Feedonomics product feeds) rather than a built-in generator.",
+      "source": "https://www.bigcommerce.com/blog/ecommerce-llms-txt/",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "basic",
+      "note": "Merchants can edit a single robots.txt text field (Settings > Website > Search Engine Robots, or the REST Management API's storefront-robotstxt endpoint) to add rules for any crawler including GPTBot/ClaudeBot/CCBot, but it's a raw text blob rather than a dedicated per-crawler UI toggle; with Multi-Storefront, robots.txt can be set per storefront/channel.",
+      "source": "https://docs.bigcommerce.com/developer/api-reference/rest/admin/management/settings/storefront-robotstxt/get-settings-robots-txt",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "BigCommerce officially launched Storefront MCP, an open Model Context Protocol server enabling AI agents (Claude, ChatGPT, etc.) to search the product catalog, manage carts, and generate checkout URLs; per BigCommerce's own blog it is 'now available to every store' with no plan-tier restriction, opted in via Settings > Early Access.",
+      "source": "https://www.bigcommerce.com/blog/storefront-mcp/",
+      "verified": "2026-07-09"
+    },
+    "ai.notable": {
+      "value": "BigCommerce's AI suite includes Store Builder (AI site generation), BigAI Copywriter (Gemini-based product copy), Copilot (GPT-4-based in-admin developer assistant for code snippets/configuration guidance), and Companion (an admin AI assistant for pulling reports and running bulk product edits by natural-language request). BigCommerce has also announced Google Cloud AI-powered ecommerce features and an enterprise catalog-feed service formatting product data for AI shopping surfaces (ChatGPT, Google AI, Perplexity, Microsoft Copilot, Amazon).",
+      "note": null,
+      "source": "https://investors.bigcommerce.com/news-releases/news-release-details/bigcommerce-launch-new-google-cloud-ai-powered-ecommerce/",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Predefined roles (Sales Staff, Sales Manager, Store Administrator, Store Owner) plus fully custom roles with granular, individually assignable permissions; only the Store Owner can grant certain high-risk permissions such as app install/uninstall.",
+      "source": "https://support.bigcommerce.com/s/article/User-Permissions?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "Multi-Storefront is available on every plan tier but capped and paid: Core up to 3 storefronts ($30/mo), Growth up to 5 ($50/mo), Scale up to 8 ($100/mo); only Performance (Enterprise) removes the hard numeric cap, via custom-quoted pricing.",
+      "source": "https://www.bigcommerce.com/pricing/",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Page Builder documentation explicitly warns that simultaneous editing across multiple devices/browser tabs by the same or different users can cause issues; there is no real-time Google-Docs-style co-editing of the same page/content.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "no",
+      "note": "No native editorial approval/review workflow for content, product, or theme changes was found in BigCommerce documentation; achieving this would require a third-party app or manual process.",
+      "source": "https://support.bigcommerce.com/s/article/User-Permissions?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "A sandbox/staging store can be created (by converting a trial store, coordinated with a BigCommerce Customer Success Manager) for merchants generally, though data is not automatically synced from live to sandbox and must be manually exported/imported. Enterprise/Performance-tier merchants can additionally use StagingPro, a git-based, API-driven sandbox/CI/CD solution built for BigCommerce.",
+      "source": "https://docs.bigcommerce.com/developer/docs/integrations/platform-solutions/staging-with-staging-pro",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No native in-editor commenting/annotation feature for reviewing content or design changes was found in Page Builder documentation.",
+      "source": "https://support.bigcommerce.com/s/article/Page-Builder?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "BigCommerce's Security and Compliance overview and staff permission system support tracking of user actions in admin; comprehensive change-history/audit-log detail is more robust on Enterprise/Performance-tier accounts.",
+      "source": "https://support.bigcommerce.com/s/article/Security-and-Compliance-Overview?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "24/7 chat and email support included on every plan (including Core); 24/7 US-based phone support is included starting on Growth and above, with Core customers able to add phone support when needed. Performance/Enterprise adds a dedicated Customer Success Manager and priority support. Extensive self-serve Help Center, BigCommerce University training, and a public community forum/Q&A.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/services/support/",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": true,
+      "note": "BigCommerce states 24/7 chat, email, and US-based phone tech support broadly; phone support specifically is guaranteed starting on Growth and above, while Core includes 24/7 chat/email with phone support addable as needed.",
+      "source": "https://www.bigcommerce.com/services/support/",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "good",
+      "note": "Editorial: developer.bigcommerce.com/docs.bigcommerce.com and the Help Center cover both merchant and developer documentation reasonably well, but during this research many official support.bigcommerce.com article pages returned client-side loading/CSS errors when fetched directly (requiring search-result-cached content instead), and developer doc URLs have undergone recent domain migrations (developer.bigcommerce.com to docs.bigcommerce.com) that produced broken/404 links - a real friction point relative to platforms like Shopify's more consistently reliable dev docs.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": "BigCommerce states its community includes over 20,000 active merchants, partners, and developers across its official Community forum (support.bigcommerce.com/s/community), including a dedicated Developers group and public Questions & Answers section.",
+      "note": null,
+      "source": "https://www.bigcommerce.com/services/support/",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "PCI DSS v4.0.0 Level 1 (both Merchant and Service Provider); ISO/IEC 27001:2022, 27017:2015, 27018:2019, 27701, 9001:2015, 22301, and 42001:2023 (AI management); SOC 1, SOC 2, and SOC 3 reports; also lists GDPR/CCPA/CPRA compliance, EU-US Data Privacy Framework, NIST CSF and 800-53 Rev. 5, CSA STAR, FIPS 140-2, TX-RAMP, and WCAG 2.2 AA on its Trust Center.",
+      "note": null,
+      "source": "https://security.bigcommerce.com/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "BigCommerce backs up its own platform infrastructure, not individual merchant store content on a merchant-facing, automatic, restorable basis; merchants are directed to manual CSV export as their native backup method. Third-party apps (e.g., Rewind, Skyvia, BackupMaster) provide automated daily backups and one-click restore as an add-on.",
+      "source": "https://support.bigcommerce.com/s/article/Backing-Up-Your-Store?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "The default Cornerstone theme (5.2+) is built toward WCAG 2.2 Level A guidelines with accessibility-oriented code patterns (e.g., a 'Skip to Main' link); BigCommerce's developer documentation includes a dedicated guide for implementing WCAG guidelines in Stencil themes. No built-in, admin-level automated accessibility scanner/remediation tool is included; merchants commonly add third-party overlay/remediation apps (accessiBe, All in One Accessibility, Readable) from the App Marketplace for broader compliance.",
+      "note": null,
+      "source": "https://developer.bigcommerce.com/stencil-docs/accessibility/implementing-WCAG-guidelines",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native multi-language support via the Localization settings page (added to the control panel starting October 30, 2025), supporting per-storefront language overrides; Multi-Storefront lets merchants run separate language/region-specific storefronts from one account. Catalyst (headless) supports up to 5 locales per channel with additional translation-management tooling. Checkout and transactional emails ship with pre-built translations in 19 languages by default.",
+      "source": "https://www.bigcommerce.com/blog/localization-settings-for-multi-language-stores/",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Catalyst provides native tooling for managing translations of dynamic catalog data and detecting/switching shopper language preference; for traditional Stencil storefronts, merchants commonly connect third-party translation apps (Weglot, Lokalise, ConveyThis) rather than relying on a single native in-admin translation-management screen.",
+      "source": "https://docs.bigcommerce.com/docs/storefront/catalyst/content-management/internationalization/multi-language/overview",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": false,
+      "note": "Multi-Storefront supports per-storefront domains/subdomains for different languages/regions, but BigCommerce does not automatically generate hreflang tags between them - hreflang must be implemented manually (Script Manager, theme code, or a third-party solution), which is a meaningful gap versus platforms with automatic hreflang generation.",
+      "source": "https://support.bigcommerce.com/s/question/0D54O00007MZpFRSA1/hreflang-tags-multilanguage-seo-duplicate-content?language=en_US",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": null,
+      "note": "No official BigCommerce documentation explicitly confirming or denying platform-wide RTL (e.g., Hebrew, Arabic) storefront rendering support was found; RTL support likely depends on individual theme implementation, consistent with how other Stencil-theme-dependent design features work, but this could not be verified against an official source.",
+      "source": null,
+      "verified": "2026-07-08"
+    }
+  }
+}

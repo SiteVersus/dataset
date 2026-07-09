@@ -1,0 +1,727 @@
+{
+  "slug": "webflow",
+  "name": "Webflow",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Webflow, Inc.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2013,
+      "note": "Founded 2013 by Vlad Magdalin, Sergie Magdalin, and Bryant Chou; public beta launched via Y Combinator/Hacker News in March 2013.",
+      "source": "https://en.wikipedia.org/wiki/Webflow",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "hosted-builder",
+      "note": "Visual, hosted site builder with an integrated CMS; not self-hosted, not headless-only (though it exposes CMS APIs usable headlessly).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": false,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "Proprietary, closed-source SaaS",
+      "source": "https://en.wikipedia.org/wiki/Webflow",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Marketing/brand sites needing custom, pixel-precise design",
+        "Agencies building and handing off client sites",
+        "Content-rich sites with a CMS (blogs, directories)",
+        "Small-to-midsize ecommerce",
+        "Teams wanting visual design control without full custom code"
+      ],
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://webflow.com/pricing",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Starter site plan: webflow.io subdomain only, 2 static pages, 1 GB bandwidth, 50 form submissions/mo, limited CMS (50 items). No custom domain.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Webflow.io subdomain only (no custom domain), 2 static pages, 1 GB bandwidth/mo, 50 form submissions/mo, 50 CMS items / 20 CMS Collections, no custom code, no site search, no password protection.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": "No time-limited trial; the free Starter site plan has no expiration. Paid Site plans can be canceled anytime but are not refunded for the remainder of the paid term.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 15,
+      "note": "Basic site plan, billed yearly ($15/mo); required for a custom domain. Monthly-billed price is higher (Webflow states annual billing saves up to 40% vs monthly across site plans; exact monthly-billed Basic figure was not shown after the pricing-toggle interaction).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": 25,
+      "note": "Premium site plan (replaced the old separate CMS and Business plans in the May 2026 pricing overhaul), billed yearly. Includes CMS (up to 20,000 items), code components, site search, form file upload.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": 29,
+      "note": "Ecommerce Standard plan, billed yearly: 500 ecommerce items, 2% Webflow transaction fee on top of Stripe/PayPal processing fees.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "Basic ($15/mo, billed yearly); the free Starter plan always shows the 'Made in Webflow' badge; any paid Site plan removes it.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of an intro-vs-renewal price gap like some builders use; the yearly-vs-monthly billing gap is the main pricing lever (annual billing saves up to 40% on site plans per Webflow's own toggle copy).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": 0,
+      "note": "No money-back guarantee found. Webflow's own FAQ: 'Can I cancel my Site and/or Workspace at any time? Yes, but you'll still pay the remainder of the term for the plan you signed up for.'",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Site plan and Workspace plan are billed separately (Workspace free tier covers most solo users). Bandwidth beyond the Premium plan's included tier is a paid add-on (e.g., +50 GB is +$20/mo annual or +$30/mo monthly). Webflow Cloud (serverless app hosting), Optimize (A/B testing/CRO, from $299/mo by page views), Analyze (site analytics, from $9/mo by sessions), and Localize (i18n, from $9/mo by locale) are all separate paid add-ons on top of the Site plan. Ecommerce Standard's 2% transaction fee stacks with Stripe/PayPal's own processing fees.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "freeform-canvas",
+      "note": "Webflow's Designer is a visual canvas that generates real HTML/CSS box-model markup (not a rigid section template system), though newer 'sections' and AI generation add section-based scaffolding on top.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": true,
+      "note": "Editor role can click-to-edit page content/CMS items without design access.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Site backups are automatically generated with one-click restore (unlimited on paid Site plans); Workspace/site version history exists in the Designer.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "source": "https://university.webflow.com/",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No official native mobile app for editing the Designer canvas found in current Webflow product/pricing pages; content editing is browser-based.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "Webflow has no built-in theme-swap mechanism like WordPress; changing a template/starting point generally means rebuilding sections rather than a one-click switch.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Editorial judgment: the Designer exposes the full CSS box model (position, flex/grid, z-index, combo classes) rather than a simplified WYSIWYG; far more powerful than Wix/Squarespace but requires real design/CSS literacy to use well.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 7000,
+      "note": "Webflow's own templates marketplace page is titled '7000+ Free & Premium HTML Website Templates'; this figure blends official Webflow-made templates and paid community/marketplace templates, not a single curated official set.",
+      "source": "https://webflow.com/templates",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Designer exposes custom breakpoints and per-breakpoint style overrides on every element, not just automatic reflow.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "plan-gated",
+      "note": "Custom code (including <style> blocks in the Code Embed element, and head/footer code) requires a paid Site plan or a Core/Growth/Freelancer/Agency Workspace; unavailable on the free Starter site plan without an upgraded Workspace.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "plan-gated",
+      "note": "Same gating as custom CSS: Code Embed <script> and custom code sections require a paid Site plan or paid Workspace tier.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": true,
+      "note": "Two native systems: 'Classic Interactions' (original visual editor) and newer 'Interactions with GSAP' (timeline-based, powered by GSAP), available across all site plans per the pricing page.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Style classes, combo classes, and Shared Libraries (components/variables/assets shared across sites in a Workspace, on Growth/Agency Workspace tiers) function as global design tokens.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "note": "Editorial judgment: full CSS box-model access (absolute/relative/flex/grid positioning, custom breakpoints, combo classes) puts Webflow closer to hand-coding than template-bound builders like Wix/Squarespace.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": false,
+      "note": "Webflow sites are hosted on Webflow's own infrastructure while live-edited there; the only path off-platform is exporting static code (see ownership.design_export) and hosting that exported copy elsewhere; you cannot point Webflow's own CMS/editor at self-managed infrastructure.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": true,
+      "note": "Global CDN included on all site plans (Webflow's FAQ cites Amazon CloudFront and Fastly).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": "Team plan: 99.90% Designer/platform uptime, 99.00% hosting uptime. Enterprise: 99.90% platform, 99.99% hosting uptime. No formal SLA on Basic/Premium self-serve site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": "Starter (free): 1 GB/mo. Basic: 10 GB/mo. Premium: configurable 50 GB up to 2.5 TB/mo (paid add-on tiers, e.g. +50 GB = +$20/mo annual or +$30/mo monthly). Ecommerce Standard: 50 GB/mo; Plus/Advanced: up to 2.5 TB/mo. Team/Enterprise: up to 30 TB/mo or custom.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": true,
+      "note": "Paid Workspace plans (Core/Growth/Freelancer/Agency) can export clean HTML/CSS for static pages; CMS/dynamic content is excluded (see ownership.design_export).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.update_burden": {
+      "value": "managed",
+      "note": "Fully managed SaaS hosting on AWS origin plus Fastly CDN, with automatic SSL, automatic backups, DDoS protection, and platform-wide security patching pushed with no user action required, even on the free Starter plan.",
+      "source": "https://webflow.com/feature/hosting",
+      "verified": "2026-07-09"
+    },
+    "performance.cwv_pass_rate": {
+      "value": 74.5,
+      "note": "May 2026 CrUX data via HTTP Archive CWV Technology Report API: 74.5% of 119,525 origins with good CWV (desktop 80.6%, mobile 68.9%). Report technology name: 'Webflow'.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Webflow&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Webflow automatically compresses and creates resolution variants on upload and automatically serves WebP to supporting browsers with no developer work required; AVIF is also available via a built-in conversion tool.",
+      "source": "https://help.webflow.com/hc/en-us/articles/33961378697107-Responsive-images",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Webflow auto-generates responsive image variants (up to 7 sizes) with srcset/sizes attributes for images uploaded via the Assets panel or CMS image field; this does not apply to images added via CSV import, API, or CSS background-image. No native LQIP/blur-up placeholder feature.",
+      "source": "https://help.webflow.com/hc/en-us/articles/33961378697107-Responsive-images",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": true,
+      "note": "Images use native lazy loading (visible as 'loading=\"lazy\"' attributes on Webflow-hosted pages).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": false,
+      "note": "No page-level or site-owner-configurable cache-control settings surfaced in the pricing/plan documentation; CDN caching is managed by Webflow, not exposed as owner-tunable.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "analytics.builtin": {
+      "value": "basic",
+      "note": "Webflow Analyze is native/first-party (built into the Webflow dashboard, not a third-party script) covering page views, unique visitors, traffic sources, top pages, and conversion goals, but it is exclusively a paid add-on starting at $9/mo with no free tier or bundled inclusion on any Site plan, so it is scored basic rather than a fully included native capability.",
+      "source": "https://webflow.com/feature/analyze",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": true,
+      "note": "Webflow Analyze is cookieless by design, using anonymous identifiers with no PII collection and no data shared with Google, so no consent banner is required by default.",
+      "source": "https://webflow.com/feature/analyze",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "app",
+      "note": "No native session replay; only available via third-party App Marketplace integrations such as Microsoft Clarity or Hotjar.",
+      "source": "https://webflow.com/apps/detail/microsoft-clarity",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "app",
+      "note": "No native heatmaps in Webflow Analyze; requires a marketplace integration (Microsoft Clarity, Hotjar, Crazy Egg, etc.).",
+      "source": "https://webflow.com/apps/detail/microsoft-clarity",
+      "verified": "2026-07-09"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "Per-page SEO metadata (title tag, meta description) editable on all site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "CMS Collection pages are nested under a fixed collection-level URL slug pattern (e.g., /category-slug/item-slug); Static pages and folders otherwise allow custom slugs/paths.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "plan-gated",
+      "note": "301 redirects are listed as a Team/Enterprise Platform-plan feature in the pricing comparison table, not included on self-serve Basic/Premium Site plans (though a Growth Workspace also grants 301 redirects).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Global or page-level canonical URL setting available (listed under Technical SEO on the pricing page).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "Robots.txt & LLMs.txt control is listed as a site feature; on the free Starter plan it requires a paid Workspace to access.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "automatic",
+      "note": "Auto-generated XML sitemap on paid Site plans (requires a paid Workspace to access on a Starter site).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "No built-in schema/structured-data generator; JSON-LD must be hand-added via Custom Code embeds or Page settings head code (custom code itself is plan-gated; see design.custom_code). Webflow AI can help draft schema but is not an automatic, dedicated feature.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "native",
+      "note": "Only through the paid Webflow Localize add-on: 'Localized sitemap; auto-generated sitemap that includes hreflang tags.' Not available without purchasing Localize.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "Open Graph settings/meta tags manageable per page on all site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Listed as 'CMS item indexing control' (control whether individual CMS items are indexed); static-page-level noindex is standard via page settings.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": true,
+      "note": "Built via the Webflow CMS (Collections), not a dedicated separate 'blog' engine; you model a blog as a CMS Collection with a template.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "CMS Collections are fully custom content types with configurable fields and reference fields; counts vary by plan (Starter 20 collections/50 items, Basic none, Premium 40 collections/20,000 items).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Achieved via CMS reference/multi-reference fields linking Collections (e.g., a 'Category' Collection referenced by blog posts), not a dedicated built-in taxonomy system.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "'Scheduled publishing; schedule CMS items to publish at a specific date and time' is a Premium-plan CMS feature (not on Starter/Basic).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Site-level automatic backups with one-click restore (unlimited on paid plans); this is a whole-site rollback rather than granular per-CMS-item revision history.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Multiple seats (Full/Limited/Free/Guest roles) can collaborate on content; granular per-user roles are concentrated at Team/Enterprise tier.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": true,
+      "note": "'RSS feeds; auto-generate RSS feeds for your CMS Collections' is a Premium-plan feature, not on Starter/Basic.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Webflow's REST Data API (Content Management API) supports managing CMS content programmatically; rate-limited by plan (60 RPM on Starter/Basic, 120 RPM on Premier/CMS-tier, up to 600 RPM on Team).",
+      "source": "https://developers.webflow.com/data/reference/rest-introduction",
+      "verified": "2026-07-08"
+    },
+    "content.forms": {
+      "value": "plan-gated",
+      "note": "The native form builder is available on every Site plan including the free Starter plan, but Starter caps form submissions at 50 total lifetime submissions (non-resetting); all paid Site plans get unlimited submissions.",
+      "source": "https://help.webflow.com/hc/en-us/articles/33961344521235-Form-submissions",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "Webflow's native Memberships/User Accounts feature was fully sunset on January 29, 2026: it stopped working on all sites, data was not migrated to the CMS, and User Accounts pages were converted to static pages. Webflow's own help center now directs users to third-party partners Outseta and Memberstack as the recommended replacement.",
+      "source": "https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset",
+      "verified": "2026-07-09"
+    },
+    "ecommerce.native": {
+      "value": "native",
+      "note": "Separate Ecommerce Site plans (Standard/Plus/Advanced) layer store functionality onto a Webflow site; distinct from the non-ecommerce Site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "Standard: 500 ecommerce items. Plus: 5,000 ecommerce items. Advanced: 15,000 ecommerce items (also unlimited sales volume, no GMV cap on Plus/Advanced).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "Standard: 2% Webflow transaction fee (in addition to Stripe/PayPal processing fees). Plus and Advanced: 0% Webflow transaction fee.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe, PayPal, and Apple Pay/other browser-based web payments natively on all ecommerce plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": null,
+      "note": "Not confirmed from official pricing/docs pulled during this research; Webflow ecommerce pages describe physical-product-oriented features (shipping rules, tax) prominently but a definitive statement on native digital/downloadable product support was not found in the sources checked.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "Not listed as a native feature on any ecommerce plan tier in the official pricing/feature comparison; not found elsewhere in official docs checked. Third-party apps are the typical workaround, per community discussion, but that is not an official-source claim.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "no",
+      "note": "Webflow Ecommerce stores a single currency per site; no native multi-currency display or conversion (confirmed via absence from the official ecommerce feature comparison table).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale feature listed in the official ecommerce plan comparison table.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "app",
+      "note": "Not a native feature; Webflow's own official Apps marketplace lists third-party apps (e.g., Monto, Maicoro) for abandoned-cart recovery.",
+      "source": "https://webflow.com/apps",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Custom shipping rules (define shipping regions and custom rates per location) and automatic tax calculation (sales tax and VAT at checkout) are native on all ecommerce plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "partial",
+      "note": "Static content exports fully as HTML/CSS; CMS/dynamic content exports only collection-by-collection and forms stop working post-export, per Webflow's own FAQ.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Clean, semantic HTML and CSS files.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "partial",
+      "note": "Code export requires a paid Workspace plan (Core/Growth/Freelancer/Agency, not the free Starter Workspace). It exports static HTML/CSS you can host anywhere with no attribution required, but CMS items/dynamic pages must be exported collection-by-collection and forms stop working; you do not get a portable copy of the live CMS-backed site, only its static shell. Exported code also cannot be re-imported into Webflow.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Custom domains are the customer's own domains connected via DNS; standard domain portability applies (Webflow is not the registrar of record for a domain you bring).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "'Can I host my website somewhere else? You can export your site and host it anywhere you like with any of our paid Workspace plans, no attribution required'; but only the static portion (see ownership.design_export caveats).",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Content Management API and Content Delivery API expose CMS data; rate limits vary by plan.",
+      "source": "https://developers.webflow.com/data/reference/rest-introduction",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "moderate",
+      "note": "Editorial judgment: the Designer's visual layout and CMS structure don't map to any external format, and dynamic content can't be exported live (only static shell + collection-by-collection CMS export with forms broken); meaningfully harder to leave than a Markdown-based or fully open CMS, but easier than fully closed builders like Wix/Squarespace that offer no code export at all.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "300+ apps (per Webflow's own 'Over 300 Apps now available on Webflow Marketplace' updates post); Webflow does not publish a current total count on webflow.com/apps itself.",
+      "source": "https://webflow.com/updates/over-300-apps-now-available-on-webflow-marketplace",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "REST Data API (CMS/site management) plus separate Designer APIs for canvas-level element/style manipulation.",
+      "source": "https://developers.webflow.com/data/reference/rest-introduction",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Site activity log & API and app-ecosystem docs reference webhook-driven integrations; the Data API supports webhook subscriptions for CMS/site events.",
+      "source": "https://developers.webflow.com/data/reference/rest-introduction",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "plan-gated",
+      "note": "Requires a paid Site plan or Core/Growth/Freelancer/Agency Workspace; not available on the free Starter site plan with a free Starter Workspace.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Proprietary visual Designer generating semantic HTML/CSS; 'Code components' (developer-built or AI-generated) can be dropped onto the canvas on Premium+ plans; Webflow Cloud lets developers deploy full Node-based apps (with D1/SQLite, KV, and R2-style object storage) alongside a Webflow site.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "Webflow provides an MCP server (listed as a site-plan feature) and developer tooling for Webflow Cloud app deployment; a Webflow CLI exists for Cloud app development.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": true,
+      "note": "Native Zapier app in Webflow's official Apps marketplace (5 triggers, 7 actions, 2 searches per Zapier's own listing). No official Webflow-listed native Make/Integromat app was confirmed in sources checked, though Make supports Webflow via its own connector.",
+      "source": "https://webflow.com/apps/detail/zapier",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "Marketing/ecommerce integrations called out on the official pricing page: Meta (Facebook/Instagram) event passthrough, Google Shopping sync, Mailchimp. Webflow Cloud provides built-in D1 (SQLite), KV, and R2-style object storage for hosted apps.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": true,
+      "note": "'Build a site; turn a prompt into a fully customized, production-ready site' listed as a Webflow AI capability across site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "'Generate copy; generate first drafts and content variants for any text on your site'; on a free Starter site this requires a paid Workspace.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": null,
+      "note": "No dedicated native AI image-generation/editing feature found in the official pricing/feature list checked (Webflow AI features listed are: build a site, design sections, generate code components, get help, generate copy, improve SEO/AEO, generate CMS items); not verifying a yes or no on image tooling specifically without a clearer official source.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "'Improve SEO & AEO; audit and improve technical and on-page SEO and AEO with the help of AI,' including dedicated 'AEO technical agents' and 'AEO content agents' at Team/Enterprise tier.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Webflow AI spans site generation from a prompt, section generation matching existing design system, AI-generated code components, an in-editor help assistant, copy drafting, and 'AEO' (answer-engine optimization) audit agents. AI Optimize (real-time personalization/A/B-test decisioning) is part of the separate paid Optimize add-on, not the base AI feature set. All AI feature usage draws from a Workspace-level AI credit pool (200-400 credits/month depending on Workspace tier; additional credits purchasable), with credit limits described as not yet enforced as of the 2026 pricing update.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "ai.aeo_ready": {
+      "value": "partial",
+      "note": "Editorial judgment: pages are pre-compiled to static HTML/CSS/JS at publish and served from a CDN, favorable for crawlability, and per-page meta/canonical/robots control is native. But schema.org/JSON-LD is not auto-generated (manual Code Embed or a marketplace app only), and Webflow's own dedicated AEO product (citation tracking, agent-driven fixes) is gated to Team ($2,500/mo) and Enterprise plans, unavailable to self-serve Starter/Basic/Premium customers. Strong foundation, but full AEO tooling and automatic structured data are both out of reach for typical customers.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": true,
+      "note": "Site owners can upload a static llms.txt file via the Publishing tab in Site Settings, identifying pages for LLMs to reference; requires a re-publish to go live. Manual upload, not automatic generation, and gated to paid Site plans (not the free Starter plan).",
+      "source": "https://help.webflow.com/hc/en-us/articles/43240104183315-Upload-an-llms-txt-file-to-your-site",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "granular",
+      "note": "Full custom robots.txt editing (Site Settings > SEO) supports per-user-agent rules for GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, etc., plus dedicated Traffic Control toggles that auto-generate rules for known bot categories and a Content-Signal HTTP header for separately signaling AI-training/indexing/AI-response-use permissions. Note: Cloudflare Bot Fight Mode is enabled by default on Webflow hosting and can block some AI crawlers at the infrastructure layer before robots.txt is evaluated.",
+      "source": "https://help.webflow.com/hc/en-us/articles/41954080897683-Set-robots-txt-rules",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Webflow officially ships and maintains an open-source MCP server exposing its Designer API and Data API as tools for AI agents (Claude Code, Claude Desktop, Cursor, Windsurf), connecting via a remote server at mcp.webflow.com using OAuth. Access is role-based (site owners/admins), not gated by pricing tier.",
+      "source": "https://developers.webflow.com/data/docs/ai-tools.md",
+      "verified": "2026-07-09"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Full/Limited/Free/Guest seat roles at the Workspace level, plus (on Team/Enterprise) custom roles, granular per-page/per-Collection access controls, and site-specific access; this goes well beyond a basic admin/editor split.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.multisite": {
+      "value": "limited",
+      "note": "A Workspace can host unlimited paid sites, but each site requires its own separate paid Site plan subscription (no shared/bundled site allotment); free Starter sites within a Workspace are capped by Workspace tier (2 on free Starter Workspace, 10 on Core, unlimited on Growth). Workspace tier governs seats/staging/AI credits, not a pooled number of live sites.",
+      "source": "https://help.webflow.com/hc/en-us/articles/33961218263059-Choose-a-Workspace-plan",
+      "verified": "2026-07-09"
+    },
+    "collaboration.concurrent_editing": {
+      "value": true,
+      "note": "'Real-time collaboration; work with your teammates on the same page at the same time' listed on all Workspace tiers.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "'Design approvals; require sign-off from designated reviewers to keep your site on brand' and 'Publishing workflows; isolate your staged site... and publish directly from staging to production' are native Team/Enterprise Platform-plan features.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "staging-env",
+      "note": "Dedicated webflow.io staging sites (count varies by Workspace tier: 2 on Starter, 10 on Core, unlimited on Growth/Freelancer/Agency), plus Team-tier 'branch staging' and 'private staging.'",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": true,
+      "note": "Free (comment-only) seats and 'comment-only links' let non-Workspace-members review and comment on staged work.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "'Site activity log & API; record and review changes to your site, with API access' is a Team/Enterprise Platform-plan feature; not present on self-serve Basic/Premium Site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Email support via Help Center & Support Portal (48-hour reply target per Webflow's FAQ), Webflow University documentation/courses, and the Webflow Community forum. Phone support and a dedicated customer success/solutions-architect relationship are Enterprise-only ('Available with Premium SLA').",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": false,
+      "note": "'24/7 priority support' is listed only as a Team/Enterprise Platform-plan feature, not on self-serve Basic/Premium Site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "note": "Editorial judgment: Webflow University provides structured courses plus a dense per-feature Help Center, both directly linked from the pricing page's feature tooltips; unusually thorough for a website builder.",
+      "editorial": true,
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "No current official member/post count for the Webflow Community forum (discourse.webflow.com) was found in the sources checked during this research pass.",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": "SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018, ISO 42001; also references HIPAA, PCI DSS, GDPR, and CCPA compliance posture via the Webflow Trust Center.",
+      "source": "https://trust.webflow.com/",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "automatic",
+      "note": "'Backups; automatically generated for one-click restore. Unlimited' on paid Site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": null,
+      "note": "No dedicated built-in accessibility-checker/audit tool was found described on the official pricing/feature pages checked in this pass (Lighthouse Accessibility scoring referenced by HTTP Archive is an external benchmark, not a Webflow-native tool).",
+      "source": null,
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "app-plugin",
+      "note": "Not native/free; requires the paid Localize add-on (Essential: up to 3 locales, $9/mo per-locale pricing; Advanced: up to 10 locales, $29/mo per-locale pricing; Enterprise: custom). A free trial of basic Localize functionality is available with payment only required to publish.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": true,
+      "note": "Native machine-powered translation included with Localize (10K words/locale/month on Essential, 50K on Advanced), plus partner translation-app integrations and API access to connect an external TMS.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "Localize add-on includes locale subdirectories (e.g., /es/), an auto-generated localized sitemap with hreflang tags, and per-locale SEO titles/descriptions; all gated behind the paid add-on, not native to base Site plans.",
+      "source": "https://webflow.com/pricing",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Automatic RTL support (dir=\"rtl\") for Arabic, Persian, Hebrew, Urdu, and Yiddish locales and their regional dialects, applied even without full localization of the text.",
+      "source": "https://help.webflow.com/hc/en-us/articles/33961240676371-Localize-content-and-styles",
+      "verified": "2026-07-08"
+    }
+  }
+}

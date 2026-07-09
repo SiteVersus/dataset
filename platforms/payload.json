@@ -1,0 +1,740 @@
+{
+  "slug": "payload",
+  "name": "Payload",
+  "updated": "2026-07-08",
+  "data": {
+    "overview.vendor": {
+      "value": "Payload (part of Figma since June 2025)",
+      "note": "Payload was an independent company; Figma acquired the Payload team on June 17, 2025. Figma's official announcement states Payload remains open source and nothing changes for existing users in the immediate future. The Payload team is now building Figma Sites' CMS alongside continuing the open-source project.",
+      "source": "https://www.figma.com/blog/payload-joins-figma/",
+      "verified": "2026-07-08"
+    },
+    "overview.launched": {
+      "value": 2018,
+      "note": "Payload 1.0 originally launched 2018; Payload 3.0 (Next.js-native rewrite) launched December 2024.",
+      "source": "https://payloadcms.com/posts/blog/payload-30-the-first-cms-that-installs-directly-into-any-nextjs-app",
+      "verified": "2026-07-08"
+    },
+    "overview.type": {
+      "value": "headless-cms",
+      "note": "Payload describes itself as 'the Next.js fullstack framework' - a code-first headless CMS that installs directly into a Next.js app and generates an admin panel, database layer, and REST/GraphQL APIs from a config file.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "overview.open_source": {
+      "value": true,
+      "note": "Fully open source, MIT licensed. Self-hostable anywhere Node.js runs, or via Vercel/Cloudflare instant-deploy templates.",
+      "source": "https://github.com/payloadcms/payload/blob/main/LICENSE.md",
+      "verified": "2026-07-08"
+    },
+    "overview.license": {
+      "value": "MIT",
+      "source": "https://github.com/payloadcms/payload/blob/main/LICENSE.md",
+      "verified": "2026-07-08"
+    },
+    "overview.best_for": {
+      "value": [
+        "Developer teams building custom Next.js websites/apps with a code-first CMS",
+        "Projects needing full data ownership and self-hosting (MongoDB, Postgres, or SQLite)",
+        "Headless/API-first content delivery (REST + GraphQL) to any frontend",
+        "Enterprise builds needing SSO, granular field/document-level access control, and publishing workflows",
+        "Teams wanting to avoid SaaS lock-in while still having a polished auto-generated admin UI"
+      ],
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "overview.pricing_url": {
+      "value": "https://payloadcms.com/cloud-pricing",
+      "source": "https://payloadcms.com/cloud-pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan": {
+      "value": true,
+      "note": "Payload itself is free forever and fully open source (MIT) for self-hosting - no usage limits based on users, content types, or API requests. Separately, Payload Cloud offers a free 'Personal' plan for single-admin-user projects (portfolio sites, small APIs).",
+      "source": "https://payloadcms.com/posts/blog/free-forever",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_plan_limits": {
+      "value": "Self-hosted Payload: no feature or usage limits, requires own Node.js hosting + MongoDB/Postgres/SQLite database. Payload Cloud free 'Personal' plan: single admin-panel user only, intended for portfolio/personal projects.",
+      "source": "https://payloadcms.com/posts/blog/free-forever",
+      "verified": "2026-07-08"
+    },
+    "pricing.free_trial": {
+      "value": null,
+      "note": "Payload Cloud's exact trial terms for paid tiers could not be verified from official pages - the cloud-pricing page is heavily client-rendered (React/Next.js hydration) and did not return trial-length text via automated fetch. Self-hosted use has no trial because it's free/open source.",
+      "source": "https://payloadcms.com/cloud-pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.entry_monthly_usd": {
+      "value": 0,
+      "note": "Self-hosted Payload has no license cost (MIT, free); cheapest way to get a custom domain live is self-hosting on your own Node.js infrastructure or via Vercel/Cloudflare's Payload starter templates, both of which have their own separate hosting costs not set by Payload. Payload Cloud's paid tier pricing could not be confirmed from official sources (see typical_total_cost_notes).",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "pricing.popular_monthly_usd": {
+      "value": null,
+      "note": "Payload Cloud's specific paid-tier price points (e.g., a 'Standard' or 'Pro' cloud plan) are shown on payloadcms.com/cloud-pricing but that page renders its pricing table client-side; the numbers could not be confirmed via static fetch of the official page, and SiteVersus policy is to not cite third-party/affiliate pricing aggregators. Enterprise is confirmed custom/contact-sales.",
+      "source": "https://payloadcms.com/cloud-pricing",
+      "verified": "2026-07-08"
+    },
+    "pricing.ecommerce_entry_monthly_usd": {
+      "value": null,
+      "note": "Payload's ecommerce capability is a free, open-source plugin (@payloadcms/plugin-ecommerce) with no separate license fee; cost is whatever hosting/database/Stripe fees you incur. Not a distinct priced tier from the vendor.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "pricing.remove_branding_tier": {
+      "value": "N/A - self-hosted admin panel carries no Payload branding on any tier; Payload Cloud project URLs may use Payload subdomains until a custom domain is attached, at no extra charge confirmed",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "pricing.renewal_pricing_differs": {
+      "value": false,
+      "note": "No evidence of promotional intro pricing that steps up at renewal; the open-source software itself is always free. Payload Cloud's official Terms of Service state fees are invoiced on an ongoing subscription basis with no mention of introductory-vs-renewal pricing tiers.",
+      "source": "https://payloadcms.com/cloud-terms",
+      "verified": "2026-07-08"
+    },
+    "pricing.money_back_days": {
+      "value": null,
+      "note": "No official money-back guarantee period found for Payload Cloud subscriptions; not applicable to the free, self-hosted open-source software.",
+      "source": "https://payloadcms.com/cloud-terms",
+      "verified": "2026-07-08"
+    },
+    "pricing.typical_total_cost_notes": {
+      "value": "Payload the software is free (MIT). Real cost is infrastructure: a Node.js host, a database (MongoDB, Postgres, or SQLite), and file storage (local disk, S3, Vercel Blob, or Cloudflare R2), plus developer time to build the Next.js frontend since Payload ships an admin panel and APIs, not a public-facing site template. Payload Cloud bundles hosting/database/storage into paid plans; Enterprise Cloud/self-hosted-with-support is custom-quoted via 'Talk to us.' Exact Payload Cloud tier prices are not independently confirmable from the official site via automated tools (client-rendered pricing table).",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "editor.model": {
+      "value": "code-first",
+      "note": "Collections, fields, and access control are defined in a TypeScript config file; the admin panel UI is auto-generated from that config rather than built visually. An Enterprise 'Visual Editor' for in-context page editing is listed as 'Coming Soon,' not shipped.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "editor.drag_drop": {
+      "value": false,
+      "note": "No drag-and-drop visual page building; layout/blocks are assembled via code-defined 'Blocks' fields, then rendered by developer-written frontend components.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "editor.inline_editing": {
+      "value": false,
+      "note": "Content editing happens in the admin panel's form UI, not by clicking directly on the live rendered page. Live Preview shows an iframe of the frontend next to the form but edits still happen in form fields. A true click-to-edit 'Visual Editor' is listed as Enterprise/Coming Soon.",
+      "source": "https://payloadcms.com/docs/admin/preview",
+      "verified": "2026-07-08"
+    },
+    "editor.undo_revision_history": {
+      "value": true,
+      "note": "Native, per-collection-configurable versioning stores a full history of every saved document with restore/rollback via REST, GraphQL, or Local API. Configurable as versions-only, versions+drafts, or versions+drafts+autosave, with retention limits (default 100 per document, 0 = unlimited).",
+      "source": "https://payloadcms.com/docs/versions/overview",
+      "verified": "2026-07-08"
+    },
+    "editor.autosave": {
+      "value": true,
+      "note": "Autosave is an opt-in tier of the versions system (versions + drafts + autosave), configurable per collection.",
+      "source": "https://payloadcms.com/docs/versions/overview",
+      "verified": "2026-07-08"
+    },
+    "editor.mobile_app_editing": {
+      "value": false,
+      "note": "No native Payload mobile app; the admin panel is a responsive web app usable in a mobile browser but there is no dedicated iOS/Android editing app documented.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "editor.template_switch_safe": {
+      "value": false,
+      "note": "N/A in the visual-builder sense - Payload has no theme/template marketplace to switch between. Frontend presentation is fully custom-coded by developers against the Payload API, so there's no vendor concept of a safe template switch.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "editor.learning_curve": {
+      "value": "steep",
+      "note": "Payload requires comfort with TypeScript, Next.js, and database concepts to set up and extend. There is no no-code path; you must write config files and build your own frontend. This is a deliberate developer-tool tradeoff, not a flaw, but it puts Payload well above hosted site builders on learning curve.",
+      "verified": "2026-07-08"
+    },
+    "design.template_count": {
+      "value": 0,
+      "note": "Payload is not a visual site builder and ships no design templates for end sites. It provides starter code templates (e.g., 'Website Template,' 'Ecommerce Starter Kit') that are developer boilerplates, not selectable visual themes.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.custom_fonts": {
+      "value": true,
+      "note": "N/A to Payload's own admin UI theming in the visual-builder sense, but since the frontend is fully custom-coded Next.js, any font can be used; this is a developer implementation detail, not a Payload-provided feature.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.responsive_control": {
+      "value": "full-control",
+      "note": "Since the frontend is hand-built Next.js/React/CSS code, developers have complete control over responsive behavior; Payload itself imposes no responsive constraints because it doesn't render the public site.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.custom_css": {
+      "value": "yes",
+      "note": "Full custom CSS since the entire frontend is developer-written code; also the admin panel itself supports CSS customization via Payload's component override system.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.custom_js": {
+      "value": "yes",
+      "note": "Full custom JavaScript/TypeScript throughout, since Payload is a code framework, not a hosted builder with restricted script injection.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.animations": {
+      "value": false,
+      "note": "Payload provides no native visual animation/interaction tooling; any animation is implemented by developers in the custom frontend code (e.g., with Framer Motion or CSS), not a Payload product feature.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.global_styles": {
+      "value": true,
+      "note": "Payload supports 'Globals' - singleton config documents (e.g., site-wide header/footer/theme settings) that function as design-token-like shared configuration consumed by the custom frontend.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "design.design_flexibility": {
+      "value": "unconstrained",
+      "editorial": true,
+      "note": "Because Payload only supplies the backend/admin/API layer and the frontend is fully custom Next.js code, there are no template or design-system constraints imposed by the platform itself, in contrast to visual builders. This flexibility comes at the direct cost of needing developers to build the entire presentation layer.",
+      "verified": "2026-07-08"
+    },
+    "hosting.managed_included": {
+      "value": true,
+      "note": "Payload Cloud offers managed hosting (including a free Personal tier and paid tiers), and Payload also ships official one-click deploy templates for Vercel and Cloudflare that provision database/storage automatically. None of this is 'included' with the free open-source software itself unless you use Payload Cloud's free tier.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "hosting.self_host_option": {
+      "value": true,
+      "note": "Core value proposition: self-host anywhere Node.js 20.9+ can run, using MongoDB, Postgres, or SQLite.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "hosting.cdn_included": {
+      "value": false,
+      "note": "Not included by the open-source software itself; CDN depends on your chosen deploy target (e.g., Vercel's edge network, Cloudflare's CDN) or Payload Cloud's infrastructure. No standalone CDN ships with self-hosted Payload.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "hosting.free_ssl": {
+      "value": null,
+      "note": "Depends entirely on hosting choice (Vercel/Cloudflare both provide free SSL by default; a bare self-host would need the operator to configure it). Not a fixed Payload platform feature to verify against official docs.",
+      "verified": "2026-07-08"
+    },
+    "hosting.uptime_sla": {
+      "value": null,
+      "note": "No official uptime SLA percentage found published for Payload Cloud on the pages checked (cloud-pricing and cloud-terms); Enterprise customers may negotiate SLAs via 'Talk to us' but no public figure is documented.",
+      "source": "https://payloadcms.com/cloud-terms",
+      "verified": "2026-07-08"
+    },
+    "hosting.bandwidth_storage_limits": {
+      "value": null,
+      "note": "Payload Cloud plan-by-plan bandwidth/storage figures (e.g., GB of database or file storage per tier) are shown on the cloud-pricing page but that page's pricing table is client-rendered and its exact numbers could not be confirmed via automated fetch of the official source. Self-hosted Payload has no platform-imposed limits; storage is whatever your chosen database/object storage supports.",
+      "source": "https://payloadcms.com/cloud-pricing",
+      "verified": "2026-07-08"
+    },
+    "hosting.static_export": {
+      "value": false,
+      "note": "Payload is a server-backed application (admin panel + API + database), not a static site generator itself. However, since it's Next.js-native, the frontend you build with it can use Next.js static generation (SSG/ISR) for public pages while Payload's admin/API layer still requires a running Node.js server.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "performance.cwv_pass_rate": {
+      "value": null,
+      "note": "HTTP Archive's technology CWV endpoint returned an empty result set for both technology=Payload and technology=Payload CMS (cdn.httparchive.org/v1/cwv), for all ranks/geos and the latest available months. This is expected: Payload is a headless, API-only backend with no admin-panel or generated-markup fingerprint on the public-facing pages it powers, so HTTP Archive/Wappalyzer cannot attribute a live site's frontend (arbitrary custom Next.js/React code) back to 'Payload' the way it can detect a visual builder's markup signature. CWV for a Payload-powered site is really a function of how well the custom Next.js frontend is built, not of Payload itself - so this metric is structurally not meaningful for headless CMSs and should be flagged as such rather than treated as a missing data point.",
+      "source": "https://cdn.httparchive.org/v1/cwv?technology=Payload&geo=ALL&rank=ALL",
+      "verified": "2026-07-08"
+    },
+    "performance.image_optimization": {
+      "value": "automatic",
+      "note": "Upload-enabled collections run Sharp-based resizing automatically server-side on upload for any configured imageSizes with no per-image developer effort; format conversion to WebP/AVIF is an additional opt-in formatOptions setting rather than automatic content negotiation, but compression/resizing itself requires zero per-upload developer action once configured.",
+      "source": "https://payloadcms.com/docs/upload/overview",
+      "verified": "2026-07-09"
+    },
+    "performance.responsive_images": {
+      "value": "automatic",
+      "note": "Payload auto-generates multiple configured imageSizes (resized variants usable as srcset) on upload via Sharp, but format conversion requires manual formatOptions config and there is no built-in LQIP or blur placeholder feature.",
+      "source": "https://payloadcms.com/docs/upload/overview",
+      "verified": "2026-07-09"
+    },
+    "performance.lazy_loading": {
+      "value": null,
+      "note": "Payload's backend/admin docs do not document a built-in lazy-loading feature for frontend images; since the public frontend is fully custom-coded Next.js, lazy loading (e.g., via next/image) is a developer implementation choice, not a Payload platform feature to verify.",
+      "verified": "2026-07-08"
+    },
+    "performance.caching_control": {
+      "value": true,
+      "note": "As a code-first framework, developers have full control over caching (Next.js data cache, ISR revalidation, custom headers, DB query caching) since they own the entire request lifecycle; this isn't a fixed vendor dashboard toggle but genuine full control.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "seo.title_meta_editable": {
+      "value": true,
+      "note": "The official SEO plugin (@payloadcms/plugin-seo) adds a meta field group (title, description, image) to any collection/global, editable in the admin panel with character counters and a search-result preview.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.slug_editable": {
+      "value": true,
+      "note": "Slugs are just another field in a code-defined collection; developers commonly add an editable slug field (often with an auto-generate-from-title helper), fully under content-owner control.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "seo.url_structure_constraints": {
+      "value": "None imposed by Payload itself - URL structure and routing are entirely defined by the developer's Next.js app (file-based routing / route handlers), since Payload only provides content via API and does not own URL routing.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "seo.redirects_301": {
+      "value": "yes",
+      "note": "No dedicated redirects field ships in core, but a common official pattern/plugin approach (and Next.js middleware/redirects config) is used to manage 301s; since developers control the Next.js layer entirely, redirects are straightforward to implement, though not a single built-in admin-panel toggle out of the box.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "seo.canonical_control": {
+      "value": true,
+      "note": "Fully controllable since the developer writes the Next.js <head>/metadata output; Payload's SEO plugin fields (title/description/image) can feed into it directly.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.robots_txt_editable": {
+      "value": true,
+      "note": "robots.txt is served by the developer's Next.js app (e.g., via a robots.ts route handler or static file); fully editable since there's no Payload-imposed restriction, though it requires code not an admin toggle.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "seo.xml_sitemap": {
+      "value": "configurable",
+      "note": "No sitemap is auto-generated by Payload core; developers implement it via Next.js's built-in sitemap.ts route convention pulling from the Payload API, or a plugin. Documented as a build-it-yourself pattern in Payload's Next.js guides rather than an automatic feature.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.structured_data": {
+      "value": "manual-json-ld",
+      "note": "Payload's SEO plugin documentation notes developers can inject custom fields like json-ld into the meta group, and structured data output is implemented in the developer's Next.js templates; there's no automatic schema.org generation shipped by core Payload.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.hreflang": {
+      "value": "manual",
+      "note": "Payload's native localization system (field-level locales, RTL flag, locale query params) provides the data layer for multilingual content, but hreflang tag output itself is implemented by the developer in the Next.js frontend, not auto-generated by Payload.",
+      "source": "https://payloadcms.com/docs/configuration/localization",
+      "verified": "2026-07-08"
+    },
+    "seo.social_meta_og": {
+      "value": true,
+      "note": "The SEO plugin's meta field group includes an Open Graph image field alongside title/description, editable per collection/global entry.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.noindex_per_page": {
+      "value": true,
+      "note": "Achievable via a custom field (or SEO plugin extension) plus developer-controlled Next.js metadata output; fully possible, just requires config/code rather than a single built-in checkbox in core.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "seo.image_alt_editable": {
+      "value": true,
+      "note": "Upload-enabled collections commonly include an alt text field (developer-defined, but standard practice and directly supported by Payload's field system); fully editable in the admin panel.",
+      "source": "https://payloadcms.com/docs/upload/overview",
+      "verified": "2026-07-08"
+    },
+    "content.blog_native": {
+      "value": false,
+      "note": "Payload has no pre-built 'blog' feature out of the box; a blog is implemented as a custom Collection (e.g., 'Posts') defined by the developer, using core content-modeling primitives rather than a dedicated native blog engine.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "content.custom_content_types": {
+      "value": "native",
+      "note": "Collections and Globals are the core primitive of Payload - fully native, code-defined custom content types with a rich field library (text, richtext, relationship, blocks, array, etc.).",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "content.taxonomies": {
+      "value": true,
+      "note": "Categories/tags are implemented via Payload's native 'relationship' field type linking documents to a taxonomy Collection; a standard, well-documented pattern rather than a bolt-on plugin.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "content.scheduling": {
+      "value": true,
+      "note": "Combined with the drafts/versions system and custom publish-date logic (commonly via a scheduled Job or hook checking a publishAt field), content scheduling is a supported, documented pattern using Payload's Jobs Queue feature.",
+      "source": "https://payloadcms.com/docs/versions/overview",
+      "verified": "2026-07-08"
+    },
+    "content.revisions": {
+      "value": true,
+      "note": "Native versioning with configurable retention and REST/GraphQL/Local API restore operations.",
+      "source": "https://payloadcms.com/docs/versions/overview",
+      "verified": "2026-07-08"
+    },
+    "content.multi_author": {
+      "value": true,
+      "note": "Multiple admin-panel users with code-defined roles/access control is a core supported pattern; version history tracks which user made each change.",
+      "source": "https://payloadcms.com/docs/access-control/overview",
+      "verified": "2026-07-08"
+    },
+    "content.rss": {
+      "value": false,
+      "note": "No native RSS feed generation ships with Payload core; an RSS feed would be a developer-implemented Next.js route pulling from the Payload API, same pattern as sitemaps.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "content.content_api": {
+      "value": "read-write",
+      "note": "Full REST and GraphQL APIs are auto-generated from the collection/global config with complete CRUD (Find, Find By ID, Count, Create, Update, Delete) plus a Local API for direct in-process Node.js access.",
+      "source": "https://payloadcms.com/docs/rest-api/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.native": {
+      "value": "plugin",
+      "note": "Official first-party plugin (@payloadcms/plugin-ecommerce, currently in Beta) adds Products, Variants, Carts, Orders, Transactions, and Addresses collections with a Payments adapter pattern (Stripe supported out of the box).",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.product_limits": {
+      "value": "None imposed by Payload - products are just documents in a database collection, so limits are only what your database/hosting can handle, not a plan-gated vendor restriction.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.platform_transaction_fee": {
+      "value": "None - Payload takes no cut of transactions; all payment processing fees are whatever the connected gateway (Stripe) charges directly.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.payment_gateways": {
+      "value": "Stripe officially supported via a built-in payments adapter; the plugin's adapter pattern allows building custom integrations for other gateways, but only Stripe ships out of the box.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.digital_products": {
+      "value": true,
+      "note": "Not restricted by product type; since products are custom-modeled Collections, digital goods (no shipping) are fully supported, just requiring developer-side fulfillment logic same as physical goods.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.subscriptions_recurring": {
+      "value": "no",
+      "note": "Official ecommerce plugin docs explicitly state subscriptions are not natively handled by the plugin; developers must build recurring billing themselves on top of the provided collections/hooks (e.g., using Stripe's own subscription APIs directly).",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.multi_currency": {
+      "value": "yes",
+      "note": "The ecommerce plugin documentation confirms multiple currencies are supported natively.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.pos": {
+      "value": false,
+      "note": "No point-of-sale feature or integration documented; Payload's ecommerce plugin is web/API-only.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.abandoned_cart": {
+      "value": "no",
+      "note": "Carts are tracked as a native collection, giving developers the raw data to build abandoned-cart recovery themselves, but no automated recovery emails/flow ship with the official plugin per its documented feature list.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ecommerce.shipping_tax_tools": {
+      "value": "Explicitly not natively handled by the official ecommerce plugin per its docs - shipping and tax calculation must be custom-built or integrated via third-party services on top of Payload's collections/hooks.",
+      "source": "https://payloadcms.com/docs/ecommerce/overview",
+      "verified": "2026-07-08"
+    },
+    "ownership.content_export": {
+      "value": "full",
+      "note": "Since you own and directly access the underlying database (MongoDB/Postgres/SQLite) plus a full read-write API, content export is complete and unrestricted - there's no vendor-side export gate at all because there's no vendor-hosted data silo by default.",
+      "source": "https://payloadcms.com/docs/rest-api/overview",
+      "verified": "2026-07-08"
+    },
+    "ownership.export_formats": {
+      "value": "Direct database access (MongoDB, Postgres, or SQLite) plus JSON via REST/GraphQL/Local API; an official plugin-import-export package also exists for structured import/export workflows.",
+      "source": "https://payloadcms.com/docs/rest-api/overview",
+      "verified": "2026-07-08"
+    },
+    "ownership.design_export": {
+      "value": "full",
+      "note": "N/A in the visual-builder sense since Payload never owns the design/frontend - the Next.js frontend code is entirely developer-owned from the start, so there is nothing proprietary to 'export'; it already lives in your own codebase.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "ownership.domain_portable": {
+      "value": true,
+      "note": "Payload has no domain registration/locking mechanism; any domain can point to a self-hosted or Payload Cloud-hosted instance.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "ownership.hosting_portable": {
+      "value": true,
+      "note": "Core design principle - self-host anywhere Node.js runs, move between Vercel, Cloudflare, or any VPS/cloud provider freely, since Payload Cloud is optional, not required infrastructure.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "ownership.api_full_content_access": {
+      "value": true,
+      "note": "Full read-write REST, GraphQL, and Local API access to all content with no vendor-imposed data ceiling.",
+      "source": "https://payloadcms.com/docs/rest-api/overview",
+      "verified": "2026-07-08"
+    },
+    "ownership.lock_in_risk": {
+      "value": "low",
+      "editorial": true,
+      "note": "Open source (MIT), self-hostable, direct database access, and a fully custom-owned frontend mean there is essentially no proprietary data or hosting lock-in. The main switching cost is developer time to migrate a code-first schema and rebuild against a different CMS's API shape, not vendor gatekeeping. The 2025 Figma acquisition is a governance factor worth watching but Figma has publicly committed to keeping Payload open source.",
+      "verified": "2026-07-08"
+    },
+    "extensibility.app_marketplace_size": {
+      "value": "No storefront-style app marketplace; instead an official Plugins system plus a large community plugin ecosystem discoverable via the 'payload-plugin' GitHub topic, alongside official first-party plugins (SEO, Stripe, ecommerce, multi-tenant, import-export, cloud storage adapters, and more) in the Payload monorepo's Packages directory.",
+      "source": "https://payloadcms.com/docs/plugins/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.public_api": {
+      "value": true,
+      "note": "REST and GraphQL APIs are the primary way any frontend or external system interacts with Payload content.",
+      "source": "https://payloadcms.com/docs/rest-api/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.webhooks": {
+      "value": true,
+      "note": "Not a dedicated 'webhooks' config UI, but afterChange/afterDelete and other lifecycle Hooks are the documented, first-class mechanism for triggering external HTTP calls on data changes (e.g., notifying a third-party system or CDN); long-running calls can be offloaded to Payload's Jobs Queue.",
+      "source": "https://payloadcms.com/docs/hooks/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.custom_code_embed": {
+      "value": "yes",
+      "note": "Full custom code throughout since the entire application is developer-owned TypeScript/Next.js, including the admin panel's own component override system.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "extensibility.dev_framework": {
+      "value": "Next.js-native (installs directly into a Next.js App Router project); TypeScript config-driven; supports MongoDB, Postgres, or SQLite via database adapters; REST, GraphQL, and Local Node.js APIs.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "extensibility.cli_tooling": {
+      "value": true,
+      "note": "create-payload-app CLI scaffolds new projects; Payload also ships a migration CLI for database schema changes.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "extensibility.zapier_make": {
+      "value": false,
+      "note": "No official native Zapier or Make integration/app found in Payload's documentation; connecting to either would require building a custom webhook/API bridge via Payload's Hooks and REST API rather than a pre-built connector.",
+      "source": "https://payloadcms.com/docs/hooks/overview",
+      "verified": "2026-07-08"
+    },
+    "extensibility.native_integrations_notes": {
+      "value": "First-party packages/adapters for Stripe (payments), Vercel Blob Storage, Cloudflare R2, AWS S3-compatible storage, Vercel Postgres, Neon, MongoDB Atlas, plus plugins for SEO, multi-tenancy, and import/export. Deep integration with Next.js (App Router, Draft Mode, ISR) and Figma-owned Figma Sites CMS strategy going forward.",
+      "source": "https://payloadcms.com/docs/upload/overview",
+      "verified": "2026-07-08"
+    },
+    "ai.site_generation": {
+      "value": false,
+      "note": "No AI full-site-generation feature in core Payload; not applicable to a headless CMS with no visual site builder. Some AI capabilities are positioned as Enterprise-tier (see ai.notable).",
+      "source": "https://payloadcms.com/enterprise/enterprise-ai",
+      "verified": "2026-07-08"
+    },
+    "ai.copy_assistant": {
+      "value": true,
+      "note": "Listed under Payload Enterprise AI as a 'writing assistant' feature; gated to Enterprise, not available in the free open-source core per the official enterprise-ai page.",
+      "source": "https://payloadcms.com/enterprise/enterprise-ai",
+      "verified": "2026-07-08"
+    },
+    "ai.image_tools": {
+      "value": true,
+      "note": "Payload's Enterprise AI toolset includes 'dynamic image generation' per the official enterprise page; an Enterprise-gated feature, not in core.",
+      "source": "https://payloadcms.com/enterprise/enterprise-ai",
+      "verified": "2026-07-08"
+    },
+    "ai.seo_assist": {
+      "value": true,
+      "note": "The official SEO plugin (available to all users, not Enterprise-gated) supports auto-generating meta title/description/image via custom developer-defined generation functions, which counts as AI-assist-capable tooling if a developer wires an LLM into that function; it is not a built-in AI call out of the box.",
+      "source": "https://payloadcms.com/docs/plugins/seo",
+      "verified": "2026-07-08"
+    },
+    "ai.notable": {
+      "value": "Enterprise tier adds AI Auto-Embedding (RAG support), translations, dynamic image generation, and a writing assistant. The free/open-source core has no built-in AI features; the SEO plugin supports plugging in custom AI-generation functions for meta fields, but you must supply your own AI integration/API key. Since the Figma acquisition, more AI/design-bridging features are expected as Payload's team builds Figma Sites' CMS, but no additional shipped AI features beyond the Enterprise page were confirmed as of this research date.",
+      "source": "https://payloadcms.com/enterprise/enterprise-ai",
+      "verified": "2026-07-08"
+    },
+    "collaboration.roles_permissions": {
+      "value": "granular",
+      "note": "Access control is fully code-defined at collection, global, field, and operation (create/read/update/delete) level, with arbitrary custom logic (e.g., role-based, ownership-based, locale-based). Highly granular but requires writing code, not a point-and-click permissions UI in core; Enterprise adds SSO (SAML/OAuth2) on top.",
+      "source": "https://payloadcms.com/docs/access-control/overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.concurrent_editing": {
+      "value": false,
+      "note": "Real-time concurrent/multi-player editing is listed as an Enterprise 'Coming Soon' feature ('Multi-Player Editing'), not currently shipped in any tier.",
+      "source": "https://payloadcms.com/enterprise",
+      "verified": "2026-07-08"
+    },
+    "collaboration.approval_workflow": {
+      "value": "native",
+      "note": "Drafts + versions provide the data layer for editorial review before publish; Enterprise adds a more structured 'Publishing Workflows' feature for approval processes, per the official enterprise page. Basic draft/publish gating is available to all users via core versions config.",
+      "source": "https://payloadcms.com/docs/versions/overview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.staging_preview": {
+      "value": "preview-only",
+      "note": "Payload provides Draft Preview (direct link to frontend rendering unpublished content in Next.js Draft Mode) and Live Preview (iframe of the frontend live-updating within the admin panel). This is content-level draft/live preview, not a distinct infrastructure staging environment, which would be a hosting-layer decision outside Payload's scope.",
+      "source": "https://payloadcms.com/docs/admin/preview",
+      "verified": "2026-07-08"
+    },
+    "collaboration.commenting": {
+      "value": false,
+      "note": "No in-editor commenting/annotation feature found in Payload's documented admin panel or Enterprise feature list.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "collaboration.audit_log": {
+      "value": true,
+      "note": "Listed as an Enterprise feature ('Audit logs and version control') per the official enterprise page; core versioning tracks who changed what and when at the document level for all users, but a dedicated cross-system audit log is Enterprise-tier.",
+      "source": "https://payloadcms.com/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.channels": {
+      "value": "Community: Discord community help forum and GitHub Discussions/Issues. Paid: Payload Cloud customers get platform support; Enterprise customers get dedicated engineering support per the official enterprise page.",
+      "source": "https://payloadcms.com/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.support_24_7": {
+      "value": null,
+      "note": "No official page confirms a 24/7 support SLA figure; Enterprise mentions 'dedicated engineering support' without a stated response-time or hours commitment in the pages reviewed.",
+      "source": "https://payloadcms.com/enterprise",
+      "verified": "2026-07-08"
+    },
+    "support.docs_quality": {
+      "value": "excellent",
+      "editorial": true,
+      "note": "Payload's documentation is comprehensive, current, and well-organized by feature area (fields, hooks, access control, versions, plugins, etc.) with runnable code examples throughout; it is frequently cited by developers as a differentiator versus competing headless CMSs.",
+      "verified": "2026-07-08"
+    },
+    "support.community_size": {
+      "value": null,
+      "note": "No current official Discord member count or GitHub star count was verified from an official Payload page during this research pass (third-party aggregators show GitHub star counts but per SiteVersus sourcing rules those aren't cited here).",
+      "verified": "2026-07-08"
+    },
+    "support.certifications": {
+      "value": null,
+      "note": "No SOC 2 / ISO certification confirmed on official Payload pages reviewed (cloud-terms, enterprise). Not stated as present or absent explicitly, so left null rather than assumed.",
+      "source": "https://payloadcms.com/cloud-terms",
+      "verified": "2026-07-08"
+    },
+    "support.backups_restore": {
+      "value": "manual",
+      "note": "For self-hosted Payload, backups are the operator's responsibility (standard database backup practices for MongoDB/Postgres/SQLite); Payload Cloud likely manages backups for its hosted databases but a specific automatic-backup guarantee was not confirmed on an official page during this pass.",
+      "source": "https://payloadcms.com/get-started",
+      "verified": "2026-07-08"
+    },
+    "support.accessibility_tooling": {
+      "value": "No dedicated accessibility-checking tooling found in Payload's documented admin panel or plugin list; accessibility of the public-facing site is entirely the responsibility of the developer building the custom Next.js frontend.",
+      "source": "https://payloadcms.com/docs/getting-started/what-is-payload",
+      "verified": "2026-07-08"
+    },
+    "i18n.multilingual": {
+      "value": "native",
+      "note": "Native field-level localization system: configure unlimited locales with a required defaultLocale, per-locale fallback behavior, and an experimental per-locale publication status feature.",
+      "source": "https://payloadcms.com/docs/configuration/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.translation_workflow": {
+      "value": false,
+      "note": "Payload provides the data structure for multi-locale content (fields keyed by locale) but no built-in translation-management workflow (e.g., assign-to-translator, translation memory, machine-translation suggestions) was found in the localization docs; this would need a custom build or third-party integration.",
+      "source": "https://payloadcms.com/docs/configuration/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.multi_locale_seo": {
+      "value": true,
+      "note": "The locale system supports querying content per locale (?locale=es) which developers use to build per-locale URLs and hreflang tags in the Next.js frontend; the underlying data support is native, though hreflang tag rendering itself is a developer implementation task (see seo.hreflang).",
+      "source": "https://payloadcms.com/docs/configuration/localization",
+      "verified": "2026-07-08"
+    },
+    "i18n.rtl": {
+      "value": true,
+      "note": "Locales can be flagged rtl: true to render the admin panel interface right-to-left for languages like Arabic; RTL for the public frontend itself depends on developer CSS implementation.",
+      "source": "https://payloadcms.com/docs/configuration/localization",
+      "verified": "2026-07-08"
+    },
+
+    "analytics.builtin": {
+      "value": "none",
+      "note": "Payload's admin panel dashboard supports custom widgets, but visitor or traffic analytics is not a built-in feature; official docs only cover collection/global dashboard widgets, with analytics available solely via third-party community plugins.",
+      "source": "https://payloadcms.com/docs/custom-components/dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.privacy_first": {
+      "value": false,
+      "note": "No built-in visitor analytics exists in Payload to evaluate for privacy-first design.",
+      "source": "https://payloadcms.com/docs/custom-components/dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.session_replay": {
+      "value": "no",
+      "note": "No official Payload documentation, plugin directory listing, or product page references session replay functionality.",
+      "source": "https://payloadcms.com/docs/custom-components/dashboard",
+      "verified": "2026-07-09"
+    },
+    "analytics.heatmaps": {
+      "value": "no",
+      "note": "No official Payload documentation, plugin directory listing, or product page references heatmap functionality.",
+      "source": "https://payloadcms.com/docs/custom-components/dashboard",
+      "verified": "2026-07-09"
+    },
+
+    "ai.aeo_ready": {
+      "value": "strong",
+      "note": "Payload installs directly into Next.js, giving developers full control over SSR/SSG rendering, structured data, and content delivery, which are the technical prerequisites answer engines need to parse and cite a site.",
+      "editorial": true,
+      "verified": "2026-07-09"
+    },
+    "ai.llms_txt": {
+      "value": false,
+      "note": "Payload's own docs site serves llms.txt for AI consumption of Payload's documentation, but this is not a platform feature that generates llms.txt for end-user sites built on Payload; no such capability is documented.",
+      "source": "https://payloadcms.com/llms.txt",
+      "verified": "2026-07-09"
+    },
+    "ai.crawler_control": {
+      "value": "granular",
+      "note": "Payload has no built-in crawler-control feature itself, but because it installs into a self-hosted Next.js app, developers get full, granular control over robots.txt, meta robots tags, and infrastructure-level bot rules through Next.js and hosting configuration.",
+      "source": "https://payloadcms.com/docs/production/deployment",
+      "verified": "2026-07-09"
+    },
+    "ai.mcp_server": {
+      "value": true,
+      "note": "Payload publishes an official first-party MCP plugin that turns a Payload instance into an MCP server exposing collections, globals, tools, prompts, and resources to LLM and AI clients via API-key-authenticated requests.",
+      "source": "https://payloadcms.com/docs/plugins/mcp",
+      "verified": "2026-07-09"
+    },
+
+    "content.forms": {
+      "value": "app",
+      "note": "Payload publishes an official first-party form-builder plugin under the reserved @payloadcms npm namespace providing form creation and submission handling, but it is an installable add-on, not included by default in a base Payload install.",
+      "source": "https://payloadcms.com/docs/plugins/form-builder",
+      "verified": "2026-07-09"
+    },
+    "content.membership": {
+      "value": "plugin",
+      "note": "Payload's built-in Authentication feature (auth-enabled collections, access control functions, JWT/cookie sessions) provides the foundation for gating content by logged-in user, but there is no dedicated native membership feature; developers build gated content themselves using the access control layer.",
+      "source": "https://payloadcms.com/docs/authentication/overview",
+      "verified": "2026-07-09"
+    },
+
+    "hosting.update_burden": {
+      "value": "self-managed",
+      "note": "Payload Cloud, the managed hosting option, paused deployment of new projects following Payload's acquisition by Figma (existing Cloud projects continue running), leaving self-hosting as the primary path for new projects; self-hosted Payload requires the developer to patch Payload core, Next.js, and plugins themselves.",
+      "source": "https://payloadcms.com/payload-has-joined-figma",
+      "verified": "2026-07-09"
+    },
+
+    "collaboration.multisite": {
+      "value": "unlimited",
+      "note": "Payload is self-hosted software with no per-account project cap; a developer can run unlimited separate Payload projects on their own infrastructure, reinforced by Payload Cloud no longer accepting new project signups, leaving self-hosting as the effectively unlimited default path.",
+      "source": "https://payloadcms.com/payload-has-joined-figma",
+      "verified": "2026-07-09"
+    }
+  }
+}
